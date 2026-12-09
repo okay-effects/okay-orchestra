@@ -155,9 +155,98 @@ object Gen:
     Task("", "logic", lv, s"${names.size} people (${names.mkString(", ")}) have ${names.size} different jobs (${jobs.mkString(", ")}), one each. " +
       s"Facts: ${clues.mkString(" ")} Which job does ${names(who)} have? Answer with one word.", Answer.Str(jobs(truth(who))))
 
+  // --- business ---
+  val breakeven: G = (r, lv) =>
+    val price = pick(r, Seq(25.0, 40.0, 60.0, 80.0)); val vc = price * pick(r, Seq(0.4, 0.5, 0.6)); val fixed = pick(r, Seq(12000.0, 30000.0, 48000.0))
+    val target = if lv == 1 then 0.0 else pick(r, Seq(5000.0, 10000.0)); val tax = if lv == 3 then 0.2 else 0.0
+    // units so that profit AFTER tax equals `target`
+    val units = (fixed + target / (1 - tax)) / (price - vc)
+    val extra = if tax > 0 then " and income tax of 20% on profit" else ""
+    val after = if tax > 0 then " AFTER TAX" else ""
+    Task("", "business", lv, s"A product sells for ${fmt(price)} with a variable cost of ${fmt(vc)} per unit; fixed costs are ${fmt(fixed)} per period$extra. " +
+      s"How many units must be sold per period to reach a profit$after of ${fmt(target)}? Answer with the number (1% tolerance).", Answer.Num(units, 0.01))
+
+  val npv: G = (r, lv) =>
+    val rate = pick(r, Seq(0.05, 0.08, 0.10, 0.12)); val years = 2 + lv; val invest = pick(r, Seq(1000.0, 2000.0, 5000.0))
+    val flows = List.fill(years)(math.round(invest * (0.3 + r.nextInt(5) * 0.1) * 100) / 100.0)
+    val v = flows.zipWithIndex.map((c, i) => c / math.pow(1 + rate, i + 1)).sum - invest
+    Task("", "business", lv, s"A project costs ${fmt(invest)} now and returns ${flows.map(fmt).mkString(", ")} " +
+      s"at the ends of years 1 to $years. Discount rate ${(rate * 100).round}% a year. Net present value? Answer with the number (1% tolerance).",
+      Answer.Num(v, 0.01))
+
+  val eoq: G = (r, lv) =>
+    val d = pick(r, Seq(1200.0, 2400.0, 5000.0, 12000.0)); val s = pick(r, Seq(25.0, 50.0, 100.0)); val h = pick(r, Seq(1.5, 2.0, 4.0))
+    val q = math.sqrt(2 * d * s / h); val cost = if lv == 1 then q else d / q * s + q / 2 * h
+    val ask = if lv == 1 then "The economic order quantity (units)?" else "The minimum total yearly cost of ordering plus holding (at the economic order quantity)?"
+    Task("", "business", lv, s"Yearly demand ${fmt(d)} units, ordering cost ${fmt(s)} per order, holding cost ${fmt(h)} per unit per year. $ask " +
+      "Answer with the number (1% tolerance).", Answer.Num(cost, 0.01))
+
+  // --- data analysis: a table in the prompt ---
+  private def table(rows: Seq[Seq[String]]): String = rows.map(_.mkString(" | ")).mkString("\n")
+  val groupby: G = (r, lv) =>
+    val regions = Vector("North", "South", "East", "West").take(2 + lv); val n = 8 + 6 * lv
+    val data = Vector.fill(n)((pick(r, regions), pick(r, Seq("A", "B", "C")), 10 + r.nextInt(190)))
+    val totals = regions.map(g => g -> data.filter(_._1 == g).map(_._3).sum)
+    val (best, _) = totals.maxBy(_._2)
+    val prod = pick(r, Seq("A", "B", "C"))
+    val (q, a) =
+      if lv < 3 then ("Which region has the largest total amount? Answer with its name.", Answer.Str(best))
+      else (s"What is the total amount of product $prod in the region with the largest total? Answer with the number only.",
+        Answer.Num(data.filter(d => d._1 == best && d._2 == prod).map(_._3).sum.toDouble, 0.0))
+    Task("", "data", lv, "Sales records (region | product | amount):\n" + table(data.map(d => Seq(d._1, d._2, d._3.toString))) + "\n" + q, a)
+
+  val stats: G = (r, lv) =>
+    val n = 7 + 2 * lv + r.nextInt(3); val xs = Vector.fill(n)(5 + r.nextInt(95).toDouble)
+    val mean = xs.sum / n; val sorted = xs.sorted
+    val median = if n % 2 == 1 then sorted(n / 2) else (sorted(n / 2 - 1) + sorted(n / 2)) / 2
+    val sd = math.sqrt(xs.map(x => (x - mean) * (x - mean)).sum / (n - 1))
+    val (what, v) = lv match
+      case 1 => ("the mean", mean)
+      case 2 => ("the median", median)
+      case _ => ("the sample standard deviation (n - 1 in the denominator)", sd)
+    Task("", "data", lv, s"Values: ${xs.map(_.toInt).mkString(", ")}. What is $what? Answer with the number (1% tolerance).", Answer.Num(v, 0.01))
+
+  val cagr: G = (r, lv) =>
+    val start = pick(r, Seq(120.0, 250.0, 800.0)); val years = 3 + r.nextInt(5); val g = pick(r, Seq(0.04, 0.07, 0.11, 0.15))
+    val end = math.round(start * math.pow(1 + g, years) * 100) / 100.0
+    val growth = math.pow(end / start, 1.0 / years) - 1
+    val (ask, answer) =
+      if lv == 1 then ("the compound annual growth rate, in percent", growth * 100)
+      else if lv == 2 then ("the total absolute increase over the period", end - start)
+      else ("how many years it takes at this same yearly growth rate to DOUBLE", math.log(2) / math.log(1 + growth))
+    Task("", "data", lv, s"A metric grows from ${fmt(start)} to ${fmt(end)} over $years years at a constant yearly rate. What is $ask? " +
+      "Answer with the number (2% tolerance).", Answer.Num(answer, 0.02))
+
+  // --- economics ---
+  val equilibrium: G = (r, lv) =>
+    val a = 100.0 + r.nextInt(100); val b = 1.0 + r.nextInt(3); val c = 10.0 + r.nextInt(20); val d = 1.0 + r.nextInt(3)
+    // demand Q = a - b P_buyer ; supply Q = c + d P_seller ; P_buyer = P_seller + t
+    val t = if lv == 1 then 0.0 else pick(r, Seq(2.0, 5.0))
+    val pSeller = (a - b * t - c) / (b + d); val pBuyer = pSeller + t; val q = c + d * pSeller
+    val (what, v) = if lv == 3 then ("the equilibrium QUANTITY", q) else ("the equilibrium PRICE paid by buyers", pBuyer)
+    val tax = if t > 0 then s", where P is the price sellers receive; buyers pay P plus a per-unit tax of ${fmt(t)}" else ""
+    Task("", "economics", lv, s"Demand (as a function of the price buyers pay): Q = ${fmt(a)} - ${fmt(b)}P. Supply: Q = ${fmt(c)} + ${fmt(d)}P$tax. What is $what? " +
+      "Answer with the number (1% tolerance).", Answer.Num(v, 0.01))
+
+  val realrate: G = (r, lv) =>
+    val nom = pick(r, Seq(0.05, 0.07, 0.09)); val inf = pick(r, Seq(0.02, 0.03, 0.04)); val amount = pick(r, Seq(1000.0, 5000.0)); val years = 2 + lv
+    val v = amount * math.pow((1 + nom) / (1 + inf), years)
+    Task("", "economics", lv, s"A deposit of ${fmt(amount)} earns ${(nom * 100).round}% a year (nominal, compounded yearly); inflation is ${(inf * 100).round}% a year. " +
+      s"What is the deposit worth after $years years in PURCHASING POWER of today's money? Answer with the number (1% tolerance).", Answer.Num(v, 0.01))
+
+  val elasticity: G = (r, lv) =>
+    val p0 = pick(r, Seq(10.0, 20.0, 50.0)); val q0 = pick(r, Seq(200.0, 500.0)); val p1 = math.round(p0 * pick(r, Seq(1.1, 1.2, 0.9, 0.8)) * 100) / 100.0
+    val e = pick(r, Seq(-0.5, -1.2, -2.0))
+    val q1 = q0 * (1 + e * (p1 - p0) / p0)
+    val (what, v) = if lv == 1 then ("the new quantity demanded", q1) else ("the percent change in revenue", (p1 * q1 - p0 * q0) / (p0 * q0) * 100)
+    Task("", "economics", lv, s"Price elasticity of demand is ${fmt(e)} (assume the percentage change in quantity is the elasticity times the percentage change in price). " +
+      s"Price changes from ${fmt(p0)} to ${fmt(p1)}; quantity was ${fmt(q0)}. What is $what? Answer with the number (2% tolerance).", Answer.Num(v, 0.02))
+
   val all: Vector[(String, G)] = Vector("trace" -> trace, "loops" -> loops, "probing" -> probing, "resistors" -> resistors,
     "beam" -> beam, "amat" -> amat, "subnet" -> subnet, "projectile" -> projectile, "stoich" -> stoich, "genetics" -> genetics,
-    "modular" -> modular, "counting" -> counting, "assignment" -> assignment)
+    "modular" -> modular, "counting" -> counting, "assignment" -> assignment,
+    "breakeven" -> breakeven, "npv" -> npv, "eoq" -> eoq, "groupby" -> groupby, "stats" -> stats, "cagr" -> cagr,
+    "equilibrium" -> equilibrium, "realrate" -> realrate, "elasticity" -> elasticity)
 
 object Json:
   def esc(s: String): String = s.flatMap { case '"' => "\\\""; case '\\' => "\\\\"; case '\n' => "\\n"; case c => c.toString }

@@ -7,7 +7,7 @@ an orchestrator proposes directions, executors with small contexts work on them 
 
 Generated, not collected: each task has a prompt and an answer computed by the generator itself (simulation, closed form,
 exhaustive search). Fresh variants for any seed — no memorized benchmark. A level (1..3) raises the work a task needs.
-13 generators, 5 areas:
+22 generators, 8 areas:
 
 | area | generators |
 |---|---|
@@ -16,6 +16,9 @@ exhaustive search). Fresh variants for any seed — no memorized benchmark. A le
 | science | projectile, stoichiometry (limiting reagent), genetics (binomial over a dihybrid cross) |
 | math | modular power, constrained sequence counting |
 | logic | assignment puzzle (clues until the solution is unique) |
+| business | break-even (with tax), NPV, economic order quantity |
+| data | group-by totals over a table in the prompt, mean/median/standard deviation, growth rates |
+| economics | supply-demand equilibrium with a tax, real return after inflation, price elasticity and revenue |
 
     scala-cli run Tasks.scala --server=false -- gen --seed 1 --per 2 > tasks.jsonl      (the key is in the file)
     scala-cli run Tasks.scala --server=false -- prompts tasks.jsonl                      (what a model may see)

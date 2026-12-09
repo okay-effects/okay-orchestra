@@ -33,9 +33,20 @@ def unesc(s: String): String =
     val t0 = System.nanoTime()
     val resp = http.send(HttpRequest.newBuilder(URI.create(endpoint + "/v1/chat/completions"))
       .header("content-type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body)).build(), HttpResponse.BodyHandlers.ofString()).body()
-    val content = """"content":"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(resp).map(m => unesc(m.group(1))).getOrElse("")
+    val content = field(resp, "content")
     val toks = """"completion_tokens":(\d+)""".r.findFirstMatchIn(resp).map(_.group(1)).getOrElse("?")
     val tail = content.split("</think>").last
     w.write(s"""{"id":"$id","answer":"${esc(tail)}","tokens":$toks}\n"""); w.flush()
     System.err.println(f"[${n + 1}/${lines.size}] $id $toks tokens ${(System.nanoTime() - t0) / 1e9}%.0f s")
   w.close()
+
+/** the string value of the first `"name":"…"` in a JSON text, unescaped (a scan: a regex over a long reply overflows the stack) */
+def field(json: String, name: String): String =
+  val key = s""""$name":""""
+  val at = json.indexOf(key)
+  if at < 0 then ""
+  else
+    var i = at + key.length; val b = new StringBuilder
+    while i < json.length && json(i) != '"' do
+      if json(i) == '\\' && i + 1 < json.length then { b ++= json.substring(i, i + 2); i += 2 } else { b += json(i); i += 1 }
+    unesc(b.toString)
