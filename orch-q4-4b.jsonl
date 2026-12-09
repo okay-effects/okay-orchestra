@@ -1,0 +1,26 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":710,"planner":202,"executors":508,"nodes":3,"ending":"Answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":935,"planner":186,"executors":749,"nodes":3,"ending":"Answered"}
+{"id":"trace-L3-s7-1","answer":"4","tokens":1863,"planner":268,"executors":1595,"nodes":4,"ending":"Answered"}
+{"id":"loops-L1-s7-1","answer":"3","tokens":1833,"planner":233,"executors":1600,"nodes":3,"ending":"Answered"}
+{"id":"loops-L2-s7-1","answer":"2","tokens":2761,"planner":361,"executors":2400,"nodes":4,"ending":"Answered"}
+{"id":"loops-L3-s7-1","answer":"1","tokens":2836,"planner":436,"executors":2400,"nodes":4,"ending":"Answered"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":1385,"planner":235,"executors":1150,"nodes":3,"ending":"Answered"}
+{"id":"probing-L2-s7-1","answer":"1","tokens":987,"planner":187,"executors":800,"nodes":2,"ending":"Answered"}
+{"id":"probing-L3-s7-1","answer":"1","tokens":1779,"planner":255,"executors":1524,"nodes":3,"ending":"Answered"}
+{"id":"amat-L1-s7-1","answer":"9.8","tokens":417,"planner":118,"executors":299,"nodes":2,"ending":"Answered"}
+{"id":"beam-L2-s7-1","answer":"0.5787037037037038","tokens":906,"planner":616,"executors":290,"nodes":9,"ending":"Answered"}
+{"id":"beam-L3-s7-1","answer":"0.233","tokens":795,"planner":142,"executors":653,"nodes":2,"ending":"Answered"}
+{"id":"amat-L3-s7-1","answer":"2.01","tokens":563,"planner":270,"executors":293,"nodes":2,"ending":"Answered"}
+{"id":"resistors-L1-s7-1","answer":"","tokens":271,"planner":202,"executors":69,"nodes":4,"ending":"NoAnswer"}
+{"id":"resistors-L2-s7-1","answer":"","tokens":591,"planner":268,"executors":323,"nodes":5,"ending":"NoAnswer"}
+{"id":"resistors-L3-s7-1","answer":"","tokens":598,"planner":274,"executors":324,"nodes":5,"ending":"NoAnswer"}
+{"id":"beam-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"no plan: error: Connection refused"}
+{"id":"amat-L2-s7-1","answer":"","tokens":504,"planner":220,"executors":284,"nodes":3,"ending":"NoAnswer"}
+{"id":"subnet-L1-s7-1","answer":"10.253.49.255","tokens":1266,"planner":380,"executors":886,"nodes":4,"ending":"Answered"}
+{"id":"subnet-L2-s7-1","answer":"10.254.210.255","tokens":321,"planner":200,"executors":121,"nodes":2,"ending":"Answered"}
+{"id":"subnet-L3-s7-1","answer":"10.86.79.255","tokens":237,"planner":202,"executors":35,"nodes":2,"ending":"Answered"}
+{"id":"projectile-L1-s7-1","answer":"","tokens":159,"planner":119,"executors":40,"nodes":3,"ending":"NoAnswer"}
+{"id":"projectile-L2-s7-1","answer":"","tokens":187,"planner":187,"executors":0,"nodes":4,"ending":"NoAnswer"}
+{"id":"projectile-L3-s7-1","answer":"","tokens":256,"planner":256,"executors":0,"nodes":4,"ending":"NoAnswer"}
+{"id":"stoich-L1-s7-1","answer":"","tokens":386,"planner":386,"executors":0,"nodes":6,"ending":"NoAnswer"}
+{"id":"stoich-L2-s7-1","answer":"","tokens":347,"planner":347,"executors":0,"nodes":6,"ending":"NoAnswer"}
