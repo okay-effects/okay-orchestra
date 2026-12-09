@@ -1,0 +1,222 @@
+//> using scala 3.3.8
+// A SET OF TASKS WITH EXACT ANSWERS, made by generators: each task has a prompt and a checkable answer, computed by
+// the generator itself (simulation, closed form, exhaustive search) — no memorized benchmark, any number of fresh
+// variants, a level (1..3) that raises the work a task needs.
+//   scala-cli run Tasks.scala --server=false -- gen --seed 1 --per 2 > tasks.jsonl
+//   scala-cli run Tasks.scala --server=false -- check tasks.jsonl answers.jsonl   (answers: {"id": "...", "answer": "..."} lines)
+import scala.util.Random
+
+enum Answer:
+  case Num(v: Double, tol: Double)   // relative tolerance
+  case Str(s: String)                // exact, trimmed, lower-cased
+  case Ints(vs: List[Long])          // exactly these integers, in order
+
+final case class Task(id: String, area: String, level: Int, prompt: String, answer: Answer)
+
+object Gen:
+  type G = (Random, Int) => Task
+  private def pick[A](r: Random, xs: Seq[A]): A = xs(r.nextInt(xs.size))
+  private def fmt(d: Double): String = if d == d.toLong then d.toLong.toString else BigDecimal(d).setScale(4, BigDecimal.RoundingMode.HALF_UP).toString
+
+  // --- programming: what a program prints, how often a loop runs, where a key lands ---
+  val trace: G = (r, lv) =>
+    val a = 20 + r.nextInt(500); val n = 6 + 6 * lv + r.nextInt(6); val k = pick(r, Seq(3, 5, 7))
+    var x = BigInt(a)
+    for _ <- 1 to n do x = if x % 2 == 0 then x / 2 else x * k + 1
+    Task("", "code", lv,
+      s"A program: x = $a; repeat $n times: if x is even then x = x / 2 (integer) else x = x * $k + 1; then print x. " +
+        "What does it print? Answer with the number only.", Answer.Num(x.toDouble, 0.0))
+
+  val loops: G = (r, lv) =>
+    val n = 8 + 4 * lv + r.nextInt(8); val c = 1 + r.nextInt(3); val m = pick(r, Seq(3, 4, 5))
+    var cnt = 0L
+    for i <- 0 until n; j <- i until n; if (i + j) % m == c % m do cnt += 1
+    Task("", "code", lv, s"How many times is the statement count += 1 executed in: for i in 0 until $n: for j in i until $n: " +
+      s"if (i + j) % $m == ${c % m}: count += 1 ? Answer with the number only.", Answer.Num(cnt.toDouble, 0.0))
+
+  val probing: G = (r, lv) =>
+    val m = pick(r, Seq(11, 13, 17)) + 6 * (lv - 1) ; val k = 5 + 3 * lv
+    val keys = Seq.fill(k)(10 + r.nextInt(900)).distinct
+    val table = Array.fill(m)(-1); var last = -1
+    for key <- keys do { var i = key % m; while table(i) != -1 do i = (i + 1) % m; table(i) = key; last = i }
+    Task("", "code", lv, s"A hash table of size $m with open addressing and linear probing (step +1, wrap around), " +
+      s"h(key) = key mod $m. Keys inserted in order: ${keys.mkString(", ")}. At which index does the LAST key land? " +
+      "Answer with the index (from 0) only.", Answer.Num(last.toDouble, 0.0))
+
+  // --- engineering ---
+  val resistors: G = (r, lv) =>
+    val rs = List.fill(2 + lv)(pick(r, Seq(100, 220, 330, 470, 680, 1000)).toDouble)
+    val par = 1.0 / rs.tail.map(1.0 / _).sum
+    val total = rs.head + par
+    val v = pick(r, Seq(5.0, 9.0, 12.0))
+    Task("", "engineering", lv, s"A ${fmt(v)} V source drives resistor R1 = ${rs.head.toInt} ohm in series with a parallel group " +
+      s"of ${rs.tail.map(_.toInt).mkString(", ")} ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.",
+      Answer.Num(v / total * 1000, 0.02))
+
+  val beam: G = (r, lv) =>
+    val l = pick(r, Seq(1.0, 1.5, 2.0, 3.0)); val p = pick(r, Seq(500.0, 1000.0, 2000.0)); val e = pick(r, Seq(70.0, 200.0))
+    val b = pick(r, Seq(20.0, 30.0, 40.0)); val h = b * (1 + lv)  // mm
+    val i = b * math.pow(h, 3) / 12 * 1e-12   // m^4
+    val defl = p * math.pow(l, 3) / (48 * e * 1e9 * i) * 1000   // mm
+    Task("", "engineering", lv, s"A simply supported beam of length ${fmt(l)} m carries a point load of ${p.toInt} N at mid-span. " +
+      s"Rectangular section ${b.toInt} mm wide, ${h.toInt} mm high (bending about the horizontal axis), E = ${e.toInt} GPa. " +
+      "Maximum deflection in mm? Answer with the number (2% tolerance).", Answer.Num(defl, 0.02))
+
+  val amat: G = (r, lv) =>
+    val h1 = pick(r, Seq(0.90, 0.95)); val t1 = pick(r, Seq(1.0, 2.0)); val h2 = pick(r, Seq(0.6, 0.8)); val t2 = pick(r, Seq(8.0, 12.0))
+    val tm = pick(r, Seq(80.0, 100.0)); val h3 = 0.9
+    val a = if lv == 1 then t1 + (1 - h1) * tm
+      else if lv == 2 then t1 + (1 - h1) * (t2 + (1 - h2) * tm)
+      else t1 + (1 - h1) * (t2 + (1 - h2) * (30.0 + (1 - h3) * tm))
+    val levels = if lv == 1 then s"an L1 cache (hit rate ${fmt(h1)}, ${fmt(t1)} ns) then main memory (${fmt(tm)} ns)"
+      else if lv == 2 then s"L1 (hit ${fmt(h1)}, ${fmt(t1)} ns), L2 (hit ${fmt(h2)}, ${fmt(t2)} ns), memory (${fmt(tm)} ns)"
+      else s"L1 (hit ${fmt(h1)}, ${fmt(t1)} ns), L2 (hit ${fmt(h2)}, ${fmt(t2)} ns), L3 (hit ${fmt(h3)}, 30 ns), memory (${fmt(tm)} ns)"
+    Task("", "engineering", lv, s"A memory hierarchy: $levels. A miss goes on to the next level; each level's time is paid whenever it is accessed. " +
+      "Average memory access time in ns? Answer with the number (1% tolerance).", Answer.Num(a, 0.01))
+
+  val subnet: G = (r, lv) =>
+    val pre = 20 + r.nextInt(8) + (lv - 1); val ip = Seq(10, r.nextInt(256), r.nextInt(256), r.nextInt(256))
+    val mask = if pre == 0 then 0L else (0xFFFFFFFFL << (32 - pre)) & 0xFFFFFFFFL
+    val n = ip.foldLeft(0L)((a, b) => a * 256 + b); val net = n & mask; val bc = net | (~mask & 0xFFFFFFFFL)
+    def dotted(x: Long) = (3 to 0 by -1).map(i => (x >> (8 * i)) & 255).mkString(".")
+    Task("", "engineering", lv, s"Host ${ip.mkString(".")}/$pre: what is the BROADCAST address of its subnet? Answer as a dotted address only.",
+      Answer.Str(dotted(bc)))
+
+  // --- science ---
+  val projectile: G = (r, lv) =>
+    val v = pick(r, Seq(15.0, 20.0, 25.0, 30.0)); val ang = pick(r, Seq(30.0, 45.0, 60.0)); val h0 = if lv == 1 then 0.0 else pick(r, Seq(5.0, 10.0, 20.0))
+    val g = 9.81; val vy = v * math.sin(math.toRadians(ang)); val vx = v * math.cos(math.toRadians(ang))
+    val tFlight = (vy + math.sqrt(vy * vy + 2 * g * h0)) / g
+    val range = vx * tFlight
+    val ask = if lv == 3 then ("the horizontal distance travelled until it hits the ground, in m", range)
+      else ("the maximum height above the ground, in m", h0 + vy * vy / (2 * g))
+    Task("", "science", lv, s"A ball is thrown at ${fmt(v)} m/s at ${fmt(ang)} degrees above the horizontal from a height of ${fmt(h0)} m. " +
+      s"Ignore air resistance, g = 9.81 m/s^2. What is ${ask._1}? Answer with the number (2% tolerance).", Answer.Num(ask._2, 0.02))
+
+  val stoich: G = (r, lv) =>
+    // 2 H2 + O2 -> 2 H2O ; N2 + 3 H2 -> 2 NH3 ; CH4 + 2 O2 -> CO2 + 2 H2O
+    val rx = pick(r, Seq(("2 H2 + O2 -> 2 H2O", 2.016, 2, 31.998, 1, 18.015, 2, "H2", "O2", "H2O"),
+      ("N2 + 3 H2 -> 2 NH3", 28.014, 1, 2.016, 3, 17.031, 2, "N2", "H2", "NH3")))
+    val (eq, ma, ca, mb, cb, mp, cp, na, nb, np) = rx
+    val ga = 2.0 + r.nextInt(20); val gb = 2.0 + r.nextInt(60)
+    val molA = ga / ma; val molB = gb / mb
+    val extent = math.min(molA / ca, molB / cb)
+    val prod = extent * cp * mp
+    Task("", "science", lv, s"Reaction $eq. ${fmt(ga)} g of $na (M = $ma g/mol) react with ${fmt(gb)} g of $nb (M = $mb g/mol) completely " +
+      s"until one reagent runs out. M($np) = $mp g/mol. How many grams of $np form? Answer with the number (2% tolerance).", Answer.Num(prod, 0.02))
+
+  val genetics: G = (r, lv) =>
+    // dihybrid cross AaBb x AaBb ; probability of offspring with at least `k` dominant phenotypes combos
+    val pDom = 0.75
+    val n = 2 + lv  // offspring
+    val k = 1 + r.nextInt(n)
+    def binom(n: Int, k: Int) = (1 to k).foldLeft(1.0)((a, i) => a * (n - k + i) / i)
+    // probability exactly k of n offspring show BOTH dominant traits (9/16 each)
+    val p = 9.0 / 16
+    val pr = binom(n, k) * math.pow(p, k) * math.pow(1 - p, n - k)
+    Task("", "science", lv, s"Two AaBb parents (independent genes, A and B each completely dominant) have $n offspring. " +
+      s"What is the probability that EXACTLY $k of them show the dominant phenotype for BOTH traits? Answer as a decimal (1% tolerance).",
+      Answer.Num(pr, 0.01))
+
+  // --- math / logic (the exploration-heavy ones: several routes, a search) ---
+  val modular: G = (r, lv) =>
+    val m = pick(r, Seq(7, 11, 13, 17, 19)); val a = 2 + r.nextInt(30); val e = (10 + r.nextInt(90)) * math.pow(10, lv - 1).toLong
+    val ans = BigInt(a).modPow(BigInt(e), BigInt(m))
+    Task("", "math", lv, s"What is $a^$e mod $m ? Answer with the number only.", Answer.Num(ans.toDouble, 0.0))
+
+  val counting: G = (r, lv) =>
+    val n = 5 + lv + r.nextInt(2); val s = 10 + 3 * lv + r.nextInt(5); val cap = 4 + lv
+    // number of ordered n-tuples of integers in 1..cap with sum exactly s and no two neighbours equal
+    var cnt = 0L
+    def go(i: Int, sum: Int, prev: Int): Unit =
+      if i == n then { if sum == s then cnt += 1 }
+      else for v <- 1 to cap if v != prev && sum + v <= s do go(i + 1, sum + v, v)
+    go(0, 0, -1)
+    Task("", "math", lv, s"Count the sequences of $n integers, each from 1 to $cap, whose sum is exactly $s and in which no two neighbouring " +
+      "numbers are equal. Answer with the number only.", Answer.Num(cnt.toDouble, 0.0))
+
+  val assignment: G = (r, lv) =>
+    val names = Vector("Ann", "Bob", "Cy", "Dee", "Eli", "Fay").take(3 + lv)
+    val jobs = Vector("pilot", "nurse", "chef", "judge", "poet", "clerk").take(3 + lv)
+    def perms(n: Int): List[List[Int]] = (0 until n).toList.permutations.toList
+    val ps = perms(names.size)
+    // clues until the solution is unique
+    val truth = ps(r.nextInt(ps.size))
+    var cands = ps; val clues = scala.collection.mutable.ListBuffer.empty[String]
+    while cands.size > 1 && clues.size < 12 do
+      val i = r.nextInt(names.size); val j = r.nextInt(jobs.size)
+      val holds = truth(i) == j
+      val kept = cands.filter(p => (p(i) == j) == holds)
+      if kept.size < cands.size then
+        cands = kept
+        clues += (if holds then s"${names(i)} is the ${jobs(j)}." else s"${names(i)} is not the ${jobs(j)}.")
+    // an either/or clue style would be harder; kept simple: plain facts and exclusions
+    val who = r.nextInt(names.size)
+    Task("", "logic", lv, s"${names.size} people (${names.mkString(", ")}) have ${names.size} different jobs (${jobs.mkString(", ")}), one each. " +
+      s"Facts: ${clues.mkString(" ")} Which job does ${names(who)} have? Answer with one word.", Answer.Str(jobs(truth(who))))
+
+  val all: Vector[(String, G)] = Vector("trace" -> trace, "loops" -> loops, "probing" -> probing, "resistors" -> resistors,
+    "beam" -> beam, "amat" -> amat, "subnet" -> subnet, "projectile" -> projectile, "stoich" -> stoich, "genetics" -> genetics,
+    "modular" -> modular, "counting" -> counting, "assignment" -> assignment)
+
+object Json:
+  def esc(s: String): String = s.flatMap { case '"' => "\\\""; case '\\' => "\\\\"; case '\n' => "\\n"; case c => c.toString }
+  def task(t: Task): String =
+    val a = t.answer match
+      case Answer.Num(v, tol) => s"""{"kind":"num","value":$v,"tol":$tol}"""
+      case Answer.Str(s) => s"""{"kind":"str","value":"${esc(s)}"}"""
+      case Answer.Ints(vs) => s"""{"kind":"ints","value":[${vs.mkString(",")}]}"""
+    s"""{"id":"${t.id}","area":"${t.area}","level":${t.level},"prompt":"${esc(t.prompt)}","answer":$a}"""
+
+def check(a: Answer, reply: String): Boolean =
+  val g = reply.trim
+  a match
+    case Answer.Str(s) => g.toLowerCase.stripSuffix(".").split("\\s+").lastOption.contains(s.toLowerCase) || g.toLowerCase.stripSuffix(".") == s.toLowerCase
+    case Answer.Num(v, tol) =>
+      // the last number in the reply is the answer (models explain before they answer)
+      val nums = """-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?""".r.findAllIn(g.replace(",", "")).toList
+      nums.lastOption.flatMap(_.toDoubleOption).exists(x => math.abs(x - v) <= tol * math.abs(v) + 1e-9)
+    case Answer.Ints(vs) => """-?\d+""".r.findAllIn(g).map(_.toLong).toList == vs
+
+/** a task line back: its id, area, level and answer (the key stays in the tasks file; a runner sends the prompt only) */
+def readTask(line: String): (String, String, Int, Answer) =
+  def str(k: String) = s""""$k"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)"""".r.findFirstMatchIn(line).map(_.group(1)).get
+  val ans = line.substring(line.indexOf("\"answer\":") + 9)
+  val kind = """"kind":"(\w+)"""".r.findFirstMatchIn(ans).map(_.group(1)).get
+  val a = kind match
+    case "num" => Answer.Num(""""value":(-?[\d.eE+-]+)""".r.findFirstMatchIn(ans).get.group(1).toDouble,
+      """"tol":([\d.eE+-]+)""".r.findFirstMatchIn(ans).get.group(1).toDouble)
+    case "str" => Answer.Str(""""value":"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(ans).get.group(1))
+    case _ => Answer.Ints(""""value":\[([^\]]*)\]""".r.findFirstMatchIn(ans).get.group(1).split(",").filter(_.nonEmpty).map(_.trim.toLong).toList)
+  (str("id"), str("area"), """"level":(\d)""".r.findFirstMatchIn(line).get.group(1).toInt, a)
+
+@main def main(args: String*): Unit =
+  args.toList match
+    case "gen" :: rest =>
+      val opt = rest.grouped(2).collect { case List(k, v) => k -> v }.toMap
+      val seed = opt.getOrElse("--seed", "1").toLong; val per = opt.getOrElse("--per", "2").toInt
+      val levels = opt.getOrElse("--levels", "1,2,3").split(",").map(_.toInt).toList
+      val r = new Random(seed)
+      for (name, g) <- Gen.all; lv <- levels; i <- 1 to per do
+        val t = g(r, lv)
+        println(Json.task(t.copy(id = s"$name-L$lv-s$seed-$i")))
+    case "prompts" :: tasksFile :: _ =>   // only what a model may see: {"id", "prompt"}
+      for l <- scala.io.Source.fromFile(tasksFile).getLines() if l.trim.nonEmpty do
+        val p = """"prompt":"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(l).get.group(1)
+        println(s"""{"id":"${readTask(l)._1}","prompt":"$p"}""")
+    case "oracle" :: tasksFile :: _ =>   // the key as answers: a self-test of the checker
+      for l <- scala.io.Source.fromFile(tasksFile).getLines() if l.trim.nonEmpty do
+        val (id, _, _, a) = readTask(l)
+        val v = a match { case Answer.Num(x, _) => x.toString; case Answer.Str(s) => s; case Answer.Ints(vs) => vs.mkString(" ") }
+        println(s"""{"id":"$id","answer":"$v"}""")
+    case "check" :: tasksFile :: answersFile :: _ =>
+      val tasks = scala.io.Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).map(readTask).toList
+      val reply = scala.io.Source.fromFile(answersFile).getLines().filter(_.trim.nonEmpty).map { l =>
+        val id = """"id"\s*:\s*"([^"]*)"""".r.findFirstMatchIn(l).map(_.group(1)).get
+        val ans = """"answer"\s*:\s*"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(l).map(_.group(1).replace("\\n", "\n").replace("\\\"", "\"")).getOrElse("")
+        id -> ans }.toMap
+      val rows = tasks.map((id, area, lv, a) => (area, lv, reply.get(id).exists(check(a, _))))
+      println(f"${rows.count(_._3)}/${rows.size} correct")
+      for (area, rs) <- rows.groupBy(_._1).toList.sortBy(_._1) do
+        println(f"  $area%-12s ${rs.count(_._3)}/${rs.size}  " + (1 to 3).map(l => s"L$l ${rs.count(x => x._2 == l && x._3)}/${rs.count(_._2 == l)}").mkString("  "))
+    case _ => println("usage: gen --seed S --per N [--levels 1,2,3] | prompts tasks.jsonl | check tasks.jsonl answers.jsonl")
