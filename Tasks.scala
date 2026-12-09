@@ -301,11 +301,28 @@ def readTask(line: String): (String, String, Int, Answer) =
     case "check" :: tasksFile :: answersFile :: _ =>
       val tasks = scala.io.Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).map(readTask).toList
       val reply = scala.io.Source.fromFile(answersFile).getLines().filter(_.trim.nonEmpty).map { l =>
-        val id = """"id"\s*:\s*"([^"]*)"""".r.findFirstMatchIn(l).map(_.group(1)).get
-        val ans = """"answer"\s*:\s*"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(l).map(_.group(1).replace("\\n", "\n").replace("\\\"", "\"")).getOrElse("")
+        val id = field(l, "id")
+        val ans = field(l, "answer")
         id -> ans }.toMap
       val rows = tasks.map((id, area, lv, a) => (area, lv, reply.get(id).exists(check(a, _))))
       println(f"${rows.count(_._3)}/${rows.size} correct")
       for (area, rs) <- rows.groupBy(_._1).toList.sortBy(_._1) do
         println(f"  $area%-12s ${rs.count(_._3)}/${rs.size}  " + (1 to 3).map(l => s"L$l ${rs.count(x => x._2 == l && x._3)}/${rs.count(_._2 == l)}").mkString("  "))
     case _ => println("usage: gen --seed S --per N [--levels 1,2,3] | prompts tasks.jsonl | check tasks.jsonl answers.jsonl")
+
+/** the string value of the first `"name":"…"` in a JSON line, unescaped — a scan (a regex over a long reply overflows the stack) */
+def field(json: String, name: String): String =
+  val key = s""""$name":""""
+  val at = json.indexOf(key)
+  if at < 0 then ""
+  else
+    val b = new StringBuilder; var i = at + key.length
+    while i < json.length && json(i) != '"' do
+      if json(i) == '\\' && i + 1 < json.length then
+        json(i + 1) match
+          case 'n' => b += '\n'; i += 2
+          case 't' => b += '\t'; i += 2
+          case 'u' => b += Integer.parseInt(json.substring(i + 2, i + 6), 16).toChar; i += 6
+          case c => b += c; i += 2
+      else { b += json(i); i += 1 }
+    b.toString
