@@ -60,6 +60,25 @@ A survey of the projects (2026-12-10) for components to reuse instead of writing
 Gaps to fill: transcendentals (`sin`, `cos`, `ln`, `exp`) and non-integer powers in exact form, a units-aware
 tokenizer matching `$id`, `min`/`max`, statistics.
 
+## Handoff: the `calc` subsystem onto okay-teach (for the calculator agent)
+
+The interface stays `Subsystem` (Exact.scala): `language: Language(name, use, writing, device)`,
+`check(source, inputs): Either[Refusal, Unit]`, `run(Request): Either[Refusal, Answer]`; inputs are `Datum`s
+(Int/Num/Rat/Bool/Str/Seq) by node id. `Exact.standard` is the only extension point: one class and one line.
+
+Reuse from `okay-teach/equations`:
+- `Rational` for exact fractions (not Double) and `Quantity`/`Units` for SI dimensions ("100 km/h");
+- `Expr.parse`/`eval` as the expression core (it reports exactness), `Expr.isolate` and `Theory.solve` for a goal
+  that is an equation for one unknown;
+- its tests as the starting point.
+
+Keep: `$id` (an input by a node's id), `min`/`max` and the functions `Calc` has today, and a `Refusal.Syntax` that
+names the position (the planner repairs from it). `Datum.Rat` already crosses the line.
+New code needed: transcendentals (`sin`, `cos`, `ln`, `exp`) in exact form, non-integer powers, statistics.
+
+Acceptance: ExactSuite green (the registry, check/run, the promotion test), the current calc tests still pass (or
+the old `CalcSystem` stays registered beside the new one), then a traced A/B on the 39 tasks.
+
 ## The harness
 
 okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with the plan and each node's result
