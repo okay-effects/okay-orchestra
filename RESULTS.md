@@ -98,3 +98,18 @@ okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with
    - coordinate with it.
 2. A traced A/B after the promotion: does the arithmetic-failure count fall?
 3. The answer node: never Failed while a dependency is Proved.
+
+## calc is on okay-teach now (2026-12-10, okay-weft cb2c8fa+, okay-teach equations)
+
+`CalcSystem` (Exact.scala) runs on `okay-teach-equations` (JVM + Scala.js + now Native; published to ivy-local 0.1.0):
+- exact `Rational` (1/3 + 1/6 = 1/2; 0.1 + 0.2 = 3/10), a decimal only when a step must be one (sqrt of a non-square,
+  `sin`, `ln`, `exp`, a non-integer power — 15 significant digits, flagged inexact);
+- `Expr` reads `$id`, `1.5e3`, `min max abs floor ceil round`, `pi`, `30°`, any power, `5[V] / 100[ohm]`;
+- SI dimensions checked at run (`5[V] + 2[A]` is refused with "adds V to A"); an input may be text with a unit
+  ("10 m/s"); `... in mA` answers in a unit;
+- an equation for one unknown (`$total = $price * x + 5`) is inverted with `Expr.isolate` and solved;
+- `check` refuses an unknown id before the plan runs (names the ids known).
+The interface is unchanged (`Subsystem`, `Language`, `Request`, `Datum`); `Calc.scala` is gone. Prog got f-strings,
+format specs (`.2f ,.1f .3g e 03d`) and `%` formatting — the 4B writes them in nearly every physics program.
+Open: the traced A/B on the 39 (running, /tmp/ab-trace.jsonl); the resistors case where the planner scopes a `prog`
+node to a sub-step and the program computes the whole thing (value 0.0 passed on).
