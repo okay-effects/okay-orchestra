@@ -218,6 +218,20 @@ object Gen:
       "Answer with the number (2% tolerance).", Answer.Num(answer, 0.02))
 
   // --- economics ---
+  // --- units: the data in one unit, the answer in another (what an exact calc with SI dimensions is for) ---
+  val speed: G = (r, lv) =>
+    val kmh = pick(r, Seq(36, 54, 72, 90, 108)) + 6 * (lv - 1)
+    val s = pick(r, Seq(2.5, 4.0, 7.5)) * lv
+    Task("", "engineering", lv, s"A car goes at $kmh km/h for ${fmt(s)} s at a constant speed. How far does it go, " +
+      s"in meters? Answer with the number only (m).", Answer.Num(kmh / 3.6 * s, 0.01))
+
+  val pressure: G = (r, lv) =>
+    val f = pick(r, Seq(120.0, 240.0, 360.0, 480.0)) * lv
+    val a = pick(r, Seq(4.0, 6.0, 8.0))
+    // N over cm^2: Pa = f / (a * 1e-4); the answer in kPa
+    Task("", "engineering", lv, s"A force of ${fmt(f)} N presses on an area of ${fmt(a)} cm2. What is the pressure, " +
+      s"in kPa? Answer with the number only (kPa).", Answer.Num(f / (a * 1e-4) / 1000, 0.01))
+
   val equilibrium: G = (r, lv) =>
     val a = 100.0 + r.nextInt(100); val b = 1.0 + r.nextInt(3); val c = 10.0 + r.nextInt(20); val d = 1.0 + r.nextInt(3)
     // demand Q = a - b P_buyer ; supply Q = c + d P_seller ; P_buyer = P_seller + t
@@ -246,7 +260,8 @@ object Gen:
     "beam" -> beam, "amat" -> amat, "subnet" -> subnet, "projectile" -> projectile, "stoich" -> stoich, "genetics" -> genetics,
     "modular" -> modular, "counting" -> counting, "assignment" -> assignment,
     "breakeven" -> breakeven, "npv" -> npv, "eoq" -> eoq, "groupby" -> groupby, "stats" -> stats, "cagr" -> cagr,
-    "equilibrium" -> equilibrium, "realrate" -> realrate, "elasticity" -> elasticity)
+    "equilibrium" -> equilibrium, "realrate" -> realrate, "elasticity" -> elasticity,
+    "speed" -> speed, "pressure" -> pressure)
 
 object Json:
   def esc(s: String): String = s.flatMap { case '"' => "\\\""; case '\\' => "\\\\"; case '\n' => "\\n"; case c => c.toString }
