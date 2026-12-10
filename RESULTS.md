@@ -41,12 +41,24 @@ orchestrator 1, neither 3.
 
 ## Symbolic sub-systems (the direction)
 
-Exact arithmetic as a tool already exists (`weft.graph.Calc`: numbers, `+ - * / ^ ( ) sqrt ln exp abs min max`, `$id`
-of an earlier node), and the planner is told to use `calc` for all arithmetic - but it still sends arithmetic to model
-nodes (`25*sin(30°)` was a model node). The direction: a planner that must route every computation to exact nodes,
-and a `calc` that is actually a symbolic subsystem (units, `sin/cos`, rationals, maybe a CAS), instead of the model's
-mental arithmetic. Components for this exist across the projects (okay-desk was named as one place to look) - to be
-surveyed before writing another calculator by hand.
+Exact arithmetic as a tool already exists (`weft.graph.Calc` behind `Exact`'s `calc` subsystem), and the planner is
+told to use it for all arithmetic — yet it still sends arithmetic to model nodes (`25*sin(30°)` was one). Since
+2026-12-10 the engine also **promotes** a model node whose goal is an expression the exact subsystems accept into a
+`calc` node (`Planning.promote`, a derive node only: a check's "no" is the model's judgement), so the routing does
+not depend on the planner obeying the prompt. It leans on `Calc.eval`, so a better calculator (another agent's, in
+progress) is picked up as it grows.
+
+A survey of the projects (2026-12-10) for components to reuse instead of writing another calculator:
+- **okay-teach/equations** (the most reusable): `Rational` exact fractions, `Dim`/`SiUnit`/`Units`/`Quantity` (SI
+  dimensions, parsing "100 km/h"), `Expr` (parse + exact eval with an inexact flag, dimension check, `isolate`), and
+  `Theory` (laws as data, a solver with derivation steps). Tested; used by its Kinematics domain.
+- **okay-desk**: `know/Arithmetic` (an exact Ratio calculator) and `know/Formal` (an exact constraint solver).
+- **okay-inlay**: `Units` (points, calendar). **okay-invest**: `irr`, volatility. **scalascript**: `Money`.
+  **okay-tax**: BigDecimal payroll.
+- **No CAS, no polynomial algebra, no general equation solver** anywhere else.
+
+Gaps to fill: transcendentals (`sin`, `cos`, `ln`, `exp`) and non-integer powers in exact form, a units-aware
+tokenizer matching `$id`, `min`/`max`, statistics.
 
 ## The harness
 
@@ -59,10 +71,11 @@ okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with
   text-written numbers too; `pick` coerces to its schema.
 - Verified 2026-12-10 with the trace on the three tasks that failed from it: probing L1 -> 8, probing L2 -> 5,
   stoich L1 -> 4.863568215892054 - all correct, all Answered (before: two NoAnswer and a wrong answer).
+- `Planning.promote`: a model derive node whose goal is an exact expression runs as `calc` (ExactSuite).
 
 ## Next
 
-1. The planner prompt: arithmetic only in `calc` nodes; `sin/cos` and units in `Calc`.
-2. The answer node: never Failed while a dependency is Proved.
-3. Survey the existing symbolic components (okay-desk, others) before extending `Calc`.
-4. A clean A/B again after these, traced, on the same 39 tasks.
+1. Reuse okay-teach's `Rational`/`Quantity`/`Expr` as the calc core (units included), once the new calculator lands
+   - coordinate with it.
+2. A traced A/B after the promotion: does the arithmetic-failure count fall?
+3. The answer node: never Failed while a dependency is Proved.
