@@ -94,10 +94,12 @@ okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with
 
 ## Next
 
-1. Reuse okay-teach's `Rational`/`Quantity`/`Expr` as the calc core (units included), once the new calculator lands
-   - coordinate with it.
-2. A traced A/B after the promotion: does the arithmetic-failure count fall?
+1. DONE (2026-12-11, another agent's cb2c8fa): `calc` runs on okay-teach's equations (exact fractions, SI units,
+   dimension checks, "in unit", equations inverted) and `Prog` has f-strings, format specs and printf.
+2. A traced A/B after the promotion: does the arithmetic-failure count fall? (needs the machine quiet)
 3. The answer node: never Failed while a dependency is Proved.
+4. Plan granularity: 4 nodes against 8 on the same tasks (needs the machine).
+5. Attribution tooling: read ORCH_TRACE and say per task - a bad plan, a failed node, or the assembly.
 
 ## calc is on okay-teach now (2026-12-10, okay-weft cb2c8fa+, okay-teach equations)
 
