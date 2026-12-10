@@ -1,0 +1,39 @@
+{"id":"trace-L1-s7-1","answer":"","tokens":967,"planner":967,"executors":0,"nodes":0,"ending":"no plan: JSON at 1670: ',' or ']' expected"}
+{"id":"trace-L2-s7-1","answer":"","tokens":1484,"planner":1484,"executors":0,"nodes":0,"ending":"no plan: JSON at 2568: ',' or ']' expected"}
+{"id":"trace-L3-s7-1","answer":"","tokens":2837,"planner":2030,"executors":807,"nodes":31,"ending":"OutOfRounds"}
+{"id":"loops-L1-s7-1","answer":"30","tokens":2830,"planner":286,"executors":2544,"nodes":6,"ending":"Answered"}
+{"id":"loops-L2-s7-1","answer":"","tokens":347,"planner":347,"executors":0,"nodes":0,"ending":"no plan: the plan breaks the rules: NoAnswer"}
+{"id":"loops-L3-s7-1","answer":"22","tokens":2809,"planner":292,"executors":2517,"nodes":6,"ending":"Answered"}
+{"id":"probing-L1-s7-1","answer":"7","tokens":2433,"planner":384,"executors":2049,"nodes":11,"ending":"Answered"}
+{"id":"probing-L2-s7-1","answer":"","tokens":1303,"planner":589,"executors":714,"nodes":14,"ending":"NoAnswer"}
+{"id":"probing-L3-s7-1","answer":"","tokens":12000,"planner":12000,"executors":0,"nodes":0,"ending":"no plan: JSON at 1752: end of input expected"}
+{"id":"resistors-L1-s7-1","answer":"6.909990464213159","tokens":949,"planner":583,"executors":366,"nodes":9,"ending":"Answered"}
+{"id":"resistors-L2-s7-1","answer":"","tokens":6326,"planner":6326,"executors":0,"nodes":0,"ending":"no plan: JSON at 578: ',' or ']' expected"}
+{"id":"resistors-L3-s7-1","answer":"","tokens":413,"planner":413,"executors":0,"nodes":0,"ending":"no plan: JSON at 676: ',' or '}' expected"}
+{"id":"beam-L1-s7-1","answer":"1","tokens":640,"planner":283,"executors":357,"nodes":9,"ending":"Answered"}
+{"id":"beam-L2-s7-1","answer":"","tokens":963,"planner":592,"executors":371,"nodes":9,"ending":"NoAnswer"}
+{"id":"beam-L3-s7-1","answer":"1","tokens":669,"planner":283,"executors":386,"nodes":9,"ending":"Answered"}
+{"id":"amat-L1-s7-1","answer":"","tokens":338,"planner":338,"executors":0,"nodes":0,"ending":"no plan: JSON at 255: ':' expected"}
+{"id":"amat-L2-s7-1","answer":"1.0882","tokens":1335,"planner":242,"executors":1093,"nodes":7,"ending":"Answered"}
+{"id":"amat-L3-s7-1","answer":"2.360000000000001","tokens":922,"planner":753,"executors":169,"nodes":11,"ending":"Answered"}
+{"id":"subnet-L1-s7-1","answer":"The","tokens":990,"planner":674,"executors":316,"nodes":10,"ending":"Answered"}
+{"id":"subnet-L2-s7-1","answer":"","tokens":1429,"planner":386,"executors":1043,"nodes":4,"ending":"NoAnswer"}
+{"id":"subnet-L3-s7-1","answer":"10.86.77.223","tokens":1055,"planner":144,"executors":911,"nodes":4,"ending":"Answered"}
+{"id":"projectile-L1-s7-1","answer":"3.2294393476044854","tokens":507,"planner":228,"executors":279,"nodes":4,"ending":"Answered"}
+{"id":"projectile-L2-s7-1","answer":"35.29","tokens":884,"planner":199,"executors":685,"nodes":6,"ending":"Answered"}
+{"id":"projectile-L3-s7-1","answer":"1","tokens":802,"planner":149,"executors":653,"nodes":5,"ending":"Answered"}
+{"id":"stoich-L1-s7-1","answer":"","tokens":627,"planner":415,"executors":212,"nodes":6,"ending":"NoAnswer"}
+{"id":"stoich-L2-s7-1","answer":"","tokens":431,"planner":243,"executors":188,"nodes":6,"ending":"NoAnswer"}
+{"id":"stoich-L3-s7-1","answer":"2897.71275","tokens":752,"planner":411,"executors":341,"nodes":6,"ending":"Answered"}
+{"id":"genetics-L1-s7-1","answer":"0.8093","tokens":1260,"planner":465,"executors":795,"nodes":7,"ending":"Answered"}
+{"id":"genetics-L2-s7-1","answer":"","tokens":535,"planner":247,"executors":288,"nodes":7,"ending":"NoAnswer"}
+{"id":"genetics-L3-s7-1","answer":"0.056313514709472656","tokens":441,"planner":193,"executors":248,"nodes":6,"ending":"Answered"}
+{"id":"modular-L1-s7-1","answer":"","tokens":1897,"planner":262,"executors":1635,"nodes":8,"ending":"NoAnswer"}
+{"id":"modular-L2-s7-1","answer":"1","tokens":248,"planner":135,"executors":113,"nodes":4,"ending":"Answered"}
+{"id":"modular-L3-s7-1","answer":"1","tokens":216,"planner":99,"executors":117,"nodes":3,"ending":"Answered"}
+{"id":"counting-L1-s7-1","answer":"-1","tokens":9726,"planner":6276,"executors":3450,"nodes":7,"ending":"Answered"}
+{"id":"counting-L2-s7-1","answer":"","tokens":6057,"planner":6057,"executors":0,"nodes":0,"ending":"no plan: the plan breaks the rules: NoAnswer; TooFewLevels(1,2)"}
+{"id":"counting-L3-s7-1","answer":"","tokens":505,"planner":505,"executors":0,"nodes":0,"ending":"no plan: JSON at 1323: ',' or ']' expected"}
+{"id":"assignment-L1-s7-1","answer":"","tokens":297,"planner":297,"executors":0,"nodes":0,"ending":"no plan: JSON at 488: ',' or ']' expected"}
+{"id":"assignment-L2-s7-1","answer":"","tokens":6228,"planner":6228,"executors":0,"nodes":0,"ending":"no plan: JSON at 20712: ',' or ']' expected"}
+{"id":"assignment-L3-s7-1","answer":"","tokens":393,"planner":393,"executors":0,"nodes":0,"ending":"no plan: JSON at 642: ',' or ']' expected"}

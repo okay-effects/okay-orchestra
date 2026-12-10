@@ -24,3 +24,16 @@
 {"id":"projectile-L3-s7-1","answer":"","tokens":256,"planner":256,"executors":0,"nodes":4,"ending":"NoAnswer"}
 {"id":"stoich-L1-s7-1","answer":"","tokens":386,"planner":386,"executors":0,"nodes":6,"ending":"NoAnswer"}
 {"id":"stoich-L2-s7-1","answer":"","tokens":347,"planner":347,"executors":0,"nodes":6,"ending":"NoAnswer"}
+{"id":"stoich-L3-s7-1","answer":"","tokens":280,"planner":280,"executors":0,"nodes":5,"ending":"NoAnswer"}
+{"id":"genetics-L1-s7-1","answer":"","tokens":215,"planner":215,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"genetics-L2-s7-1","answer":"","tokens":202,"planner":202,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"genetics-L3-s7-1","answer":"","tokens":174,"planner":174,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"modular-L1-s7-1","answer":"","tokens":176,"planner":176,"executors":0,"nodes":4,"ending":"NoAnswer"}
+{"id":"modular-L2-s7-1","answer":"","tokens":283,"planner":283,"executors":0,"nodes":4,"ending":"NoAnswer"}
+{"id":"modular-L3-s7-1","answer":"","tokens":179,"planner":179,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"counting-L1-s7-1","answer":"","tokens":276,"planner":276,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"counting-L2-s7-1","answer":"","tokens":251,"planner":251,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"counting-L3-s7-1","answer":"","tokens":545,"planner":545,"executors":0,"nodes":2,"ending":"NoAnswer"}
+{"id":"assignment-L1-s7-1","answer":"","tokens":121,"planner":121,"executors":0,"nodes":2,"ending":"NoAnswer"}
+{"id":"assignment-L2-s7-1","answer":"","tokens":697,"planner":697,"executors":0,"nodes":3,"ending":"NoAnswer"}
+{"id":"assignment-L3-s7-1","answer":"","tokens":129,"planner":129,"executors":0,"nodes":2,"ending":"NoAnswer"}
