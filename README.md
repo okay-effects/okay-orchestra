@@ -27,6 +27,25 @@ exhaustive search). Fresh variants for any seed — no memorized benchmark. A le
 
 ## Baseline (`Run.scala`): one request per task, plain chain of thought, against okay-mlx or `weft serve`.
 
+## The orchestrator (the LOrE idea)
+
+The harness is okay-weft's: `weft/graph/src/main/scala/weft/graph/Orchestrate.scala` (`Planning`, the command
+`weft.graph.orchestrate`) — a planner writes a JSON plan (grammar-decoded for the planner model: nodes of kind
+derive/check/merge/answer, how model/calc/vote/pick, with deps), the engine runs it level by level with small
+executors, and the answers are written in this project's checker format with the planner's and the executors' tokens
+counted apart (the `orch-*.jsonl` runs):
+
+    sbt "graph/runMain weft.graph.orchestrate <planner-url> <planner-model> <executor-url> <executor-model> \
+      tasks1.jsonl answers.jsonl [limit]"
+
+## One run against another (`Analyze.scala`)
+
+    scala-cli run Tasks.scala Analyze.scala --server=false --main-class analyze -- \
+      tasks1.jsonl base-4b.jsonl orch-q4-grammar.jsonl
+
+Per task: the baseline right, the orchestrator right, its tokens and plan nodes. Then the counts (both, only one of
+them, neither) and the tokens of right against wrong orchestrator answers.
+
 ## Growing it
 
 New generators go in `Gen.all`, by direction (programming: debug/spec-to-code with hidden tests; engineering: units,
