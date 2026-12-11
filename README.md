@@ -43,6 +43,9 @@ it is; a resumed run skips it. The trace is written beside the answers as `<answ
 moves it, `-` writes none). `ORCH_EXTEND=0` keeps the plan as it was planned: by default the planner is asked after each
 level whether the plan should change (an extension that breaks the rules is dropped and counted; `Run.execute` takes
 the host). `ORCH_MAX_NODES=4` caps the plan's size (8 by default) - the granularity A/B is the same run at 4 and at 8.
+The planner asks the plan grammar of every endpoint and runs as `weft/<model>` when the gateway lists that alias (the
+grammar decodes there); a second role on the same endpoint takes the first's model (`Chat.oneModel`), so one gateway
+holds one big model.
 
 ## One run against another (`Analyze.scala`)
 
