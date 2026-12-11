@@ -156,3 +156,10 @@ computed, then a thinker's "verify" disagreed and the run ran out of steps with 
 program is one chance for a slip (counting DPs gave 22212 and 12836). The first run of agentic4 was cut four times by
 model-service updates: clients now wait out restarts (Post retries, tasks that ended in an error are redone).
 Left: math (counting, 2 wrong), engineering (rounding: answers 40 for 40.2, 18 for 18.2: the task wants more digits).
+
+**agentic5 (2026-12-11): 37/39**, above the monolith's 35/39: code 9/9, engineering 12/12, logic 3/3, science 9/9, math 4/6.
+Two causes found by reading traces and fixed in the Solver/Prog: (1) the controller dictated the formula in the compute
+goal and all three programs copied its slip (amat: 2.91 "3 of 3 agree" against the right 3.2): a goal now says WHAT is
+asked, never the method, and a compute that differs from a think is computed again without a method; (2) `itertools.product(
+..., repeat=n)` was unsupported in Prog, so every brute-force count was refused. Left: counting L2, L3 (constrained
+sequence counts, the programs disagree).
