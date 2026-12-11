@@ -85,6 +85,10 @@ okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with
 (status, value, tokens, the executor's own text)
 - where a wrong answer came from. The trace is written by default beside the answers (`<answers>.trace.jsonl`; `ORCH_TRACE=-` writes none).
 
+Planning is repaired before it is refused (a missing answer node, an unknown dependency), and a planning that still
+fails runs a two-node fallback (the problem in one executor node, picked) with the ending marked `fallback (...)` - a
+weak planner is a weak run, not no run.
+
 ### A run file's header (agreed 2026-12-11)
 
 The first line of every run file says what made it, so a run is reproducible from itself:
