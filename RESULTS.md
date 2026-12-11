@@ -167,3 +167,8 @@ goal and all three programs copied its slip (amat: 2.91 "3 of 3 agree" against t
 asked, never the method, and a compute that differs from a think is computed again without a method; (2) `itertools.product(
 ..., repeat=n)` was unsupported in Prog, so every brute-force count was refused. Left: counting L2, L3 (constrained
 sequence counts, the programs disagree).
+
+**agentic6 (2026-12-11): 38/39** (monolith 35/39): the coder's recipe now says a counting program checks its DP against a
+brute force on a small instance first; counting-L2 became right (1451). Left: counting-L3 (22212 against 12836: two
+DP slips that agree with each other's neighbours, not with each other). Everything but that task is decided by the right
+instrument: code, science, logic, engineering all complete.
