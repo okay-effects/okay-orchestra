@@ -1,7 +1,8 @@
 //> using scala 3.3.8
 // WHERE A WRONG ORCHESTRATOR ANSWER CAME FROM, read from the trace (Orchestrate's ORCH_TRACE, now written by default
-// beside the answers as <answers>.trace.jsonl): a task is ok, a bad plan, a failed node, an assembly (a node had the
-// right value, the answer did not) or a wrong value in a node (the plan's or the executor's - the goals judge that).
+// beside the answers as <answers>.trace.jsonl): a task is ok, a bad plan (none or refused), a failed node, an assembly
+// (the answer node failed while a node had the right value) or a wrong final step (the answer node gave another value).
+// The answer node is found by its kind, not by its place, so extension nodes do not confuse it.
 //   scala-cli run Tasks.scala Trace.scala --server=false --main-class attribute -- tasks1.jsonl orch-q4-q4.jsonl.trace.jsonl
 import scala.io.Source
 
@@ -17,10 +18,16 @@ def unesc(s: String): String =
     else { b += s(i); i += 1 }
   b.toString
 
-/** every string value of a key, in order (a node's `value`, `status`) */
+/** every string value of a key, in order (a node's `value`, `status`, `kind`) */
 def all(json: String, key: String): Vector[String] =
   val r = (""""""" + key + """":"((?:[^"\\]|\\.)*)"""").r
   r.findAllMatchIn(json).map(m => unesc(m.group(1))).toVector
+
+/** the number after `"name":` (a scan, as `all` for strings) */
+def number(json: String, name: String): String =
+  val key = s""""$name":"""
+  val at = json.indexOf(key)
+  if at < 0 then "" else json.substring(at + key.length).takeWhile(c => c.isDigit || c == '.' || c == '-')
 
 @main def attribute(tasksFile: String, traceFile: String): Unit =
   /** a run's first line is a header (the models, the parameters): it has no id */
@@ -28,7 +35,7 @@ def all(json: String, key: String): Vector[String] =
   val tasks = Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader).map(readTask).toList
   val traces = Source.fromFile(traceFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader)
     .map(l => field(l, "id") -> l).toMap
-  val counts = scala.collection.mutable.LinkedHashMap.empty[String, Int].withDefaultValue(0)
+  val by = scala.collection.mutable.LinkedHashMap.empty[String, Vector[String]].withDefaultValue(Vector.empty)
   for (id, area, lv, a) <- tasks do
     val (kind, detail) = traces.get(id) match
       case None => ("no trace", "")
@@ -37,17 +44,22 @@ def all(json: String, key: String): Vector[String] =
         val ending = field(l, "ending")
         val values = all(l, "value")
         val statuses = all(l, "status")
+        val ai = all(l, "kind").indexOf("Answer")
+        val ansStatus = if ai >= 0 && ai < statuses.size then statuses(ai) else ""
         val proved = values.exists(v => check(a, v))
-        val failed = statuses.contains("Failed")
-        val failedLast = statuses.lastOption.contains("Failed")
+        val ext = number(l, "extensions"); val refused = number(l, "refused")
         val kind =
           if check(a, answer) then "ok"
           else if ending.startsWith("no plan") || ending.startsWith("Rejected") then "plan"
-          else if proved && failedLast then "assembly"
+          else if proved && ansStatus == "Failed" then "assembly"
           else if proved then "wrong final step"
-          else if failed then "node failed"
+          else if statuses.contains("Failed") then "node failed"
           else "wrong value"
-        (kind, s"ending=${ending.take(28)} answer=${answer.take(24)}" + (if proved then "  (a node had it)" else ""))
-    counts(kind) += 1
+        val more = (if ext.nonEmpty && ext != "0" then s" ext=$ext" else "") +
+          (if refused.nonEmpty && refused != "0" then s" refused=$refused" else "") +
+          (if proved then "  (a node had it)" else "")
+        (kind, s"ending=${ending.take(28)} answer=${answer.take(24)} answer-node=${ansStatus.take(8)}$more")
+    by(kind) = by(kind) :+ id
     println(f"$id%-22s $kind%-12s $detail")
-  println(counts.toList.map((k, v) => s"$k $v").mkString(", "))
+  println()
+  for (k, ids) <- by do println(f"$k%-12s ${ids.size}%2d  ${ids.mkString(" ")}")

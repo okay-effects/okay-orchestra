@@ -109,9 +109,12 @@ none and are read as they are.
 1. DONE (2026-12-11, another agent's cb2c8fa): `calc` runs on okay-teach's equations (exact fractions, SI units,
    dimension checks, "in unit", equations inverted) and `Prog` has f-strings, format specs and printf.
 2. A traced A/B after the promotion: does the arithmetic-failure count fall? (needs the machine quiet)
-3. The answer node: never Failed while a dependency is Proved.
-4. Plan granularity: 4 nodes against 8 on the same tasks (needs the machine).
-5. Attribution tooling: read ORCH_TRACE and say per task - a bad plan, a failed node, or the assembly.
+3. DONE (2026-12-11): the answer node: never Failed while a dependency is Proved - `Engine.rescue` answers with the
+   last proved dependency, coerced (the trace says so; EngineSuite).
+4. Plan granularity: 4 nodes against 8 on the same tasks (needs the machine) - the knob is `ORCH_MAX_NODES` (in the
+   planner's prompt and a refused plan); a 4B plan-phase smoke ran both caps on 3 tasks.
+5. DONE (2026-12-11): Attribution tooling: `Trace.scala` finds the answer node by its kind (extensions do not confuse
+   it) and prints the ids per cause: ok, plan, assembly, wrong final step, node failed, wrong value, no trace.
 
 ## calc is on okay-teach now (2026-12-10, okay-weft cb2c8fa+, okay-teach equations)
 

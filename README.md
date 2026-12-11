@@ -42,7 +42,7 @@ The answers file starts with a header line (both models and the limit; its shape
 it is; a resumed run skips it. The trace is written beside the answers as `<answers>.trace.jsonl` (`ORCH_TRACE=<file>`
 moves it, `-` writes none). `ORCH_EXTEND=0` keeps the plan as it was planned: by default the planner is asked after each
 level whether the plan should change (an extension that breaks the rules is dropped and counted; `Run.execute` takes
-the host).
+the host). `ORCH_MAX_NODES=4` caps the plan's size (8 by default) - the granularity A/B is the same run at 4 and at 8.
 
 ## One run against another (`Analyze.scala`)
 
