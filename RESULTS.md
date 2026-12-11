@@ -184,3 +184,9 @@ own always-loaded gateway: `okay-mlx/scripts/channels.sh small` installs a servi
               http://localhost:8090 <Qwen4 model> tasks.jsonl out.jsonl
 
 Controller and coder share the one 4B (batched together); the thinker stays on :8090.
+
+### Forked gateways (ORCH_SPAWN=1, 2026-12-11)
+The stable gateway forks a child per extra model (`POST /admin/spawn`), shared by the roles that name the same model,
+stopped on release / idle (600 s) / parent death. With `ORCH_SPAWN=1` the orchestra leases the controller's and coder's
+model and releases it at the end; the thinker stays on :8090 and never swaps. First live run: 2 tasks answered, child on its
+own port, `GET /admin/spawn` empty afterwards. A refusal (no room, older gateway) falls back to the shared endpoint.
