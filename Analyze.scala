@@ -16,11 +16,19 @@ def number(json: String, name: String): String =
   /** a run's first line is a header (the models, the parameters): it has no id */
   def isHeader(line: String): Boolean = field(line, "id").isEmpty
   def lines(f: String) = Source.fromFile(f).getLines().filter(_.trim.nonEmpty).filterNot(isHeader).toVector
+  /** what made a run file (its header), so a report says which models it is about; nothing for the older files */
+  def made(f: String): String =
+    val h = Source.fromFile(f).getLines().find(isHeader).getOrElse("")
+    val models = List("planner", "executor").flatMap(k => Some(field(h, k)).filter(_.nonEmpty).map(v => s"$k=$v"))
+    val limit = number(h, "limit")
+    if h.isEmpty then "" else "  (" + (models ++ (if limit.isEmpty then Nil else List(s"limit=$limit"))).mkString(" ") + ")"
   val tasks = lines(tasksFile).map(readTask).toList
   val base = lines(baseFile).map(l => field(l, "id") -> field(l, "answer")).toMap
   val orchLines = lines(orchFile)
   val orch = orchLines.map(l => field(l, "id") -> field(l, "answer")).toMap
   val meta = orchLines.map(l => field(l, "id") -> l).toMap
+  println(s"base $baseFile${made(baseFile)}")
+  println(s"orch $orchFile${made(orchFile)}")
   var both = 0; var onlyBase = 0; var onlyOrch = 0; var neither = 0
   var tokRight = 0L; var tokWrong = 0L; var nRight = 0; var nWrong = 0
   for (id, area, lv, a) <- tasks do

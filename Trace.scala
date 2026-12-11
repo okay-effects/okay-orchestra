@@ -33,8 +33,13 @@ def number(json: String, name: String): String =
   /** a run's first line is a header (the models, the parameters): it has no id */
   def isHeader(line: String): Boolean = field(line, "id").isEmpty
   val tasks = Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader).map(readTask).toList
-  val traces = Source.fromFile(traceFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader)
-    .map(l => field(l, "id") -> l).toMap
+  val traceLines = Source.fromFile(traceFile).getLines().filter(_.trim.nonEmpty).toVector
+  // what made the run, when the file says it
+  val header = traceLines.find(isHeader).getOrElse("")
+  val models = List("planner", "executor").flatMap(k => Some(field(header, k)).filter(_.nonEmpty).map(v => s"$k=$v"))
+  val limit = number(header, "limit")
+  if header.nonEmpty then println(s"trace $traceFile  (${(models ++ (if limit.isEmpty then Nil else List(s"limit=$limit"))).mkString(" ")})")
+  val traces = traceLines.filterNot(isHeader).map(l => field(l, "id") -> l).toMap
   val by = scala.collection.mutable.LinkedHashMap.empty[String, Vector[String]].withDefaultValue(Vector.empty)
   for (id, area, lv, a) <- tasks do
     val (kind, detail) = traces.get(id) match
@@ -57,7 +62,7 @@ def number(json: String, name: String): String =
           else "wrong value"
         val more = (if ext.nonEmpty && ext != "0" then s" ext=$ext" else "") +
           (if refused.nonEmpty && refused != "0" then s" refused=$refused" else "") +
-          (if proved then "  (a node had it)" else "")
+          (if proved && !check(a, answer) then "  (a node had it)" else "")
         (kind, s"ending=${ending.take(28)} answer=${answer.take(24)} answer-node=${ansStatus.take(8)}$more")
     by(kind) = by(kind) :+ id
     println(f"$id%-22s $kind%-12s $detail")
