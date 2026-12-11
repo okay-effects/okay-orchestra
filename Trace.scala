@@ -23,8 +23,10 @@ def all(json: String, key: String): Vector[String] =
   r.findAllMatchIn(json).map(m => unesc(m.group(1))).toVector
 
 @main def attribute(tasksFile: String, traceFile: String): Unit =
-  val tasks = Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).map(readTask).toList
-  val traces = Source.fromFile(traceFile).getLines().filter(_.trim.nonEmpty)
+  /** a run's first line is a header (the models, the parameters): it has no id */
+  def isHeader(line: String): Boolean = field(line, "id").isEmpty
+  val tasks = Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader).map(readTask).toList
+  val traces = Source.fromFile(traceFile).getLines().filter(_.trim.nonEmpty).filterNot(isHeader)
     .map(l => field(l, "id") -> l).toMap
   val counts = scala.collection.mutable.LinkedHashMap.empty[String, Int].withDefaultValue(0)
   for (id, area, lv, a) <- tasks do

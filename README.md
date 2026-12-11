@@ -38,6 +38,12 @@ counted apart (the `orch-*.jsonl` runs):
     sbt "graph/runMain weft.graph.orchestrate <planner-url> <planner-model> <executor-url> <executor-model> \
       tasks1.jsonl answers.jsonl [limit]"
 
+The answers file starts with a header line (both models and the limit; its shape is in RESULTS.md), so a run says what
+it is; a resumed run skips it. The trace is written beside the answers as `<answers>.trace.jsonl` (`ORCH_TRACE=<file>`
+moves it, `-` writes none). `ORCH_EXTEND=0` keeps the plan as it was planned: by default the planner is asked after each
+level whether the plan should change (an extension that breaks the rules is dropped and counted; `Run.execute` takes
+the host).
+
 ## One run against another (`Analyze.scala`)
 
     scala-cli run Tasks.scala Analyze.scala --server=false --main-class analyze -- \

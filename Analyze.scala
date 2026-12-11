@@ -13,7 +13,9 @@ def number(json: String, name: String): String =
   if at < 0 then "" else json.substring(at + key.length).takeWhile(c => c.isDigit || c == '.' || c == '-')
 
 @main def analyze(tasksFile: String, baseFile: String, orchFile: String): Unit =
-  def lines(f: String) = Source.fromFile(f).getLines().filter(_.trim.nonEmpty).toVector
+  /** a run's first line is a header (the models, the parameters): it has no id */
+  def isHeader(line: String): Boolean = field(line, "id").isEmpty
+  def lines(f: String) = Source.fromFile(f).getLines().filter(_.trim.nonEmpty).filterNot(isHeader).toVector
   val tasks = lines(tasksFile).map(readTask).toList
   val base = lines(baseFile).map(l => field(l, "id") -> field(l, "answer")).toMap
   val orchLines = lines(orchFile)
