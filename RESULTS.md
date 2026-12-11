@@ -172,3 +172,15 @@ sequence counts, the programs disagree).
 brute force on a small instance first; counting-L2 became right (1451). Left: counting-L3 (22212 against 12836: two
 DP slips that agree with each other's neighbours, not with each other). Everything but that task is decided by the right
 instrument: code, science, logic, engineering all complete.
+
+## Running without model switching (2026-12-11)
+
+One gateway holds one current model; a small model beside the big one is only a "guest" and is refused under memory
+pressure, so controller + coder on :8090 made the gateway swap models and everything stalled. Each role now has its
+own always-loaded gateway: `okay-mlx/scripts/channels.sh small` installs a service on :8092 (Qwen3.5-4B, guests off).
+
+    ORCH_CODER="http://localhost:8092 mlx-community/Qwen3.5-4B-MLX-4bit" ORCH_PAR=4 \
+      agentic http://localhost:8092 mlx-community/Qwen3.5-4B-MLX-4bit \
+              http://localhost:8090 <Qwen4 model> tasks.jsonl out.jsonl
+
+Controller and coder share the one 4B (batched together); the thinker stays on :8090.
