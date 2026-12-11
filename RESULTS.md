@@ -144,3 +144,15 @@ node to a sub-step and the program computes the whole thing (value 0.0 passed on
   runs in ~/work/my/okay-weft-bench -> /tmp/ab2-trace.jsonl (gateway shared, slow).
 - Not done: releasing okay-teach-equations to Pages (okay-weft builds only with ~/.ivy2/local until then); a two-route
   `Hybrid` choice in the planner.
+
+## The self-choosing controller with voted programs (2026-12-11)
+
+Seed 7, 39 tasks. Qwen4 monolith with chain of thought 35/39; the planner orchestrator 20/39 (24/39 with Prog);
+the self-choosing controller (`Solver`, controller and programs on Qwen3.5-4B, thinker on Qwen4) 34/39 (agentic3), and with
+**compute = three independently written programs, their values voted, the best-agreed value as the fallback** 35/39
+(agentic4): code 9/9, science 9/9, logic 3/3, math 4/6, engineering 10/12. Parity with the monolith, each area
+decided by its instrument. What was wrong in agentic3 (read from `agentic3-trace.jsonl`): an exact value (276) was
+computed, then a thinker's "verify" disagreed and the run ran out of steps with the thinker's prose as the answer; one
+program is one chance for a slip (counting DPs gave 22212 and 12836). The first run of agentic4 was cut four times by
+model-service updates: clients now wait out restarts (Post retries, tasks that ended in an error are redone).
+Left: math (counting, 2 wrong), engineering (rounding: answers 40 for 40.2, 18 for 18.2: the task wants more digits).
