@@ -82,7 +82,19 @@ the old `CalcSystem` stays registered beside the new one), then a traced A/B on 
 ## The harness
 
 okay-weft `weft.graph.orchestrate`, with `ORCH_TRACE=<file>`: a line a task with the plan and each node's result
-(status, value, tokens, the executor's own text) - where a wrong answer came from.
+(status, value, tokens, the executor's own text)
+- where a wrong answer came from. The trace is written by default beside the answers (`<answers>.trace.jsonl`; `ORCH_TRACE=-` writes none).
+
+### A run file's header (agreed 2026-12-11)
+
+The first line of every run file says what made it, so a run is reproducible from itself:
+
+```json
+{"run":"orchestrator","planner":"mlx-community/Qwen4-35B-A3B-oQ4e-mtp","executor":"mlx-community/Qwen3.5-4B-MLX-4bit","limit":39,"at":"2026-12-11T09:40:00Z","version":1}
+```
+
+Readers (`Analyze.scala`, `Trace.scala`, orchestrate's own resume) skip a line without `"id"`; the older files have
+none and are read as they are.
 
 ## Fixed and verified (okay-weft)
 
