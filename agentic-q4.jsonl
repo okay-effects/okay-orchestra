@@ -1,0 +1,3 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":113,"planner":0,"executors":113,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
+{"id":"trace-L3-s7-1","answer":"4","tokens":1099,"planner":0,"executors":1099,"nodes":2,"ending":"answered"}

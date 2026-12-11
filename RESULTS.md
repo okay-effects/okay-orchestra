@@ -115,3 +115,17 @@ The interface is unchanged (`Subsystem`, `Language`, `Request`, `Datum`); `Calc.
 format specs (`.2f ,.1f .3g e 03d`) and `%` formatting — the 4B writes them in nearly every physics program.
 Open: the traced A/B on the 39 (running, /tmp/ab-trace.jsonl); the resistors case where the planner scopes a `prog`
 node to a sub-step and the program computes the whole thing (value 0.0 passed on).
+
+## Since the calc move (2026-12-11, okay-weft main)
+
+- `Write` effect + `Written` loop: the engine runs prog's write-run-repair itself; `Run.under` is the one handler chain;
+  `Bridge` the one Value<->Datum seam; `Value.Rat` keeps fractions and big integers exact across nodes (tests: 0.1+0.2-0.3
+  = 0, 2^100+1).
+- New subsystems: `net` (IPv4: network/broadcast/netmask/first/last/hosts/prefix/contains/subnets; a model writes the call),
+  `rules` (Datalog on okay-datalog: facts, rules, `?- q.` / `?# q.`), calc functions fact/comb/perm/gcd/lcm/mod and
+  pv/fv/pmt/npv/irr.
+- Planner: prog goals that are plain formulas are promoted to calc; the prog writer has recipes (parallel resistors, AMAT).
+- The failing engineering cases (subnet x3, amat x2, resistors x2) now have an exact route each; the A/B on the fresh build
+  runs in ~/work/my/okay-weft-bench -> /tmp/ab2-trace.jsonl (gateway shared, slow).
+- Not done: releasing okay-teach-equations to Pages (okay-weft builds only with ~/.ivy2/local until then); a two-route
+  `Hybrid` choice in the planner.
