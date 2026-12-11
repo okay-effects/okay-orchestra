@@ -25,14 +25,15 @@ def unesc(s: String): String =
   val http = HttpClient.newHttpClient()
   val sys = "Solve the task. Think step by step but briefly, and end with a line 'Answer: <your answer>'."
   val lines = scala.io.Source.fromFile(tasksFile).getLines().filter(_.trim.nonEmpty).toList
-  val w = Files.newBufferedWriter(Path.of(out))
-  for (l, n) <- lines.zipWithIndex do
+  // a run that was cut (a model service updated under it) is resumed: the ids already answered are skipped
+  val seen = if Files.exists(Path.of(out)) then """"id":"([^"]*)"""".r.findAllMatchIn(Files.readString(Path.of(out))).map(_.group(1)).toSet else Set.empty[String]
+  val w = Files.newBufferedWriter(Path.of(out), java.nio.file.StandardOpenOption.CREATE, java.nio.file.StandardOpenOption.APPEND)
+  for (l, n) <- lines.zipWithIndex if !seen(""""id":"([^"]*)"""".r.findFirstMatchIn(l).get.group(1)) do
     val id = """"id":"([^"]*)"""".r.findFirstMatchIn(l).get.group(1)
     val prompt = """"prompt":"((?:[^"\\]|\\.)*)"""".r.findFirstMatchIn(l).get.group(1)   // still escaped: goes back as it is
     val body = s"""{"model":"$model","temperature":0,"max_tokens":$maxTokens,"messages":[{"role":"system","content":"${esc(sys)}"},{"role":"user","content":"$prompt"}]}"""
     val t0 = System.nanoTime()
-    val resp = http.send(HttpRequest.newBuilder(URI.create(endpoint + "/v1/chat/completions"))
-      .header("content-type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body)).build(), HttpResponse.BodyHandlers.ofString()).body()
+    val resp = post(http, endpoint + "/v1/chat/completions", body)
     val content = field(resp, "content")
     val toks = """"completion_tokens":(\d+)""".r.findFirstMatchIn(resp).map(_.group(1)).getOrElse("?")
     val tail = content.split("</think>").last
@@ -50,3 +51,21 @@ def field(json: String, name: String): String =
     while i < json.length && json(i) != '"' do
       if json(i) == '\\' && i + 1 < json.length then { b ++= json.substring(i, i + 2); i += 2 } else { b += json(i); i += 1 }
     unesc(b.toString)
+
+/** a POST through a restart of the service: a refused or dropped connection or an HTTP 5xx is tried again (1 s, doubling
+ * to 15 s, for RETRY_SECONDS, default 900) */
+def post(http: HttpClient, url: String, body: String): String =
+  val limit = sys.env.get("RETRY_SECONDS").flatMap(_.toIntOption).getOrElse(900) * 1000L
+  val start = System.currentTimeMillis()
+  var pause = 1000L
+  var result: Option[String] = None
+  while result.isEmpty do
+    try
+      val r = http.send(HttpRequest.newBuilder(URI.create(url)).header("content-type", "application/json")
+        .POST(HttpRequest.BodyPublishers.ofString(body)).build(), HttpResponse.BodyHandlers.ofString())
+      if r.statusCode >= 500 then throw java.io.IOException(s"HTTP ${r.statusCode}")
+      result = Some(r.body())
+    catch case e: java.io.IOException if System.currentTimeMillis() - start + pause < limit =>
+      System.err.println(s"[post] ${e.getClass.getSimpleName}: ${String.valueOf(e.getMessage).take(80)}; again in ${pause / 1000} s")
+      Thread.sleep(pause); pause = math.min(pause * 2, 15000L)
+  result.get
