@@ -207,3 +207,21 @@ four generations at once, and the controller and the coder wait in its queue. Th
 `ORCH_SPAWN=0` shares the one gateway); the static small service (:8093) is retired (its LaunchAgent removed;
 `channels.sh small` stays as a manual fallback). Gateway guests stay for the other clients (opencode's titles) — only the
 orchestra moved to forks.
+
+## Planning diagnosis, 4B planner (2026-12-13, runs/plan4b.log, plans in runs/plans-4b.jsonl)
+
+Plan phase only (ORCH_PHASE=plan), Qwen3.5-4B, main okay-mlx :8090, no execution. 17 of 39 tasks planned before the
+run was stopped (memory: MLX active 33 GB of 36, 3-5 tok/s; the Qwen4 single-model run, runs/ab4.sh, was impossible
+for the same reason and was stopped after its first task; both are resumable).
+
+- trace, loops, probing (9/9) and beam-L1/L2: plan accepted, 3-4 nodes, 130-500 tokens.
+- resistors L1-L3 and beam-L3 are refused by the rules before any execution: DependentVote(ans,r2,r3), TooManyNodes(7,4),
+  UnprovedAnswer(ans,[r3]), TooManyNodes(5,4). The 4B breaks the rules where a task needs more steps.
+- amat-L1: JSON syntax error after 12302 tokens (a runaway generation, the planner has no token cap); amat-L2:
+  UnprovedAnswer(ans,[calc]) after 6539 tokens.
+- So far 11 of 17 plans accepted (65%), one sample per task: a hypothesis, not a measure.
+
+What the diagnosis says to do, in order: (1) tell the planner the refusal and let it re-plan (as Written.solve does) instead
+of the chain-of-thought fallback; (2) cap planner tokens (a plan is 100-900 tokens, 12k is a loop); (3) grammar-constrain the
+plan (response_format weft_grammar) so a JSON error cannot happen; (4) plan = one `model` node as the CoT fallback by
+construction; (5) gold plans to split planner fault from executor fault; (6) distill accepted plans into the 4B (ORCH_SFT).

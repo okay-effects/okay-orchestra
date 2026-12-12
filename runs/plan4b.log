@@ -1,0 +1,29 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.orchestrate http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/plan4b-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_ff9c1ead/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1: planned (3 nodes, 163 tokens)
+[error] [2/39] trace-L2-s7-1: planned (3 nodes, 201 tokens)
+[error] [3/39] trace-L3-s7-1: planned (3 nodes, 130 tokens)
+[error] [4/39] loops-L1-s7-1: planned (4 nodes, 501 tokens)
+[error] [5/39] loops-L2-s7-1: planned (3 nodes, 136 tokens)
+[error] [6/39] loops-L3-s7-1: planned (3 nodes, 378 tokens)
+[error] [7/39] probing-L1-s7-1: planned (4 nodes, 281 tokens)
+[error] [8/39] probing-L2-s7-1: planned (3 nodes, 200 tokens)
+[error] [9/39] probing-L3-s7-1: planned (3 nodes, 222 tokens)
+[error] [10/39] resistors-L1-s7-1: planned (no plan: the plan breaks the rules: DependentVote(ans,r2,r3), 613 tokens)
+[error] [11/39] resistors-L2-s7-1: planned (no plan: the plan breaks the rules: TooManyNodes(7,4), 831 tokens)
+[error] [12/39] resistors-L3-s7-1: planned (no plan: the plan breaks the rules: UnprovedAnswer(ans,List(r3)), 540 tokens)
+[error] [13/39] beam-L1-s7-1: planned (4 nodes, 376 tokens)
+[error] [14/39] beam-L2-s7-1: planned (4 nodes, 252 tokens)
+[error] [15/39] beam-L3-s7-1: planned (no plan: the plan breaks the rules: TooManyNodes(5,4), 847 tokens)
+[error] [16/39] amat-L1-s7-1: planned (no plan: JSON at 352: ',' or ']' expected, 12302 tokens)
+[error] [17/39] amat-L2-s7-1: planned (no plan: the plan breaks the rules: UnprovedAnswer(ans,List(calc)), 6539 tokens)
