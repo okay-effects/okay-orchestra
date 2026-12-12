@@ -190,3 +190,11 @@ The stable gateway forks a child per extra model (`POST /admin/spawn`), shared b
 stopped on release / idle (600 s) / parent death. With `ORCH_SPAWN=1` the orchestra leases the controller's and coder's
 model and releases it at the end; the thinker stays on :8090 and never swaps. First live run: 2 tasks answered, child on its
 own port, `GET /admin/spawn` empty afterwards. A refusal (no room, older gateway) falls back to the shared endpoint.
+
+## agentic7 — a new seed, forked 4B roles (2026-12-12)
+`tasks.jsonl` (78 tasks, seed s1, two instances of each of 39 kinds; never tuned on), controller + coder = Qwen3.5-4B on a
+forked gateway (`ORCH_SPAWN=1`), thinker Qwen4-35B-A3B on :8090: **65 of 78 right (83%)**; the tuned seed's set scored 38/39.
+Wrong: counting 5 of 6 (L2/L3 — the DP slips again), beam-L2, resistors-L1, amat-L1, subnet-L2, projectile-L3, stoich-L1/L2,
+genetics-L3, modular-L3 — most ended "out of steps/tokens" (a budget, not a wrong answer). Tokens: right 10 317 a task, wrong 22 778.
+No monolith baseline for this seed yet (base-q4.jsonl is the other 39). The run took ~15 h of wall time: Qwen4 decodes 3–4 tok/s
+under 4 parallel generations (the thinker is the bottleneck), the 4B roles after the Port.check fix 5–12 tok/s.
