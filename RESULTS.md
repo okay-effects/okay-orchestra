@@ -198,3 +198,12 @@ Wrong: counting 5 of 6 (L2/L3 — the DP slips again), beam-L2, resistors-L1, am
 genetics-L3, modular-L3 — most ended "out of steps/tokens" (a budget, not a wrong answer). Tokens: right 10 317 a task, wrong 22 778.
 No monolith baseline for this seed yet (base-q4.jsonl is the other 39). The run took ~15 h of wall time: Qwen4 decodes 3–4 tok/s
 under 4 parallel generations (the thinker is the bottleneck), the 4B roles after the Port.check fix 5–12 tok/s.
+
+### All roles on Qwen4 vs 4B roles (2026-12-12, partial: 5 of 26 tasks of `tasks-sub.jsonl`)
+Same answers on all five finished (trace-L1/L2, loops-L1, resistors-L1, probing-L1: 5/5 as with the 4B roles), but the
+whole scheme is far slower: 269–6910 s a task against ~1000 s, ~1 task an hour against ~5 — Qwen4 decodes 3–4 tok/s with
+four generations at once, and the controller and the coder wait in its queue. The run was stopped after 5 hours.
+**Policy:** the small roles (controller, coder) run on a forked 4B gateway (`ORCH_SPAWN` is now ON by default in weft's `Fork`;
+`ORCH_SPAWN=0` shares the one gateway); the static small service (:8093) is retired (its LaunchAgent removed;
+`channels.sh small` stays as a manual fallback). Gateway guests stay for the other clients (opencode's titles) — only the
+orchestra moved to forks.
