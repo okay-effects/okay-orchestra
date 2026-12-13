@@ -238,3 +238,24 @@ Then, from the traces:
   distrusted both, thought three times and ran out of tokens; the fallback answered the latest machine value (100). A tie of 1-of-3
   agreements is decided by recency — open: prefer the value an independent route (a different program shape) reproduces.
 - also: a think + a verify are two model reasonings, not two routes (Solver rule refined: for counting/simulation one route must be compute).
+
+## The 10 wrong tasks of agentic7, fixed one cause at a time (2026-12-13)
+`tasks-fail.jsonl` (the ten that agentic7 got wrong, same seed), controller + coder = Qwen3.5-4B on a fork, thinker Qwen4.
+Three of the ten were in fact right by the checker's tolerance (genetics-L3 0.0563, projectile-L3 55.47, modular-L3 0);
+the rest had five causes, each found by reading the trace (`runs/fail8-*`, `fail4-*`, `fail2-*`, `res1-*`):
+- **the writer was told two things at once**: its prompt ended "The value must be a short text" and "reply in a code block", while
+  the `prog` grammar decodes only raw program characters; the 4B wrote prose and "I. I. I." (resistors, counting). Now:
+  "Write the program; its `answer` must be …" and "only the program text, no code fence".
+- **the steering formula was copied**: a compute goal with a formula made all three programs write it, slip and all (amat).
+  The step is now shown as "a hint, possibly wrong".
+- **rounding**: "2 significant digits are enough" made the programs print 16.0, the thinker answer 16, and the controller answer 16
+  beside an exact 15.517. The phrase is hidden from every role, the coder and thinker are told not to round, a reasoning's
+  rounding of a computed number counts as that number (`Solver.unrounded`).
+- **a transcription slip** (0.49 answered 49): "copy a note's value digit for digit".
+- **reasoning without a machine** (counting-L3: think, think, verify agreed on 10376, the count is 5621): a bare numeric answer
+  with no compute run is sent back once; and when the 4B's programs fail or no two agree (it cannot write the DP), the thinker
+  writes two more and all are voted. Also the fallback: most witnesses, a tie to the earliest compute.
+
+Result after the fixes: **10 of 10** right (resistors 15.517 in 391 s, beam 0.49, amat 10, counting-L3 5621, the rest as before).
+This is the set the fixes were made on — a new seed is the test; the full 78 take ~15 h. Weft 0.1.0 republished at d5958a7.
+Operational: a forked gateway dies when the stable gateways are restarted (a run then hangs, with no error) — to fix next.

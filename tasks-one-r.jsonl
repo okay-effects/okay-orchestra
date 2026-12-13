@@ -1,0 +1,1 @@
+{"id":"resistors-L1-s1-1","area":"engineering","level":1,"prompt":"A 9 V source drives resistor R1 = 470 ohm in series with a parallel group of 220, 220 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.","answer":{"kind":"num","value":15.517241379310345,"tol":0.02}}
