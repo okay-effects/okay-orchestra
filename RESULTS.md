@@ -259,3 +259,11 @@ the rest had five causes, each found by reading the trace (`runs/fail8-*`, `fail
 Result after the fixes: **10 of 10** right (resistors 15.517 in 391 s, beam 0.49, amat 10, counting-L3 5621, the rest as before).
 This is the set the fixes were made on — a new seed is the test; the full 78 take ~15 h. Weft 0.1.0 republished at d5958a7.
 Operational (fixed 2026-12-13): the gateway forgot how many clients leased a forked child when it restarted (adopted with count 1), so the first of two clients to leave stopped a child the other still used and its run hung with no error. The registry now keeps the count (okay-mlx 17c41af, stable); Weft's keep-alive logs a dead fork (f780670).
+
+### The run reconnects to a fork that is gone (2026-12-14, weft de5a2da)
+`Fork.guarded`: every chat request of a role on a forked child goes to the child's *present* endpoint; when the child does not
+answer (a restart, a crash, a stop) the model is spawned again (a few minutes of tries, the gateway may be restarting), the
+request repeated on the new port, the keep-alive does the same for an idle role. Tried for real: a probe leased a 0.8B child on
+the next gateway, killed it with `kill -9`, asked again — `again on :61351 (was :61284)`, the answer came. A gateway with no room
+(`507`, pressure 2: another session's 4B on :8093 and Qwen4) makes the first lease wait and log `[post] HTTP 507 ... again in` —
+the run does not start until a child fits; the retries are the only symptom.
