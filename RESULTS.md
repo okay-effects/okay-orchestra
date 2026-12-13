@@ -258,4 +258,4 @@ the rest had five causes, each found by reading the trace (`runs/fail8-*`, `fail
 
 Result after the fixes: **10 of 10** right (resistors 15.517 in 391 s, beam 0.49, amat 10, counting-L3 5621, the rest as before).
 This is the set the fixes were made on — a new seed is the test; the full 78 take ~15 h. Weft 0.1.0 republished at d5958a7.
-Operational: a forked gateway dies when the stable gateways are restarted (a run then hangs, with no error) — to fix next.
+Operational (fixed 2026-12-13): the gateway forgot how many clients leased a forked child when it restarted (adopted with count 1), so the first of two clients to leave stopped a child the other still used and its run hung with no error. The registry now keeps the count (okay-mlx 17c41af, stable); Weft's keep-alive logs a dead fork (f780670).
