@@ -225,3 +225,16 @@ What the diagnosis says to do, in order: (1) tell the planner the refusal and le
 of the chain-of-thought fallback; (2) cap planner tokens (a plan is 100-900 tokens, 12k is a loop); (3) grammar-constrain the
 plan (response_format weft_grammar) so a JSON error cannot happen; (4) plan = one `model` node as the CoT fallback by
 construction; (5) gold plans to split planner fault from executor fault; (6) distill accepted plans into the 4B (ORCH_SFT).
+
+## counting, three causes found (2026-12-12/13)
+Rerun of the six `counting` tasks of the new seed after (1) the exact budget 3M → 100M steps / 15 s (the 6^8 brute force needs 13.7M
+steps, 0.5 s) and (2) nothing else: **4 of 6 right (was 2)** — L1 ×2, L2-s1-1 (6806), L3-s1-2 (21088); wrong: L2-s1-2, L3-s1-1.
+Then, from the traces:
+- the coder (following the Exact recipe "check the DP against a brute force on a small instance") wrote `assert dp == bf, f"…"` 120 times and
+  Prog had no `assert` → "does not parse": fixed (Prog `assert`, tested);
+- the controller wrote the METHOD into the compute goal ("using dynamic programming, state (index, sum, last)") against its own rule
+  (a goal says WHAT) — the 4B does not obey that line;
+- L2-s1-2 after both fixes: the first compute returned the RIGHT 3950 (1 of 3 agree), a second compute 100 (1 of 3), the controller
+  distrusted both, thought three times and ran out of tokens; the fallback answered the latest machine value (100). A tie of 1-of-3
+  agreements is decided by recency — open: prefer the value an independent route (a different program shape) reproduces.
+- also: a think + a verify are two model reasonings, not two routes (Solver rule refined: for counting/simulation one route must be compute).
