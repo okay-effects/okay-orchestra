@@ -300,3 +300,13 @@ hold on this sample. Heavy but right: counting-L1/L3 (2358/2450 s), beam-L1/L3, 
 Next: a verify step that compares the result to the problem's own constraint (here: the answer must not exceed the
 reagent that runs out), or a recipe check "a limiting-reagent program must contain min(...)"; the slow right ones
 (beam, counting) by trace.
+
+### stoich after the last writer fixes (2026-12-15 night)
+Two more writer defects found by sampling the gateway directly: (a) a bare `answer` ended a program (the stop now needs
+`answer = ...` or `print`), (b) a limiting-reagent problem got a one-formula program with one reagent's moles — the user message now
+carries the program's shape (moles, extent = min(moles/coefficient), product's moles, mass) when the problem says
+limiting / runs out. stoich-L1/L2/L3 twice each on stable 20261215-212800: 6 of 6 right (68–712 s). With the first all39
+run (38/39) and this, all 39 tasks have been answered right on the final version, though not in one run.
+Open: the slow right ones (counting-L1/L3 ~2400 s, beam-L1/L3 ~1500–2300 s, probing-L3 1555 s) — by trace; n=8 on a fresh
+prompt sometimes returns empty choices after the gateway was idle (seen 3 times, not twins: not reproduced in 15 later
+calls; suspect the idle memory fit closing generations).
