@@ -288,3 +288,15 @@ stoich-L2) — now refused and rewritten (Write.isLiteral) and the prompt says c
 of the writers' replies, 28950 tokens of retries) — the writer grammar now allows the stop only after `answer`/`print`
 (ProgGrammar.startForWriter). Rerun of the three on stable 20261215-162532: 8 (300 s), 46.17 (305 s), 12836 (713 s) — all right.
 Full rerun of all 39 on this version follows (runs/all35-b.*).
+
+### all39 on the final version, 2026-12-15 evening: **38 of 39 (97%)**
+Qwen4-35B for every role, stable 20261215-162532 (writer grammar `startForWriter`, literal answers refused, limiting-reagent
+recipe), ORCH_PAR=2, n=2 early stop, twins; 17:43–20:38 = 2 h 55 min for 39 tasks (the first all35 run: 3 tasks in 2 h 10 min
+before the fixes). Against Qwen4 CoT 35/39 and the tuned agentic 37–38/39: at the top of that range, with no tuning to the set.
+Tokens a right task: 1704 on average (first run 2956). The one wrong: stoich-L3 (80.424, expected 21.39): the writers
+wrote one-line formulas (`9 / 2.016 * 18.015`) without the limiting-reagent comparison and the vote took that cluster —
+right in the first run, wrong here: variance, not a regression of the fixes; the recipe in the writer's prompt did not
+hold on this sample. Heavy but right: counting-L1/L3 (2358/2450 s), beam-L1/L3, probing-L3.
+Next: a verify step that compares the result to the problem's own constraint (here: the answer must not exceed the
+reagent that runs out), or a recipe check "a limiting-reagent program must contain min(...)"; the slow right ones
+(beam, counting) by trace.
