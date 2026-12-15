@@ -280,3 +280,11 @@ statements, comments unbounded, the stop masked after a last line without a newl
 0.1.0 republished). Before: 3 tasks in 2 h 10 min with 1500-token writers; after: simple tasks 50–120 s.
 Next: probing-L1 and stoich-L2 are wrong answers from a finished program (look at the sources), counting-L3 is a
 budget problem (a DP the writers cannot finish) — SPRINT items 4, 5, 10.
+
+### The three wrong ones, fixed (2026-12-15, same day)
+All three were writer defects, not the model's reading: (1) writers answered with a literal `answer = "7"` (probing-L1,
+stoich-L2) — now refused and rewritten (Write.isLiteral) and the prompt says compute; (2) a limiting-reagent recipe
+(stoich-L2 took one reagent's moles: 116 for 46.17); (3) writers stopped after `import itertools` (counting-L3: >half
+of the writers' replies, 28950 tokens of retries) — the writer grammar now allows the stop only after `answer`/`print`
+(ProgGrammar.startForWriter). Rerun of the three on stable 20261215-162532: 8 (300 s), 46.17 (305 s), 12836 (713 s) — all right.
+Full rerun of all 39 on this version follows (runs/all35-b.*).
