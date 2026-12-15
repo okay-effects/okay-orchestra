@@ -267,3 +267,16 @@ request repeated on the new port, the keep-alive does the same for an idle role.
 the next gateway, killed it with `kill -9`, asked again — `again on :61351 (was :61284)`, the answer came. A gateway with no room
 (`507`, pressure 2: another session's 4B on :8093 and Qwen4) makes the first lease wait and log `[post] HTTP 507 ... again in` —
 the run does not start until a child fits; the retries are the only symptom.
+
+## all35: Qwen4-35B for every role, 2026-12-15 (after the program-grammar fix)
+
+36 of 39 right (92%); Qwen4 CoT baseline 35/39, tuned agentic 37–38/39. 3 resumed from the first run (13 h of stuck
+writers), 36 in ~3 h 50 min (08:23–12:18), with ORCH_PAR=2, n=2 early stop, twins in both paths.
+Wrong: probing-L1 (hash table, expected 8, answered "1"), stoich-L2 (expected 46.17, answered 115.8), counting-L3
+(out of tokens, 30294, five compute nodes, none finished). Two "out of steps" runs were right (projectile-L3 14933
+tokens, stoich-L1 4847); heavy: counting-L1/L2 (11679/8879 tokens), trace-L1/L3.
+Cause found on the way: ProgGrammar let a program writer run to the token limit (prose after a program parsed as
+statements, comments unbounded, the stop masked after a last line without a newline) — fixed in okay-weft (3 commits,
+0.1.0 republished). Before: 3 tasks in 2 h 10 min with 1500-token writers; after: simple tasks 50–120 s.
+Next: probing-L1 and stoich-L2 are wrong answers from a finished program (look at the sources), counting-L3 is a
+budget problem (a DP the writers cannot finish) — SPRINT items 4, 5, 10.
