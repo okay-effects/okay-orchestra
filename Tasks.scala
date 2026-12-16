@@ -301,7 +301,8 @@ def readTask(line: String): (String, String, Int, Answer) =
       val seed = opt.getOrElse("--seed", "1").toLong; val per = opt.getOrElse("--per", "2").toInt
       val levels = opt.getOrElse("--levels", "1,2,3").split(",").map(_.toInt).toList
       val r = new Random(seed)
-      for (name, g) <- Gen.all; lv <- levels; i <- 1 to per do
+      val gens = if opt.get("--set").contains("hard") then HardGen.all else Gen.all
+      for (name, g) <- gens; lv <- levels; i <- 1 to per do
         val t = g(r, lv)
         println(Json.task(t.copy(id = s"$name-L$lv-s$seed-$i")))
     case "prompts" :: tasksFile :: _ =>   // only what a model may see: {"id", "prompt"}
