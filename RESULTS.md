@@ -310,3 +310,11 @@ run (38/39) and this, all 39 tasks have been answered right on the final version
 Open: the slow right ones (counting-L1/L3 ~2400 s, beam-L1/L3 ~1500–2300 s, probing-L3 1555 s) — by trace; n=8 on a fresh
 prompt sometimes returns empty choices after the gateway was idle (seen 3 times, not twins: not reproduced in 15 later
 calls; suspect the idle memory fit closing generations).
+
+## hard36 — the agentic controller on the hard set (2026-12-16/17, Qwen4-35B everywhere, gateway with the speed fix)
+
+tasks-hard.jsonl, 36 tasks (bridge, schedule, paths, knights, loan, excess × L1–L3 × 2): **33/36**.
+Wrong: paths-L3-s11-1 (out of steps), knights-L1-s11-1 and knights-L1-s11-2 (answered, wrong; the generator's Count
+statements). Tokens: right 5831 a task, wrong 8874. Out of steps but right: 8 tasks (schedule ×5, bridge-L3-s11-2,
+loan-L3-s11-1). Wall time ~9 h for the set (decode 6–9 tok/s, prefill 2–5 min on 1–4k tokens while swap was 4.3 GB used).
+This is the baseline for the loop of specs/loop.md (L5).
