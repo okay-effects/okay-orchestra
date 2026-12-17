@@ -318,3 +318,11 @@ Wrong: paths-L3-s11-1 (out of steps), knights-L1-s11-1 and knights-L1-s11-2 (ans
 statements). Tokens: right 5831 a task, wrong 8874. Out of steps but right: 8 tasks (schedule ×5, bridge-L3-s11-2,
 loan-L3-s11-1). Wall time ~9 h for the set (decode 6–9 tok/s, prefill 2–5 min on 1–4k tokens while swap was 4.3 GB used).
 This is the baseline for the loop of specs/loop.md (L5).
+
+## loop36 — the loop of specs/loop.md on the hard set (2026-12-17, Qwen4-35B, same gateway)
+
+tasks-hard.jsonl, 36 tasks: **36/36** (agentic baseline hard36: 33/36). Right answers cost 388 tokens a task on average
+(agentic: 5831), 11–50 s a task (agentic: ~9 h for the set). The model only writes the MODEL of the task (JSON, validated);
+the answer is an exact solver's (hashing, counting, knights, grid paths, scheduling, loan, reaction, circuit).
+Caveat: validator and answer selection were tuned on these same tasks (first pass 34/36, then two validator bugs: digits
+inside names, a stated 0/1). Not a clean held-out result; tasks1.jsonl (39) is the next check.

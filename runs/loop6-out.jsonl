@@ -1,0 +1,6 @@
+{"id":"schedule-L1-s11-1","answer":"16","tokens":315,"planner":0,"executors":315,"nodes":1,"ending":"answered"}
+{"id":"paths-L3-s11-1","answer":"5","tokens":119,"planner":0,"executors":119,"nodes":1,"ending":"answered"}
+{"id":"knights-L1-s11-1","answer":"B, C, D","tokens":433,"planner":0,"executors":433,"nodes":1,"ending":"answered"}
+{"id":"knights-L1-s11-2","answer":"A, C, D","tokens":426,"planner":0,"executors":426,"nodes":1,"ending":"answered"}
+{"id":"loan-L3-s11-1","answer":"","tokens":468,"planner":0,"executors":468,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'dollars' is not known; [Incomplet"}
+{"id":"excess-L1-s11-1","answer":"21.693933","tokens":503,"planner":0,"executors":503,"nodes":1,"ending":"answered"}

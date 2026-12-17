@@ -1,0 +1,20 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-loop6.jsonl /Users/sergiy/work/my/okay-orchestra/runs/loop6-out.jsonl 6
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_8f1c3cd7/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/6] schedule-L1-s11-1: 16 (answered, 315 tokens, 47 s)
+[error] [2/6] paths-L3-s11-1: 5 (answered, 119 tokens, 11 s)
+[error] [3/6] knights-L1-s11-1: B, C, D (answered, 433 tokens, 44 s)
+[error] [4/6] knights-L1-s11-2: A, C, D (answered, 426 tokens, 28 s)
+[error] [5/6] loan-L3-s11-1:  (the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'dollars' is not known; [Incomplet, 468 tokens, 36 s)
+[error] [6/6] excess-L1-s11-1: 21.693933 (answered, 503 tokens, 37 s)
+[success] Total time: 205 s (0:03:25.0), completed Dec 17, 2026, 6:31:49 PM
+done: loop6
