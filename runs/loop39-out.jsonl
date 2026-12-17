@@ -1,0 +1,39 @@
+{"id":"trace-L1-s7-1","answer":"14","tokens":606,"planner":0,"executors":606,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"0","tokens":620,"planner":0,"executors":620,"nodes":1,"ending":"answered"}
+{"id":"trace-L3-s7-1","answer":"29","tokens":586,"planner":0,"executors":586,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s7-1","answer":"","tokens":358,"planner":0,"executors":358,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 3, the model neither hold"}
+{"id":"loops-L2-s7-1","answer":"","tokens":2007,"planner":0,"executors":2007,"nodes":1,"ending":"The refutation indicates the model's output was not valid JSON, meaning the model failed to produce a properly formatted"}
+{"id":"loops-L3-s7-1","answer":"","tokens":424,"planner":0,"executors":424,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 3, the model neither hold"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":90,"planner":0,"executors":90,"nodes":1,"ending":"answered"}
+{"id":"probing-L2-s7-1","answer":"5","tokens":101,"planner":0,"executors":101,"nodes":1,"ending":"answered"}
+{"id":"probing-L3-s7-1","answer":"8","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s7-1","answer":"","tokens":859,"planner":0,"executors":859,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] not a model: text expected, null found"}
+{"id":"resistors-L2-s7-1","answer":"","tokens":547,"planner":0,"executors":547,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] parts[0].between._1: the name 'top' is not in the"}
+{"id":"resistors-L3-s7-1","answer":"","tokens":836,"planner":0,"executors":836,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] facts[0].name: the name 'source voltage' is not i"}
+{"id":"beam-L1-s7-1","answer":"75.34","tokens":1914,"planner":0,"executors":1914,"nodes":1,"ending":"answered"}
+{"id":"beam-L2-s7-1","answer":"","tokens":613,"planner":0,"executors":613,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] facts[8].value: '2%' is not a number with a unit "}
+{"id":"beam-L3-s7-1","answer":"","tokens":664,"planner":0,"executors":664,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] facts[5].value: '2%' is not a number with a unit "}
+{"id":"amat-L1-s7-1","answer":"10","tokens":988,"planner":0,"executors":988,"nodes":1,"ending":"answered"}
+{"id":"amat-L2-s7-1","answer":"","tokens":624,"planner":0,"executors":624,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 0.6, the model neither ho"}
+{"id":"amat-L3-s7-1","answer":"","tokens":799,"planner":0,"executors":799,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] facts[0].name: the name 'L1 hit rate' is not in t"}
+{"id":"subnet-L1-s7-1","answer":"","tokens":427,"planner":0,"executors":427,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] facts[0].value: '10.253.49.106' is not a number w"}
+{"id":"subnet-L2-s7-1","answer":"","tokens":433,"planner":0,"executors":433,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 10.254, the model neither"}
+{"id":"subnet-L3-s7-1","answer":"","tokens":387,"planner":0,"executors":387,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 10.86, the model neither "}
+{"id":"projectile-L1-s7-1","answer":"7.96","tokens":1340,"planner":0,"executors":1340,"nodes":1,"ending":"answered"}
+{"id":"projectile-L2-s7-1","answer":"25.29","tokens":1432,"planner":0,"executors":1432,"nodes":1,"ending":"answered"}
+{"id":"projectile-L3-s7-1","answer":"102.6","tokens":1220,"planner":0,"executors":1220,"nodes":1,"ending":"answered"}
+{"id":"stoich-L1-s7-1","answer":"4.863568","tokens":343,"planner":0,"executors":343,"nodes":1,"ending":"answered"}
+{"id":"stoich-L2-s7-1","answer":"46.166323","tokens":267,"planner":0,"executors":267,"nodes":1,"ending":"answered"}
+{"id":"stoich-L3-s7-1","answer":"21.39415","tokens":266,"planner":0,"executors":266,"nodes":1,"ending":"answered"}
+{"id":"genetics-L1-s7-1","answer":"0.323","tokens":1504,"planner":0,"executors":1504,"nodes":1,"ending":"answered"}
+{"id":"genetics-L2-s7-1","answer":"","tokens":827,"planner":0,"executors":827,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] facts[5].value: '9/16' is not a number with a uni"}
+{"id":"genetics-L3-s7-1","answer":"","tokens":757,"planner":0,"executors":757,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'probability' is not known"}
+{"id":"modular-L1-s7-1","answer":"12","tokens":1092,"planner":0,"executors":1092,"nodes":1,"ending":"answered"}
+{"id":"modular-L2-s7-1","answer":"","tokens":465,"planner":0,"executors":465,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'integer' is not known; [Typed] as"}
+{"id":"modular-L3-s7-1","answer":"","tokens":491,"planner":0,"executors":491,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'integer' is not known; [Typed] as"}
+{"id":"counting-L1-s7-1","answer":"276","tokens":205,"planner":0,"executors":205,"nodes":1,"ending":"answered"}
+{"id":"counting-L2-s7-1","answer":"1451","tokens":215,"planner":0,"executors":215,"nodes":1,"ending":"answered"}
+{"id":"counting-L3-s7-1","answer":"12836","tokens":213,"planner":0,"executors":213,"nodes":1,"ending":"answered"}
+{"id":"assignment-L1-s7-1","answer":"","tokens":2000,"planner":0,"executors":2000,"nodes":1,"ending":"All three refutations share the observation that the model's logical constraints are insufficient or contradictory to de"}
+{"id":"assignment-L2-s7-1","answer":"","tokens":1830,"planner":0,"executors":1830,"nodes":1,"ending":"All three refutations identify that the model's link set is incomplete — it omits constraints that the puzzle's prose ac"}
+{"id":"assignment-L3-s7-1","answer":"","tokens":1721,"planner":0,"executors":1721,"nodes":1,"ending":"All three refutations identify that the model contains contradictory self-referential statements for multiple people (An"}

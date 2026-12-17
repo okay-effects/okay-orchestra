@@ -326,3 +326,14 @@ tasks-hard.jsonl, 36 tasks: **36/36** (agentic baseline hard36: 33/36). Right an
 the answer is an exact solver's (hashing, counting, knights, grid paths, scheduling, loan, reaction, circuit).
 Caveat: validator and answer selection were tuned on these same tasks (first pass 34/36, then two validator bugs: digits
 inside names, a stated 0/1). Not a clean held-out result; tasks1.jsonl (39) is the next check.
+
+## loop39 — the loop on tasks1.jsonl (39 tasks, 2026-12-17): the honest number
+
+Loop alone: **14/39** (agentic on the same set: 35/39). Right answers 642 tokens a task. The 9 EXACT answers (a solver
+proved them): probing ×3, stoich ×3, counting ×3 — all right. The rest: classes with no solver (code trace, loops,
+resistors, beam, amat, subnet, projectile, genetics, modular, assignment) go to the escape class `other` and a model check,
+which is weak: answered-wrong 3 (trace-L1, projectile-L3, modular-L1), validator refusals for stated things the model could
+not express (a percent '2%', a fraction '9/16', an IP address, units 'probability'/'integer'), diagnose exits.
+Read: the loop is a fast exact path for the classes that have a solver (36/36 on the hard set's six classes, 9/9 on three
+of tasks1's) — NOT a general solver. Each new class = a type + a solver + answer selection. The rest needs the agentic controller.
+Hybrid (loop where a solver proved it, agentic for the rest): fb39 run, see below.
