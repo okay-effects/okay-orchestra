@@ -1,0 +1,45 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-fb39.jsonl /Users/sergiy/work/my/okay-orchestra/runs/fb39-out.jsonl 30
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_2ed1ec27/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/30] trace-L1-s7-1: 1 (answered, compute, 180 tokens, 44 s)
+[error] [2/30] trace-L2-s7-1: 3 (answered, compute, 181 tokens, 44 s)
+[error] [4/30] loops-L1-s7-1: 45 (answered, compute, 155 tokens, 31 s)
+[error] [3/30] trace-L3-s7-1: 4 (answered, compute, 181 tokens, 33 s)
+[error] [5/30] loops-L2-s7-1: 36 (answered, compute, 145 tokens, 28 s)
+[error] [6/30] loops-L3-s7-1: 108 (answered, compute, 187 tokens, 29 s)
+[error] [8/30] resistors-L2-s7-1: 18.205 (answered, compute, 385 tokens, 58 s)
+[error] [7/30] resistors-L1-s7-1: 6.517 (answered, compute, 390 tokens, 64 s)
+[error] [10/30] beam-L1-s7-1: 75.33 (answered, compute, 664 tokens, 130 s)
+[error] [9/30] resistors-L3-s7-1: 40.1967 (answered, compute>think, 1006 tokens, 170 s)
+[error] [11/30] beam-L2-s7-1: 0.5787 (answered, compute, 503 tokens, 99 s)
+[error] [13/30] amat-L1-s7-1: 10 (answered, think>compute, 342 tokens, 79 s)
+[error] [14/30] amat-L2-s7-1: 3.2 (answered, compute, 347 tokens, 88 s)
+[error] [15/30] amat-L3-s7-1: 2.36 (answered, compute, 216 tokens, 44 s)
+[error] [12/30] beam-L3-s7-1: 0.2325 (answered, compute, 4888 tokens, 691 s)
+[error] [17/30] subnet-L2-s7-1: 10.254.210.255 (answered, think, 697 tokens, 98 s)
+[error] [16/30] subnet-L1-s7-1: 10.253.49.255 (answered, think>compute>think>verify, 5812 tokens, 862 s)
+[error] [18/30] subnet-L3-s7-1: 10.86.79.255 (answered, think>compute>compute, 1874 tokens, 349 s)
+[error] [20/30] projectile-L2-s7-1: 25.29 (answered, compute, 274 tokens, 90 s)
+[error] [19/30] projectile-L1-s7-1: 7.9638 (answered, think>compute, 805 tokens, 131 s)
+[error] [21/30] projectile-L3-s7-1: 89.68 (answered, compute, 263 tokens, 40 s)
+[error] [23/30] genetics-L2-s7-1: 0.3634 (answered, think>verify>compute, 1503 tokens, 208 s)
+[error] [24/30] genetics-L3-s7-1: 0.0563 (answered, think>compute, 579 tokens, 106 s)
+[error] [22/30] genetics-L1-s7-1: 0.3230 (answered, think>compute, 2274 tokens, 319 s)
+[error] [25/30] modular-L1-s7-1: 1 (answered, think>compute, 308 tokens, 64 s)
+[error] [26/30] modular-L2-s7-1: 1 (answered, think>compute, 650 tokens, 92 s)
+[error] [28/30] assignment-L1-s7-1: Judge (answered, think, 327 tokens, 51 s)
+[error] [27/30] modular-L3-s7-1: 1 (answered, think>verify>compute, 1157 tokens, 191 s)
+[error] [29/30] assignment-L2-s7-1: Nurse (answered, think>compute, 1547 tokens, 234 s)
+[error] [30/30] assignment-L3-s7-1: pilot (answered, think>compute>verify>think, 1677 tokens, 189 s)
+[error] done: 30 answered
+[success] Total time: 2360 s (0:39:20.0), completed Dec 17, 2026, 8:01:59 PM
+done: fb39

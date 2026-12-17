@@ -337,3 +337,10 @@ not express (a percent '2%', a fraction '9/16', an IP address, units 'probabilit
 Read: the loop is a fast exact path for the classes that have a solver (36/36 on the hard set's six classes, 9/9 on three
 of tasks1's) — NOT a general solver. Each new class = a type + a solver + answer selection. The rest needs the agentic controller.
 Hybrid (loop where a solver proved it, agentic for the rest): fb39 run, see below.
+
+## hybrid39 — loop where a solver proved it, agentic for the rest (tasks1.jsonl, 2026-12-17)
+
+**38/39** (the agentic controller alone: 38/39 on its last full run, 36/39 on its first; base-q4 35/39). 9 tasks answered by the exact
+path (probing, stoich, counting: seconds each), 30 by the agentic fallback; the one wrong: assignment-L3-s7-1 (agentic, 1677 tokens).
+Right answers 780 tokens a task. The gain is time and tokens on the covered classes, not accuracy on the rest: to widen it, add
+a type + solver + answer selection per class (beam, resistors, amat, subnet, projectile, genetics, modular, assignment, code trace).
