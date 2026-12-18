@@ -371,3 +371,13 @@ new exact classes (beam, projectile, memory-hierarchy, genetics, resistors) plus
 The 6 not right: trace-L1/L2/L3 (code trace has no class yet; "the prose states 2/3 the model neither holds nor lists"; a patch
 refused: `facts[0].value.v`), assignment-L2 (ambiguous task, see new9), and two more. Baseline-only tasks: 5.
 Next: the hybrid (loop answers kept when proved, the rest to the agentic controller) over these 33, then the hard set.
+
+## new15 — the loop on the new exact classes (2026-12-18, Qwen4-35B, gateway :8090, okay-weft 255345f)
+
+tasks-new15.jsonl: resistors, beam, amat, projectile, genetics × L1–L3 (fresh seed). Loop alone, no grammar at the
+gateway yet (it took grammars by name only): **14/15 right**, all by an exact solver, 78–322 tokens and 10–49 s a task
+(right answers 162 tokens on average). The one not answered, amat-L1, was refused, not guessed: the writer put main
+memory in `levels` and left `memory` null, then wrote "1 GB", then "0" — three tries, `memory: '0' should be a time (ns)`.
+A required field written null or of the wrong dimension is what the grammar at the gateway now rules out (okay-weft
+882031d, okay-mlx 44ffb94: `response_format {"type":"weft_grammar","name":"schema","kind":<the type as JSON>}`).
+Next: the same sets with the grammar on (after promotion to :8090), against new15 and loop39c.
