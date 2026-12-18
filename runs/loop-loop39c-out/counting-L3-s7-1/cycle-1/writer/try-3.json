@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2\",\"why\":\"the number of distinct values each integer can take (1 to 7), already captured by low=1 and high=7\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

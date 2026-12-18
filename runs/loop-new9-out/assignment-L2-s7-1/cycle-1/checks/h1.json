@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"Ann=chef, Bob=nurse, Dee=poet, Eli=pilot, Cy=judge satisfies all facts: Eli≠poet✓, Bob≠chef✓, Ann≠poet✓, Eli≠chef✓, Bob≠judge✓, Ann≠pilot✓, Dee≠judge✓, Ann≠judge✓, Dee≠nurse✓, Dee≠chef✓, Cy≠chef✓, Cy=judge✓. This contradicts the claimed answer of pilot being uniquely determined (it is one of multiple valid assignments)."}

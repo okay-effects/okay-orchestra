@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"grid-paths\",\"rows\":5,\"cols\":5,\"start\":{\"row\":0,\"col\":0},\"goal\":{\"row\":4,\"col\":4},\"blocked\":[{\"row\":2,\"col\":3},{\"row\":3,\"col\":1},{\"row\":4,\"col\":1}],\"rule\":{\"t\":\"Free\"},\"ask\":{\"what\":\"How many different paths are there?\",\"kind\":{\"t\":\"Count\"}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

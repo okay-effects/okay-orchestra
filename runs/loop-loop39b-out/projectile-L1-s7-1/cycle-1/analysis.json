@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"8","reads":["h1","model-check (weaker than an exact check): The model uses v_y = 25*sin(30°) = 12.5 m/s and computes max height = 12.5²/(2×9.81) = 156.25/19.62 ≈ 7.96 m, which rounds to 8.0 m. The answer of 8 m falls within the 2% relative tolerance of the expected quantity (7.96 m is within 0.5% of 8.0 m)."]}

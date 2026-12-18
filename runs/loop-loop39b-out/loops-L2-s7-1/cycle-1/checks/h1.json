@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"facts: {\"type\":\"Int\",\"name\":\"4\",\"value\":\"4\",\"words\":\"% 4\"}, {\"type\":\"Int\",\"name\":\"2\",\"value\":\"2\",\"words\":\"== 2\"} — these are listed in facts but absent from the claim's calculation, meaning the claim ignores a conditional filter on the inner loop."}

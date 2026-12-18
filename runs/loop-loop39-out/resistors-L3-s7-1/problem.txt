@@ -1,0 +1,1 @@
+A 12 V source drives resistor R1 = 220 ohm in series with a parallel group of 330, 470, 330, 220 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.

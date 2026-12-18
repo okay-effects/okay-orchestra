@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"Step-by-step trace: after 29 iterations x=8 (the sequence enters the 4→2→1 cycle at step 20 with x=4, then cycles 2,1,4,2,1,4,2,1,4 — step 29 lands on 8, not 4)."}

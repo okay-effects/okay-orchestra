@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 81.8: AMAT = miss_penalty + hit_rate × hit_time = 80 + 0.90 × 2 = 80 + 1.8 = 81.8 ns (treating 80 ns as the miss penalty that already includes going to main memory)","expects":"81.8"}

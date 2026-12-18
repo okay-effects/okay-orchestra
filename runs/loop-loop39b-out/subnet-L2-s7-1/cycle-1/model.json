@@ -1,0 +1,1 @@
+{"class":"subnet","address":"10.254.210.216","prefix":26,"ask":{"what":"What is the broadcast address of the subnet?","kind":{"t":"Typed","type":"Ip"}},"unused":[]}

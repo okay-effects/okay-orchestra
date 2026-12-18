@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"modpow\",\"base\":16,\"exponent\":2000,\"modulus\":11,\"ask\":{\"what\":\"What is 16^2000 mod 11?\",\"kind\":{\"t\":\"Typed\",\"type\":\"Int\"}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

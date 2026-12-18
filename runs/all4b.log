@@ -1,0 +1,43 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all4b-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_e542d491/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1: 1 (answered, think>verify>compute, 3165 tokens, 729 s)
+[error] [3/39] trace-L3-s7-1: 4 (answered, think>compute>verify, 6851 tokens, 902 s)
+[error] [2/39] trace-L2-s7-1: 3 (answered, think>compute>verify, 7685 tokens, 1074 s)
+[error] [6/39] loops-L3-s7-1: 108 (answered, think>think>compute>verify>think>compute, 17532 tokens, 3052 s)
+[error] [4/39] loops-L1-s7-1: 45 (answered, think>compute>verify>compute>think>compute, 27944 tokens, 4317 s)
+[error] [7/39] probing-L1-s7-1: 8 (out of tokens, think>compute>compute>compute, 34036 tokens, 3293 s)
+[error] [8/39] probing-L2-s7-1: 5 (out of steps, think, 4156 tokens, 518 s)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all4b-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_c303fd88/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s

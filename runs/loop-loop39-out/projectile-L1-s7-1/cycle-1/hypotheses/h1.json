@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 11.5: Using projectile motion: max height = (v₀ sinθ)² / (2g) = (25 × sin30°)² / (2 × 9.81) = (12.5)² / 19.62 = 156.25 / 19.62 ≈ 7.96 m. Wait, let me recalculate. sin(30°) = 0.5, so v_y = 25 × 0.5 = 12.5 m/s. Max height = v_y² / (2g) = 156.25 / 19.62 ≈ 7.96 m.","expects":"11.5"}

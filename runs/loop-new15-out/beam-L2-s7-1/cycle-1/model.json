@@ -1,0 +1,1 @@
+{"class":"beam","length":"1 m","load":"2000 N","width":"20 mm","height":"60 mm","modulus":"200 GPa","ask":{"what":"Maximum deflection in mm","kind":{"t":"Quantity","unit":"mm","relTolerance":0.02}},"unused":[{"text":"2%","why":"tolerance for answer checking, not a physical parameter of the beam problem"}]}

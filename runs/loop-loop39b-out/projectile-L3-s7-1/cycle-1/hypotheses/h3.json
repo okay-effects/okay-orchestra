@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 105: Using g = 10 m/s²: vy = 25.98, solve 20 + 25.98t − 5t² = 0 → t ≈ 6.93 s, range = 15 × 6.93 ≈ 104.0 m, or with minor rounding ≈ 105 m.","expects":"105"}

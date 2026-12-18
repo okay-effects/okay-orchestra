@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2\",\"why\":\"the divisor in x = x / 2, already captured in facts[2]\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

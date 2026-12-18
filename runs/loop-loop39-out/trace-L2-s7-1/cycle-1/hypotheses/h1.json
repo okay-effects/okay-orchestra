@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 0: Starting with x=64 (even), the loop repeatedly halves x: 64→32→16→8→4→2→1. After 7 iterations x becomes 1 (odd), so the remaining 15 iterations apply x = x*5+1, growing x each time. The loop never prints anything — it only modifies x. Therefore the count of printed items is 0.","expects":"0"}

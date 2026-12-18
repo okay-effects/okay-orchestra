@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 0.140625: For AaBb × AaBb with independent genes and complete dominance, P(dominant for both traits) = 3/4 × 3/4 = 9/16. P(not dominant for both) = 7/16. For exactly 1 of 3 offspring: C(3,1) × (9/16) × (7/16)² = 3 × 9/16 × 49/256 = 1323/4096 ≈ 0.323.","expects":"0.140625"}

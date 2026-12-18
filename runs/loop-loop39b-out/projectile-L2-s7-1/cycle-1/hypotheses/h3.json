@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 25.3: Same calculation: initial vertical velocity = 20*sin60° = 17.32 m/s, rise = 17.32²/(2*9.81) = 15.29 m, total = 15.29 + 10 = 25.29 ≈ 25.3 m.","expects":"25.3"}

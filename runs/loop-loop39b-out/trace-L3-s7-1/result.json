@@ -1,0 +1,1 @@
+{"exit":"The refutation disputes the final value of x after 29 iterations of the Collatz process, arguing the model's answer is wrong. It attempts to trace the sequence through the 4→2→1 cycle and claims the result at step 29 is 8 rather than what the model produced. (no cause confirmed)","cycles":1}

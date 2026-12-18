@@ -1,0 +1,1 @@
+{"answer":"3","because":["h1","exactly one assignment fits every statement: knights A,C,F; knaves B,D,E","the question asks for the knaves, counted"],"cycles":1}

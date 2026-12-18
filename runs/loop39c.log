@@ -1,0 +1,57 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/loop39c-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_1bdf50d2/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1: 1 (answered, 1154 tokens, 177 s)
+[error] [2/39] trace-L2-s7-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold, 534 tokens, 91 s)
+[error] [3/39] trace-L3-s7-1: 1 (answered, 933 tokens, 250 s)
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] ConnectException: Connection refused; again in 2 s
+[error] [post] ConnectException: Connection refused; again in 4 s
+[error] [post] ConnectException: Connection refused; again in 8 s
+[error] [4/39] loops-L1-s7-1:  (the amended model is refuted: [Incomplete] facts[3].value.v: the model holds 51, the prose never states it, 1258 tokens, 185 s)
+[error] [5/39] loops-L2-s7-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[0].value.v: expected text, found a n, 506 tokens, 51 s)
+[error] [6/39] loops-L3-s7-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 3, the model neither hold, 419 tokens, 54 s)
+[error] [7/39] probing-L1-s7-1: 8 (answered, 146 tokens, 11 s)
+[error] [8/39] probing-L2-s7-1: 5 (answered, 111 tokens, 11 s)
+[error] [9/39] probing-L3-s7-1: 8 (answered, 119 tokens, 12 s)
+[error] [10/39] resistors-L1-s7-1: 6.51737968 (answered, 201 tokens, 32 s)
+[error] [11/39] resistors-L2-s7-1: 18.2053323 (answered, 228 tokens, 32 s)
+[error] [12/39] resistors-L3-s7-1: 40.1967436 (answered, 256 tokens, 30 s)
+[error] [13/39] beam-L1-s7-1: 75.3348214 (answered, 107 tokens, 18 s)
+[error] [14/39] beam-L2-s7-1: 0.578703704 (answered, 125 tokens, 17 s)
+[error] [15/39] beam-L3-s7-1: 0.232514881 (answered, 114 tokens, 15 s)
+[error] [16/39] amat-L1-s7-1: 10 (answered, 171 tokens, 17 s)
+[error] [17/39] amat-L2-s7-1: 3.2 (answered, 171 tokens, 12 s)
+[error] [18/39] amat-L3-s7-1: 2.36 (answered, 122 tokens, 10 s)
+[error] [19/39] subnet-L1-s7-1: 10.253.49.255 (answered, 55 tokens, 8 s)
+[error] [20/39] subnet-L2-s7-1: 10.254.210.255 (answered, 102 tokens, 11 s)
+[error] [21/39] subnet-L3-s7-1: 10.86.79.255 (answered, 54 tokens, 9 s)
+[error] [22/39] projectile-L1-s7-1: 7.96381244 (answered, 78 tokens, 10 s)
+[error] [23/39] projectile-L2-s7-1: 25.2905199 (answered, 79 tokens, 8 s)
+[error] [24/39] projectile-L3-s7-1: 89.6817282 (answered, 82 tokens, 8 s)
+[error] [25/39] stoich-L1-s7-1: 4.863568 (answered, 171 tokens, 14 s)
+[error] [26/39] stoich-L2-s7-1: 46.166323 (answered, 267 tokens, 22 s)
+[error] [27/39] stoich-L3-s7-1: 21.39415 (answered, 266 tokens, 21 s)
+[error] [28/39] genetics-L1-s7-1: 0.322998046875 (answered, 216 tokens, 18 s)
+[error] [29/39] genetics-L2-s7-1: 0.363372802734 (answered, 99 tokens, 10 s)
+[error] [30/39] genetics-L3-s7-1: 0.0563135147095 (answered, 164 tokens, 15 s)
+[error] [31/39] modular-L1-s7-1: 1 (answered, 110 tokens, 16 s)
+[error] [32/39] modular-L2-s7-1: 1 (answered, 110 tokens, 9 s)
+[error] [33/39] modular-L3-s7-1: 1 (answered, 118 tokens, 9 s)
+[error] [34/39] counting-L1-s7-1: 276 (answered, 165 tokens, 23 s)
+[error] [35/39] counting-L2-s7-1: 1451 (answered, 154 tokens, 19 s)
+[error] [36/39] counting-L3-s7-1: 12836 (answered, 174 tokens, 20 s)
+[error] [37/39] assignment-L1-s7-1: judge (answered, 120 tokens, 10 s)
+[error] [38/39] assignment-L2-s7-1: pilot (answered, 732 tokens, 54 s)
+[error] [39/39] assignment-L3-s7-1: chef (answered, 229 tokens, 17 s)
+[success] Total time: 1353 s (0:22:33.0), completed Dec 18, 2026, 10:33:55 AM
+done: loop39c

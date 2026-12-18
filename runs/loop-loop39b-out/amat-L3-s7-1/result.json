@@ -1,0 +1,1 @@
+{"exit":"the model of the task could not be made valid in 3 tries: [Inconsistent] links[0]: L1 -> L2: a fact is not stated; [Inconsistent] links[1]: L2 -> L3: a fact is not stated; [Inconsistent] links[2]: L3 -> memory: a fact is not stated","cycles":1}

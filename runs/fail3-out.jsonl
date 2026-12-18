@@ -1,0 +1,3 @@
+{"id":"probing-L1-s7-1","answer":"8","tokens":1493,"planner":0,"executors":1493,"nodes":2,"ending":"answered"}
+{"id":"stoich-L2-s7-1","answer":"46.17","tokens":1812,"planner":0,"executors":1812,"nodes":1,"ending":"answered"}
+{"id":"counting-L3-s7-1","answer":"12836","tokens":8228,"planner":0,"executors":8228,"nodes":3,"ending":"answered"}

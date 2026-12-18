@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 136: The outer loop runs i from 0 to 15. For each i, the inner loop runs j from i to 15, giving (16-i) iterations. Total = sum from i=0 to 15 of (16-i) = 16+15+...+1 = 16*17/2 = 136.","expects":"136"}

@@ -1,0 +1,18 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-stoich.jsonl /Users/sergiy/work/my/okay-orchestra/runs/stoich-out.jsonl 3
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_579bce8/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/3] stoich-L1-s7-1: 4.864 (answered, compute, 1889 tokens, 408 s)
+[error] [3/3] stoich-L3-s7-1: 21.394 (answered, compute, 440 tokens, 157 s)
+[error] [2/3] stoich-L2-s7-1: 46.17 (answered, compute>verify, 4026 tokens, 712 s)
+[error] done: 3 answered
+[success] Total time: 713 s (0:11:53.0), completed Dec 15, 2026, 10:43:09 PM
+done: stoich

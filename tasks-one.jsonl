@@ -1,0 +1,1 @@
+{"id":"counting-L2-s1-2","area":"math","level":2,"prompt":"Count the sequences of 8 integers, each from 1 to 6, whose sum is exactly 19 and in which no two neighbouring numbers are equal. Answer with the number only.","answer":{"kind":"num","value":3950.0,"tol":0.0}}

@@ -1,0 +1,1 @@
+{"id":"h2","verdict":"refuted","witness":"No field in the model contains the value 36.9 mA or any computed current. The facts list only raw component values (12 V, 220 Ω, 330 Ω, 470 Ω, 220 Ω) and an integer 2 for significant digits. The ask field requests a current in mA but no answer field or derived fact provides 36.9."}

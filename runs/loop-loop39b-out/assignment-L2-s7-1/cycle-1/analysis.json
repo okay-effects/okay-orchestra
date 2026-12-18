@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"poet","reads":["h3","model-check (weaker than an exact check): The claim correctly states that Eli does not hold poet (fact: {person:Eli, item:poet, holds:false}), so answering 'poet' for Eli's job is indeed contradicted by the model."]}

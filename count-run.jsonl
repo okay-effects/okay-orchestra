@@ -1,0 +1,6 @@
+{"id":"counting-L1-s1-2","answer":"723","tokens":30618,"planner":0,"executors":30618,"nodes":6,"ending":"out of tokens"}
+{"id":"counting-L2-s1-2","answer":"20805","tokens":2376,"planner":0,"executors":2376,"nodes":2,"ending":"answered"}
+{"id":"counting-L2-s1-1","answer":"6806","tokens":34688,"planner":0,"executors":34688,"nodes":6,"ending":"out of tokens"}
+{"id":"counting-L1-s1-1","answer":"158","tokens":28062,"planner":0,"executors":28062,"nodes":6,"ending":"out of steps"}
+{"id":"counting-L3-s1-2","answer":"21088","tokens":24178,"planner":0,"executors":24178,"nodes":5,"ending":"answered"}
+{"id":"counting-L3-s1-1","answer":"-32","tokens":29916,"planner":0,"executors":29916,"nodes":7,"ending":"out of steps"}

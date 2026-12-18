@@ -1,0 +1,1 @@
+{"exit":"All three refutations agree that the correct AMAT is approximately 2.96–3.2 ns, not the model's implied ~48.8 ns, and that the formula must account for the hierarchical cache structure (L1 hit time plus miss penalties cascading through L2 to memory) rather than simply averaging raw access times. (no cause confirmed)","cycles":1}

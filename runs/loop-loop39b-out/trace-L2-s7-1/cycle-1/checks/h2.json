@@ -1,0 +1,1 @@
+{"id":"h2","verdict":"refuted","witness":"Claim step '6→3' uses 3*1=3 (i.e., 3x+1 rule), but the model fact says x = x*5+1, which would give 6→31, not 6→3."}

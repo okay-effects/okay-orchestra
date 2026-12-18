@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 37: Same calculation: Rp = 1/(1/330+1/470+1/220) ≈ 103 Ω, total R ≈ 323 Ω, I = 12/323 ≈ 37.1 mA, rounded to 2 significant digits gives 37 mA.","expects":"37"}

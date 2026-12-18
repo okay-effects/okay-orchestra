@@ -1,0 +1,1 @@
+{"text":"```json\n{\"class\":\"modpow\",\"base\":23,\"exponent\":360,\"modulus\":7,\"ask\":{\"what\":\"What is 23^360 mod 7?\",\"kind\":{\"t\":\"Count\"}},\"unused\":[]}\n```","errors":[],"analysis":"Analysis: nothing to fix."}

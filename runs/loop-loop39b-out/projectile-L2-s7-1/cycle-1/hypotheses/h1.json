@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 25.16: Using v_y = 20*sin(60°) = 17.32 m/s, max height above launch = v_y²/(2g) = 300/19.62 ≈ 15.29 m, plus initial height 10 m gives ≈ 25.29 m. Using g=9.81: 300/19.62 = 15.29 + 10 = 25.29 m.","expects":"25.16"}

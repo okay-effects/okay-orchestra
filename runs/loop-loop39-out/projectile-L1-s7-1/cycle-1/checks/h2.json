@@ -1,0 +1,1 @@
+{"id":"h2","verdict":"proved","value":"7.96","evidence":["model-check (weaker than an exact check): The model provides initial speed 25 m/s, launch angle 30°, g = 9.81 m/s², and initial height 0 m. The maximum height formula (v₀ sinθ)²/(2g) = (25 × 0.5)²/(2 × 9.81) = 156.25/19.62 ≈ 7.96 m is correct, and 7.96 m falls within the 2% relative tolerance of the expected answer."]}

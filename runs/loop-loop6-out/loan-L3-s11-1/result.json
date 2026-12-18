@@ -1,0 +1,1 @@
+{"exit":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'dollars' is not known; [Incomplete] rates[0].annualRate: the model holds 0.06, the prose never states it; [Incomplete] rates[1].fromMonth: the model holds 7, the prose never states it; [Incomplete] rates[1].annualRate: the model holds 0.08, the prose never states it","cycles":1}

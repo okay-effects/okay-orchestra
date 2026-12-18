@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"facts[2].name\",\"value\":\"if x is even then x = x / 2 (integer)\"},{\"at\":\"facts[3].name\",\"value\":\"else x = x * 3 + 1\"}],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2\",\"why\":\"part of the even rule condition (x is even), not a standalone value\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

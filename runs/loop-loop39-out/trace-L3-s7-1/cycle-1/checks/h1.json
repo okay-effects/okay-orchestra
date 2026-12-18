@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"29","evidence":["model-check (weaker than an exact check): The model specifies times=29 (the loop repeats 29 times) and the ask kind is 'Count' asking 'What does it print?'. Since each iteration prints the current value of x, the loop prints 29 times. The answer 29 is consistent with the model fields."]}

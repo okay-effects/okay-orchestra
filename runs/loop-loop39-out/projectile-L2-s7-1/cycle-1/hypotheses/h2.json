@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 25.29: Using v_y = 20*sin(60°) = 17.32 m/s, rise = v_y²/(2g) = 300/19.62 = 15.29 m, plus initial height 10 m = 25.29 m.","expects":"25.29"}

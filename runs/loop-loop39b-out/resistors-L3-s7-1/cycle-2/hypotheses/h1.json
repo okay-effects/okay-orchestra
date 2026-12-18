@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 20: The 330, 470, and 220 ohm resistors are in parallel. Their equivalent resistance: 1/Rp = 1/330 + 1/470 + 1/220 = 0.003030 + 0.002128 + 0.004545 = 0.009703, so Rp ≈ 103.06 Ω. Total resistance = R1 + Rp = 220 + 103.06 = 323.06 Ω. Current from source = 12 V / 323.06 Ω ≈ 0.03714 A ≈ 37.1 mA.","expects":"20"}

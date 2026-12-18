@@ -1,0 +1,39 @@
+{"id":"trace-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: requirement failed: no HTTP answer"}
+{"id":"loops-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: requirement failed: no HTTP answer"}
+{"id":"trace-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: requirement failed: no HTTP answer"}
+{"id":"trace-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: requirement failed: no HTTP answer"}
+{"id":"probing-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"probing-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"loops-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"loops-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"probing-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"resistors-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"resistors-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"resistors-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"beam-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"beam-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"beam-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"amat-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"amat-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"amat-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"subnet-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"subnet-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"projectile-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"subnet-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"projectile-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"projectile-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"stoich-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"stoich-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"stoich-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"genetics-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"genetics-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"genetics-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"modular-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"modular-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"modular-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"counting-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"counting-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"assignment-L1-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"counting-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"assignment-L2-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}
+{"id":"assignment-L3-s7-1","answer":"","tokens":0,"planner":0,"executors":0,"nodes":0,"ending":"error: Connection refused"}

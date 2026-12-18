@@ -1,0 +1,1 @@
+{"id":"h3","verdict":"refuted","witness":"says[2]: Cy states IsKnight(Cy, knight=false). If Cy is a knave, this statement is true (knaves are not knights), but knaves only make false statements—contradiction. So Cy must be a knight, not a knave as the answer claims."}

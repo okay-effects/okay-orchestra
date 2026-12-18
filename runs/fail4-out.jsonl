@@ -1,0 +1,4 @@
+{"id":"beam-L2-s1-2","answer":"0.49","tokens":6996,"planner":0,"executors":6996,"nodes":2,"ending":"answered"}
+{"id":"resistors-L1-s1-1","answer":"16","tokens":11239,"planner":0,"executors":11239,"nodes":3,"ending":"answered"}
+{"id":"amat-L1-s1-2","answer":"10","tokens":17037,"planner":0,"executors":17037,"nodes":5,"ending":"answered"}
+{"id":"counting-L3-s1-1","answer":"48619248","tokens":35204,"planner":0,"executors":35204,"nodes":5,"ending":"out of tokens"}

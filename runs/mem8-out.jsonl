@@ -1,0 +1,8 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":184,"planner":0,"executors":184,"nodes":1,"ending":"answered"}
+{"id":"resistors-L2-s7-1","answer":"18.20533227218464","tokens":284,"planner":0,"executors":284,"nodes":1,"ending":"answered"}
+{"id":"amat-L1-s7-1","answer":"10","tokens":376,"planner":0,"executors":376,"nodes":2,"ending":"answered"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":1757,"planner":0,"executors":1757,"nodes":2,"ending":"answered"}
+{"id":"stoich-L2-s7-1","answer":"46.17","tokens":1929,"planner":0,"executors":1929,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s7-1","answer":"10.86.79.255","tokens":1948,"planner":0,"executors":1948,"nodes":4,"ending":"answered"}
+{"id":"modular-L1-s7-1","answer":"1","tokens":377,"planner":0,"executors":377,"nodes":2,"ending":"answered"}
+{"id":"modular-L2-s7-1","answer":"1","tokens":361,"planner":0,"executors":361,"nodes":2,"ending":"answered"}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 1: Starting with x=256, applying the Collatz rules 14 times: 256→128→64→32→16→8→4→2→1→4→2→1→4→2→1. After 14 iterations x=1.","expects":"1"}

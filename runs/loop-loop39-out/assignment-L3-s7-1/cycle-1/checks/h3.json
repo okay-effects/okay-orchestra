@@ -1,0 +1,1 @@
+{"id":"h3","verdict":"refuted","witness":"Bob has two contradictory statements: {speaker:'Bob', statement:{t:'IsKnight', person:'Bob', knight:false}} and {speaker:'Bob', statement:{t:'IsKnight', person:'Bob', knight:true}}. Similarly Ann and Fay each have contradictory pairs. The model is inconsistent."}

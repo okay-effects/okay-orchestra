@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 4: Simulating the Collatz sequence from 488 for 29 iterations: the sequence enters the 4→2→1 cycle after step 22. Steps 23-29 give 4,2,1,4,2,1,4, so the final value is 4.","expects":"4"}

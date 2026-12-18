@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 104.7: Decompose velocity: vx = 30·cos60° = 15 m/s, vy = 30·sin60° ≈ 25.98 m/s. Solve 20 + 25.98t − 4.905t² = 0 → t ≈ 6.98 s. Horizontal distance = 15 × 6.98 ≈ 104.7 m.","expects":"104.7"}

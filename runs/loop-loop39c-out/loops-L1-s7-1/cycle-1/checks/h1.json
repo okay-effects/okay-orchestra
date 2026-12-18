@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"The fact named 'count' with value 0 is the one that should represent how many times count += 1 is executed, not the fact '(i + j) % 3' with value 16."}

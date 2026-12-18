@@ -1,0 +1,1 @@
+A 8 x 8 grid has rows and columns numbered from 0. A token starts at (0,0) and must reach (7,7), moving one step right or one step down each time. The cells (0,4), (1,7), (2,5), (5,3), (7,6) are blocked. The path may change direction (right to down or down to right) at most 3 times. How many different paths are there? Answer with the number only.

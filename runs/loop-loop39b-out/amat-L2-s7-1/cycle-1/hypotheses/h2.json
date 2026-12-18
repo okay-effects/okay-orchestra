@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 3.2: AMAT = L1_time + L1_miss_rate × L2_time + L1_miss_rate × L2_miss_rate × mem_time = 1 + 0.05×12 + 0.05×0.4×80 = 1 + 0.6 + 1.6 = 3.2 ns","expects":"3.2"}

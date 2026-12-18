@@ -1,0 +1,1 @@
+Count the sequences of 7 integers, each from 1 to 6, whose sum is exactly 17 and in which no two neighbouring numbers are equal. Answer with the number only.

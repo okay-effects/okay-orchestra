@@ -1,0 +1,7 @@
+run1 [error] [1/3] stoich-L1-s7-1: 4.864 (answered, compute, 460 tokens, 88 s)
+run1 [error] [2/3] stoich-L2-s7-1: 46.17 (answered, compute, 445 tokens, 95 s)
+run1 [error] [3/3] stoich-L3-s7-1: 21.394 (answered, compute, 444 tokens, 68 s)
+run2 [error] [1/3] stoich-L1-s7-1: 4.864 (answered, compute, 1889 tokens, 408 s)
+run2 [error] [3/3] stoich-L3-s7-1: 21.394 (answered, compute, 440 tokens, 157 s)
+run2 [error] [2/3] stoich-L2-s7-1: 46.17 (answered, compute>verify, 4026 tokens, 712 s)
+done: stoich2

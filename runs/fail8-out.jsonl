@@ -1,0 +1,10 @@
+{"id":"resistors-L1-s1-1","answer":"16","tokens":7784,"planner":0,"executors":7784,"nodes":2,"ending":"answered"}
+{"id":"beam-L2-s1-2","answer":"49","tokens":17383,"planner":0,"executors":17383,"nodes":3,"ending":"answered"}
+{"id":"counting-L3-s1-1","answer":"10376","tokens":6379,"planner":0,"executors":6379,"nodes":3,"ending":"answered"}
+{"id":"subnet-L2-s1-1","answer":"10.164.71.127","tokens":12920,"planner":0,"executors":12920,"nodes":4,"ending":"answered"}
+{"id":"amat-L1-s1-2","answer":"9.8","tokens":24345,"planner":0,"executors":24345,"nodes":7,"ending":"out of steps"}
+{"id":"stoich-L1-s1-1","answer":"2.43","tokens":8351,"planner":0,"executors":8351,"nodes":3,"ending":"answered"}
+{"id":"projectile-L3-s1-2","answer":"55.47","tokens":27430,"planner":0,"executors":27430,"nodes":4,"ending":"answered"}
+{"id":"genetics-L3-s1-2","answer":"0.0563","tokens":10899,"planner":0,"executors":10899,"nodes":2,"ending":"answered"}
+{"id":"modular-L3-s1-1","answer":"0","tokens":576,"planner":0,"executors":576,"nodes":2,"ending":"answered"}
+{"id":"stoich-L2-s1-1","answer":"9.73","tokens":14531,"planner":0,"executors":14531,"nodes":4,"ending":"answered"}

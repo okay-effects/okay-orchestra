@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 1: 28 ≡ 2 (mod 13). 36 = 3*12, and by Fermat's little theorem 2^12 ≡ 1 (mod 13), so 2^36 = (2^12)^3 ≡ 1 (mod 13).","expects":"1"}

@@ -1,0 +1,1 @@
+{"id":"h2","verdict":"refuted","witness":"AMAT = L1_time + L1_miss_rate × L2_time + L1_miss_rate × L2_miss_rate × (mem_time - L2_time) = 1 + 0.05×12 + 0.05×0.4×(80-12) = 1 + 0.6 + 1.36 = 2.96 ns"}

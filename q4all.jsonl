@@ -1,0 +1,5 @@
+{"id":"trace-L2-s1-1","answer":"10916","tokens":258,"planner":0,"executors":258,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s1-1","answer":"38","tokens":2336,"planner":0,"executors":2336,"nodes":1,"ending":"answered"}
+{"id":"trace-L1-s1-1","answer":"7716","tokens":3245,"planner":0,"executors":3245,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s1-1","answer":"16","tokens":305,"planner":0,"executors":305,"nodes":1,"ending":"answered"}
+{"id":"probing-L1-s1-1","answer":"6","tokens":10858,"planner":0,"executors":10858,"nodes":1,"ending":"answered"}

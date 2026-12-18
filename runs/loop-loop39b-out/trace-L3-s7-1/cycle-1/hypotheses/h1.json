@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 4: Starting from x=488, the Collatz sequence is run for 29 iterations. The sequence enters the 4→2→1 cycle. After 29 steps, x lands on 4.","expects":"4"}

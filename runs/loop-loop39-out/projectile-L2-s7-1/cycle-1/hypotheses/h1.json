@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 27.14: The ball is thrown from 10 m height at 20 m/s at 60°. Vertical component: v_y = 20*sin(60°) = 20*(√3/2) ≈ 17.32 m/s. Max height above launch point: v_y²/(2g) = 300/(2*9.81) ≈ 15.29 m. Total max height above ground: 10 + 15.29 ≈ 25.29 m.","expects":"27.14"}

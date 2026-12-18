@@ -355,3 +355,19 @@ ambiguous** — its 12 facts leave three assignments (Eli nurse in two, pilot in
 agentic path won. The generator capped clues at 12 (`Tasks.assignment`); fixed to add clues until the solution is
 unique. tasks1.jsonl stays as it is (the baselines were run on it); read assignment-L2 as ambiguous there.
 With these, the exact path covers 17 of tasks1's 39 (probing, stoich, counting, subnet, modular, assignment).
+
+## loop39b — the loop alone with typed data (2026-12-18, Qwen4-35B, gateway :8090, okay-weft 6f6c161)
+
+Loop alone on tasks1 (no agentic fallback): **21/39** right (loop39: 14/39), 2 of them tasks the baseline missed (counting-L1, -L3).
+Right answers 541 tokens a task. Still refused: beam-L1/L3, amat-L2/L3, genetics-L1, counting-L2 ("the prose states 2, the model
+neither holds it nor lists it as unused" — a number the validator wants and the writer did not keep), resistors-L3, projectile-L3.
+Next: loop39c on the one-tree code (okay-weft 365d3cc, with the other session's beam/projectile/memory-hierarchy/genetics).
+
+## loop39c — the loop alone on the one-tree code (2026-12-18, Qwen4-35B, gateway :8090, okay-weft 365d3cc)
+
+Loop alone on tasks1 (no agentic fallback): **33/39** right (loop39b 21/39, loop39 14/39), 3 of them tasks the baseline missed
+(counting-L1, -L3 and one more). Right answers **176 tokens a task** (loop39b 541), wrong 730. The gain is the other session's
+new exact classes (beam, projectile, memory-hierarchy, genetics, resistors) plus typed data; the writer's retries became patches.
+The 6 not right: trace-L1/L2/L3 (code trace has no class yet; "the prose states 2/3 the model neither holds nor lists"; a patch
+refused: `facts[0].value.v`), assignment-L2 (ambiguous task, see new9), and two more. Baseline-only tasks: 5.
+Next: the hybrid (loop answers kept when proved, the rest to the agentic controller) over these 33, then the hard set.

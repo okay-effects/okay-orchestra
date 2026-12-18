@@ -1,0 +1,1 @@
+{"class":"counting","length":6,"low":1,"high":5,"constraints":[{"t":"SumIs","total":14},{"t":"NoEqualNeighbours"}],"ask":{"what":"Count the sequences","kind":{"t":"Count"}},"unused":[{"text":"2","why":"The refutation refers to a value '2' stated in the prose that is not present in the task text; no such value appears in the problem statement."}]}

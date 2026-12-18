@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 0.03295: For AaBb × AaBb with independent genes and complete dominance, P(offspring shows dominant phenotype for both traits) = 3/4 × 3/4 = 9/16. For exactly 5 out of 5 offspring: (9/16)^5 = 59049/1048576 ≈ 0.05631.","expects":"0.03295"}

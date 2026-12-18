@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"25.29","reads":["h2","model-check (weaker than an exact check): The model provides all necessary facts: initial speed 20 m/s, angle 60°, initial height 10 m, g=9.81 m/s². The calculation v_y = 20*sin(60°) = 17.32 m/s, rise = 17.32²/(2*9.81) = 300/19.62 = 15.29 m, plus 10 m initial height = 25.29 m is correct and within the 2% tolerance."]}

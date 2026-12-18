@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 37: For each i from 0 to 15, j ranges from i to 15. We need (i+j)%4==2, meaning j≡(2-i) mod 4. Counting valid j values for each i and summing gives 37 total executions.","expects":"37"}

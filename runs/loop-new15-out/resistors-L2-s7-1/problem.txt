@@ -1,0 +1,1 @@
+A 5 V source drives resistor R1 = 100 ohm in series with a parallel group of 470, 680, 470 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.

@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 20: Assuming the three resistors (330, 470, 220 ohm) are in parallel, their equivalent resistance is 1/(1/330+1/470+1/220) ≈ 105.5 ohm. Total resistance = 220 + 105.5 = 325.5 ohm. Current = 12/325.5 ≈ 36.9 mA.","expects":"20"}

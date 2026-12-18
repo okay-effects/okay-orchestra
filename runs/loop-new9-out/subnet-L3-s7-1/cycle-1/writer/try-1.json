@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"subnet\",\"address\":\"10.86.77.234\",\"prefix\":22,\"ask\":{\"what\":\"What is the broadcast address of the subnet?\",\"kind\":{\"t\":\"Choice\",\"options\":[\"dotted address\"]}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 10: AMAT = hit_time + miss_rate × miss_penalty = 2 + (1 - 0.90) × 80 = 2 + 0.10 × 80 = 2 + 8 = 10 ns","expects":"10"}

@@ -1,0 +1,96 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 7 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] compiling 11 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all35-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_249ddfbb/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1: 1 (answered, compute>think, 13938 tokens, 3932 s)
+[error] [3/39] trace-L3-s7-1: 4 (answered, compute, 7572 tokens, 2102 s)
+[error] [4/39] loops-L1-s7-1: 45 (answered, compute, 3190 tokens, 1450 s)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 2 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all35-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_90c7bd39/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all35-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_53b832ec/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/all35-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_aef032af/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [5/39] loops-L2-s7-1: 36 (answered, compute, 171 tokens, 51 s)
+[error] [2/39] trace-L2-s7-1: 3 (answered, compute, 176 tokens, 58 s)
+[error] [7/39] probing-L1-s7-1: 1 (answered, compute, 110 tokens, 53 s)
+[error] [6/39] loops-L3-s7-1: 108 (answered, compute, 178 tokens, 66 s)
+[error] [8/39] probing-L2-s7-1: 5 (answered, compute, 425 tokens, 103 s)
+[error] [9/39] probing-L3-s7-1: 8 (answered, compute, 427 tokens, 121 s)
+[error] [10/39] resistors-L1-s7-1: 6.517 (answered, compute, 217 tokens, 69 s)
+[error] [12/39] resistors-L3-s7-1: 40.20 (answered, compute, 262 tokens, 84 s)
+[error] [11/39] resistors-L2-s7-1: 18.205 (answered, compute, 438 tokens, 137 s)
+[error] [14/39] beam-L2-s7-1: 0.5787 (answered, think>compute>verify>compute, 2273 tokens, 882 s)
+[error] [13/39] beam-L1-s7-1: 75.33 (answered, compute, 4861 tokens, 1224 s)
+[error] [16/39] amat-L1-s7-1: 10.0 (answered, think>compute, 419 tokens, 127 s)
+[error] [15/39] beam-L3-s7-1: 0.2325 (answered, compute>verify>compute, 3662 tokens, 838 s)
+[error] [17/39] amat-L2-s7-1: 3.2 (answered, think>verify>compute, 1286 tokens, 423 s)
+[error] [19/39] subnet-L1-s7-1: 10.253.49.255 (answered, think>compute, 866 tokens, 276 s)
+[error] [20/39] subnet-L2-s7-1: 10.254.210.255 (answered, think>verify, 1280 tokens, 285 s)
+[error] [18/39] amat-L3-s7-1: 2.36 (answered, compute>think>verify, 2790 tokens, 716 s)
+[error] [22/39] projectile-L1-s7-1: 7.96 (answered, compute, 175 tokens, 95 s)
+[error] [23/39] projectile-L2-s7-1: 25.2905 (answered, think>verify, 1345 tokens, 353 s)
+[error] [21/39] subnet-L3-s7-1: 10.86.79.255 (answered, think>compute>verify, 2999 tokens, 747 s)
+[error] [25/39] stoich-L1-s7-1: 4.89 (out of steps, compute>think>verify>think>think>think>verify>compute, 4847 tokens, 1615 s)
+[error] [26/39] stoich-L2-s7-1: 115.8 (answered, compute, 159 tokens, 63 s)
+[error] [27/39] stoich-L3-s7-1: 21.39 (answered, compute>think>verify, 1435 tokens, 425 s)
+[error] [28/39] genetics-L1-s7-1: 0.3230 (answered, think>compute>think>compute, 3327 tokens, 966 s)
+[error] [24/39] projectile-L3-s7-1: 89.68 (out of steps, compute>think>verify>compute>think>compute>think>think, 14933 tokens, 3406 s)
+[error] [30/39] genetics-L3-s7-1: 0.0563 (answered, think>verify>compute, 1587 tokens, 402 s)
+[error] [29/39] genetics-L2-s7-1: 0.3634 (answered, think>compute, 2501 tokens, 629 s)
+[error] [31/39] modular-L1-s7-1: 1 (answered, think>compute, 257 tokens, 107 s)
+[error] [32/39] modular-L2-s7-1: 1 (answered, compute, 64 tokens, 48 s)
+[error] [33/39] modular-L3-s7-1: 1 (answered, think>verify>compute, 1685 tokens, 546 s)
+[error] [34/39] counting-L1-s7-1: 276 (answered, compute>verify>compute>think, 11679 tokens, 3044 s)
+[error] [35/39] counting-L2-s7-1: 1451 (answered, compute>verify>compute, 8879 tokens, 2582 s)
+[error] [37/39] assignment-L1-s7-1: judge (answered, think, 305 tokens, 90 s)
+[error] [38/39] assignment-L2-s7-1: nurse (answered, compute>think>compute, 5349 tokens, 2000 s)
+[error] [39/39] assignment-L3-s7-1: chef (answered, think>verify, 636 tokens, 242 s)
+[error] [36/39] counting-L3-s7-1:  (out of tokens, compute>compute>compute>compute>compute, 30294 tokens, 3829 s)
+[error] done: 35 answered
+[success] Total time: 14070 s (03:54:30.0), completed Dec 15, 2026, 12:18:11 PM
+done: all35

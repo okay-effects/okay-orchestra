@@ -1,0 +1,1 @@
+{"id":"h3","verdict":"proved","value":"1","evidence":["model-check (weaker than an exact check): The model's reasoning is correct: 28 ≡ 2 (mod 13), so 28^36 ≡ 2^36 (mod 13). Since 36 = 3×12 and by Fermat's little theorem 2^12 ≡ 1 (mod 13), we get 2^36 = (2^12)^3 ≡ 1^3 = 1 (mod 13). The answer is 1."]}

@@ -1,0 +1,1 @@
+A program: x = 488; repeat 29 times: if x is even then x = x / 2 (integer) else x = x * 3 + 1; then print x. What does it print? Answer with the number only.

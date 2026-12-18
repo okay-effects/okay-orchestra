@@ -1,0 +1,7 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":3165,"planner":0,"executors":3165,"nodes":3,"ending":"answered"}
+{"id":"trace-L3-s7-1","answer":"4","tokens":6851,"planner":0,"executors":6851,"nodes":3,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":7685,"planner":0,"executors":7685,"nodes":3,"ending":"answered"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":17532,"planner":0,"executors":17532,"nodes":6,"ending":"answered"}
+{"id":"loops-L1-s7-1","answer":"45","tokens":27944,"planner":0,"executors":27944,"nodes":6,"ending":"answered"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":34036,"planner":0,"executors":34036,"nodes":4,"ending":"out of tokens"}
+{"id":"probing-L2-s7-1","answer":"5","tokens":4156,"planner":0,"executors":4156,"nodes":1,"ending":"out of steps"}

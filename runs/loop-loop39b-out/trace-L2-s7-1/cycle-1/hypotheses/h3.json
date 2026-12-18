@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 6: Starting x=64, repeat 22 times. 64→32→16→8→4→2→1 in 6 steps. Then cycle: 1→6→3→16→8→4→2→1 (7 steps per cycle). 22-6=16 remaining. 16 mod 7=2. From 1: 2 steps gives 1→6→3. But if counting differently (0-indexed), 2 steps from 1 lands on 3. Alternatively if the cycle offset is different, could be 6.","expects":"6"}

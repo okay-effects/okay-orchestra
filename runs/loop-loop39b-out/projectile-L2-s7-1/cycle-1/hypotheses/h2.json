@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 25.29: v_y = 20*sin(60°) = 20*(√3/2) = 17.32 m/s. Max height above launch point = v_y²/(2g) = (17.32)²/(2*9.81) = 300/19.62 = 15.29 m. Total max height above ground = 15.29 + 10 = 25.29 m.","expects":"25.29"}

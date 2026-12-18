@@ -1,0 +1,1 @@
+{"id":"h2","verdict":"refuted","witness":"Eli could be pilot: assign Eli=pilot, Ann=nurse, Bob=poet, Cy=judge, Dee=chef. This satisfies all facts (Eli≠poet, Bob≠chef, Ann≠poet, Eli≠chef, Bob≠judge, Ann≠pilot, Dee≠judge, Ann≠judge, Dee≠nurse, Dee≠chef, Cy≠chef, Cy=judge). Therefore the answer is not uniquely nurse."}

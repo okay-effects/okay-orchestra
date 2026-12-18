@@ -1,0 +1,1 @@
+{"id":"h3","verdict":"proved","value":"7.97","evidence":["model-check (weaker than an exact check): The maximum height is computed as (v·sinθ)²/(2g) = (25·sin30°)²/(2·9.81) = (12.5)²/19.62 = 156.25/19.62 ≈ 7.9638 m, which rounds to 7.97 m. This falls within the 2% relative tolerance of the model's expected answer."]}

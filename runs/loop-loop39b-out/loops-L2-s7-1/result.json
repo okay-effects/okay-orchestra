@@ -1,0 +1,1 @@
+{"exit":"The refutation points out that the model lists integer facts for the constants 4 and 2 (from `% 4` and `== 2`) but fails to incorporate them into the count calculation, meaning the model treats the inner loop as unconditional when in reality a conditional filter restricts how many times `count += 1` actually executes. (no cause confirmed)","cycles":1}

@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"Step-by-step: 64→32→16→8→4→2→1 (6 steps). Cycle from 1: 1→6→3→16→8→4→2→1 (length 7). 22-6=16 remaining. 16 mod 7 = 2. Two steps from 1: 1→6→3. Final value is 3, not 1."}

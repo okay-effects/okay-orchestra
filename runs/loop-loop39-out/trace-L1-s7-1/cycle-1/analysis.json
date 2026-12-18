@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"14","reads":["h1","model-check (weaker than an exact check): The model's facts confirm times=14 (the loop repeats 14 times), the ask kind is 'Count' (asking for the number of prints), and each iteration prints something, so the count of prints equals the number of repetitions, which is 14."]}

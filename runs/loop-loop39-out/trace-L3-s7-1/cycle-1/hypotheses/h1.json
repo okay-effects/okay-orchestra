@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 29: The loop repeats 29 times (times=29). Each iteration prints the current value of x (after applying the Collatz step). The question asks 'What does it print?' with kind 'Count', meaning how many times does it print. Since the loop runs 29 times, it prints 29 times.","expects":"29"}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["*"],"claim":"the answer is 102.6: Using projectile motion: v0=30 m/s at 60°, h=20 m, g=9.81 m/s². vx=30cos60°=15 m/s, vy0=30sin60°≈25.98 m/s. Solving 20+25.98t-4.905t²=0 gives t≈6.84 s. Horizontal distance = 15×6.84 ≈ 102.6 m.","expects":"102.6"}

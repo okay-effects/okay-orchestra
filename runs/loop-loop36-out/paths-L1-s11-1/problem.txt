@@ -1,0 +1,1 @@
+A 5 x 5 grid has rows and columns numbered from 0. A token starts at (0,0) and must reach (4,4), moving one step right or one step down each time. The cells (2,3), (3,1), (4,1) are blocked. How many different paths are there? Answer with the number only.

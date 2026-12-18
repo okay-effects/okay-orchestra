@@ -1,0 +1,39 @@
+{"id":"trace-L1-s7-1","answer":"","tokens":987,"planner":0,"executors":987,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"trace-L2-s7-1","answer":"","tokens":1808,"planner":0,"executors":1808,"nodes":1,"ending":"the amended model is refuted: [Incomplete] prose: the prose states 2, the model neither holds it nor lists it as unused;"}
+{"id":"trace-L3-s7-1","answer":"","tokens":981,"planner":0,"executors":981,"nodes":1,"ending":"The refutation disputes the final value of x after 29 iterations of the Collatz process, arguing the model's answer is w"}
+{"id":"loops-L1-s7-1","answer":"","tokens":530,"planner":0,"executors":530,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] facts[0].name: the name 'outerStart' is not in th"}
+{"id":"loops-L2-s7-1","answer":"","tokens":1224,"planner":0,"executors":1224,"nodes":1,"ending":"The refutation points out that the model lists integer facts for the constants 4 and 2 (from `% 4` and `== 2`) but fails"}
+{"id":"loops-L3-s7-1","answer":"","tokens":997,"planner":0,"executors":997,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":90,"planner":0,"executors":90,"nodes":1,"ending":"answered"}
+{"id":"probing-L2-s7-1","answer":"5","tokens":106,"planner":0,"executors":106,"nodes":1,"ending":"answered"}
+{"id":"probing-L3-s7-1","answer":"8","tokens":119,"planner":0,"executors":119,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s7-1","answer":"","tokens":899,"planner":0,"executors":899,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] facts[0].name: the name 'source voltage' is not i"}
+{"id":"resistors-L2-s7-1","answer":"","tokens":1016,"planner":0,"executors":1016,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] facts[0].name: the name 'source voltage' is not i"}
+{"id":"resistors-L3-s7-1","answer":"37","tokens":3924,"planner":0,"executors":3924,"nodes":1,"ending":"answered"}
+{"id":"beam-L1-s7-1","answer":"","tokens":1210,"planner":0,"executors":1210,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"beam-L2-s7-1","answer":"0.579","tokens":2304,"planner":0,"executors":2304,"nodes":1,"ending":"answered"}
+{"id":"beam-L3-s7-1","answer":"","tokens":1010,"planner":0,"executors":1010,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold"}
+{"id":"amat-L1-s7-1","answer":"8","tokens":1352,"planner":0,"executors":1352,"nodes":1,"ending":"answered"}
+{"id":"amat-L2-s7-1","answer":"","tokens":2636,"planner":0,"executors":2636,"nodes":1,"ending":"All three refutations agree that the correct AMAT is approximately 2.96–3.2 ns, not the model's implied ~48.8 ns, and th"}
+{"id":"amat-L3-s7-1","answer":"","tokens":932,"planner":0,"executors":932,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Inconsistent] links[0]: L1 -> L2: a fact is not stated; [Inco"}
+{"id":"subnet-L1-s7-1","answer":"10.253.49.255","tokens":55,"planner":0,"executors":55,"nodes":1,"ending":"answered"}
+{"id":"subnet-L2-s7-1","answer":"10.254.210.255","tokens":56,"planner":0,"executors":56,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s7-1","answer":"10.86.79.255","tokens":59,"planner":0,"executors":59,"nodes":1,"ending":"answered"}
+{"id":"projectile-L1-s7-1","answer":"8","tokens":1276,"planner":0,"executors":1276,"nodes":1,"ending":"answered"}
+{"id":"projectile-L2-s7-1","answer":"25.29","tokens":1761,"planner":0,"executors":1761,"nodes":1,"ending":"answered"}
+{"id":"projectile-L3-s7-1","answer":"104.7","tokens":1485,"planner":0,"executors":1485,"nodes":1,"ending":"answered"}
+{"id":"stoich-L1-s7-1","answer":"4.863568","tokens":532,"planner":0,"executors":532,"nodes":1,"ending":"answered"}
+{"id":"stoich-L2-s7-1","answer":"46.166323","tokens":538,"planner":0,"executors":538,"nodes":1,"ending":"answered"}
+{"id":"stoich-L3-s7-1","answer":"21.39415","tokens":355,"planner":0,"executors":355,"nodes":1,"ending":"answered"}
+{"id":"genetics-L1-s7-1","answer":"","tokens":832,"planner":0,"executors":832,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold"}
+{"id":"genetics-L2-s7-1","answer":"0.3634","tokens":1550,"planner":0,"executors":1550,"nodes":1,"ending":"answered"}
+{"id":"genetics-L3-s7-1","answer":"0.05631","tokens":1526,"planner":0,"executors":1526,"nodes":1,"ending":"answered"}
+{"id":"modular-L1-s7-1","answer":"1","tokens":56,"planner":0,"executors":56,"nodes":1,"ending":"answered"}
+{"id":"modular-L2-s7-1","answer":"1","tokens":56,"planner":0,"executors":56,"nodes":1,"ending":"answered"}
+{"id":"modular-L3-s7-1","answer":"1","tokens":116,"planner":0,"executors":116,"nodes":1,"ending":"answered"}
+{"id":"counting-L1-s7-1","answer":"276","tokens":163,"planner":0,"executors":163,"nodes":1,"ending":"answered"}
+{"id":"counting-L2-s7-1","answer":"","tokens":296,"planner":0,"executors":296,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold"}
+{"id":"counting-L3-s7-1","answer":"12836","tokens":299,"planner":0,"executors":299,"nodes":1,"ending":"answered"}
+{"id":"assignment-L1-s7-1","answer":"judge","tokens":120,"planner":0,"executors":120,"nodes":1,"ending":"answered"}
+{"id":"assignment-L2-s7-1","answer":"poet","tokens":1222,"planner":0,"executors":1222,"nodes":1,"ending":"answered"}
+{"id":"assignment-L3-s7-1","answer":"chef","tokens":229,"planner":0,"executors":229,"nodes":1,"ending":"answered"}

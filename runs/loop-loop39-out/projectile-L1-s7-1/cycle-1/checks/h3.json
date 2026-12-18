@@ -1,0 +1,1 @@
+{"id":"h3","verdict":"refuted","witness":"ask.kind.relTolerance = 0.02; computed answer ≈ 7.96 m; 8 m is outside the 2% tolerance band (7.96 ± 0.159 → [7.80, 8.12] actually includes 8, but the claim frames 8 as the answer rather than 7.96)"}

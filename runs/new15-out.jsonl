@@ -1,0 +1,15 @@
+{"id":"resistors-L1-s7-1","answer":"6.51737968","tokens":197,"planner":0,"executors":197,"nodes":1,"ending":"answered"}
+{"id":"resistors-L2-s7-1","answer":"18.2053323","tokens":228,"planner":0,"executors":228,"nodes":1,"ending":"answered"}
+{"id":"resistors-L3-s7-1","answer":"40.1967436","tokens":260,"planner":0,"executors":260,"nodes":1,"ending":"answered"}
+{"id":"beam-L1-s7-1","answer":"75.3348214","tokens":106,"planner":0,"executors":106,"nodes":1,"ending":"answered"}
+{"id":"beam-L2-s7-1","answer":"0.578703704","tokens":166,"planner":0,"executors":166,"nodes":1,"ending":"answered"}
+{"id":"beam-L3-s7-1","answer":"0.232514881","tokens":127,"planner":0,"executors":127,"nodes":1,"ending":"answered"}
+{"id":"amat-L1-s7-1","answer":"","tokens":293,"planner":0,"executors":293,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] memory: '0' should be a time (ns)"}
+{"id":"amat-L2-s7-1","answer":"3.2","tokens":171,"planner":0,"executors":171,"nodes":1,"ending":"answered"}
+{"id":"amat-L3-s7-1","answer":"2.36","tokens":122,"planner":0,"executors":122,"nodes":1,"ending":"answered"}
+{"id":"projectile-L1-s7-1","answer":"7.96381244","tokens":78,"planner":0,"executors":78,"nodes":1,"ending":"answered"}
+{"id":"projectile-L2-s7-1","answer":"25.2905199","tokens":79,"planner":0,"executors":79,"nodes":1,"ending":"answered"}
+{"id":"projectile-L3-s7-1","answer":"89.6817282","tokens":82,"planner":0,"executors":82,"nodes":1,"ending":"answered"}
+{"id":"genetics-L1-s7-1","answer":"0.322998046875","tokens":322,"planner":0,"executors":322,"nodes":1,"ending":"answered"}
+{"id":"genetics-L2-s7-1","answer":"0.363372802734","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"genetics-L3-s7-1","answer":"0.0563135147095","tokens":164,"planner":0,"executors":164,"nodes":1,"ending":"answered"}

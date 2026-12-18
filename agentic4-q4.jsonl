@@ -1,0 +1,39 @@
+{"id":"trace-L3-s7-1","answer":"4","tokens":242,"planner":0,"executors":242,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s7-1","answer":"45","tokens":260,"planner":0,"executors":260,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":238,"planner":0,"executors":238,"nodes":1,"ending":"answered"}
+{"id":"trace-L1-s7-1","answer":"1","tokens":532,"planner":0,"executors":532,"nodes":2,"ending":"answered"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":6458,"planner":0,"executors":6458,"nodes":3,"ending":"out of steps"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":3850,"planner":0,"executors":3850,"nodes":3,"ending":"answered"}
+{"id":"probing-L3-s7-1","answer":"8","tokens":8037,"planner":0,"executors":8037,"nodes":7,"ending":"out of steps"}
+{"id":"loops-L2-s7-1","answer":"36","tokens":5716,"planner":0,"executors":5716,"nodes":7,"ending":"out of steps"}
+{"id":"probing-L2-s7-1","answer":"5","tokens":12432,"planner":0,"executors":12432,"nodes":7,"ending":"out of steps"}
+{"id":"resistors-L1-s7-1","answer":"6.5","tokens":6232,"planner":0,"executors":6232,"nodes":2,"ending":"answered"}
+{"id":"resistors-L2-s7-1","answer":"18","tokens":9276,"planner":0,"executors":9276,"nodes":4,"ending":"answered"}
+{"id":"resistors-L3-s7-1","answer":"40","tokens":10719,"planner":0,"executors":10719,"nodes":4,"ending":"answered"}
+{"id":"beam-L1-s7-1","answer":"75.3","tokens":4491,"planner":0,"executors":4491,"nodes":2,"ending":"answered"}
+{"id":"beam-L2-s7-1","answer":"0.58","tokens":4186,"planner":0,"executors":4186,"nodes":3,"ending":"answered"}
+{"id":"beam-L3-s7-1","answer":"0.2325","tokens":5543,"planner":0,"executors":5543,"nodes":4,"ending":"answered"}
+{"id":"amat-L1-s7-1","answer":"10","tokens":3321,"planner":0,"executors":3321,"nodes":5,"ending":"answered"}
+{"id":"subnet-L1-s7-1","answer":"10.253.49.255","tokens":3567,"planner":0,"executors":3567,"nodes":1,"ending":"out of steps"}
+{"id":"subnet-L2-s7-1","answer":"10.254.210.255","tokens":1251,"planner":0,"executors":1251,"nodes":2,"ending":"answered"}
+{"id":"projectile-L1-s7-1","answer":"7.96","tokens":1245,"planner":0,"executors":1245,"nodes":2,"ending":"answered"}
+{"id":"projectile-L2-s7-1","answer":"25.29","tokens":1382,"planner":0,"executors":1382,"nodes":2,"ending":"answered"}
+{"id":"amat-L2-s7-1","answer":"2.91","tokens":7150,"planner":0,"executors":7150,"nodes":5,"ending":"out of steps"}
+{"id":"stoich-L1-s7-1","answer":"4.86","tokens":3812,"planner":0,"executors":3812,"nodes":3,"ending":"answered"}
+{"id":"amat-L3-s7-1","answer":"2.08","tokens":35056,"planner":0,"executors":35056,"nodes":6,"ending":"out of tokens"}
+{"id":"projectile-L3-s7-1","answer":"89.68","tokens":11314,"planner":0,"executors":11314,"nodes":6,"ending":"answered"}
+{"id":"stoich-L2-s7-1","answer":"46.17","tokens":2529,"planner":0,"executors":2529,"nodes":3,"ending":"answered"}
+{"id":"genetics-L1-s7-1","answer":"0.323","tokens":1360,"planner":0,"executors":1360,"nodes":2,"ending":"answered"}
+{"id":"genetics-L2-s7-1","answer":"0.3634","tokens":1516,"planner":0,"executors":1516,"nodes":2,"ending":"answered"}
+{"id":"stoich-L3-s7-1","answer":"21.39","tokens":2821,"planner":0,"executors":2821,"nodes":3,"ending":"answered"}
+{"id":"subnet-L3-s7-1","answer":"10.86.79.255","tokens":17717,"planner":0,"executors":17717,"nodes":8,"ending":"out of steps"}
+{"id":"genetics-L3-s7-1","answer":"0.0563","tokens":1447,"planner":0,"executors":1447,"nodes":2,"ending":"answered"}
+{"id":"modular-L1-s7-1","answer":"1","tokens":932,"planner":0,"executors":932,"nodes":3,"ending":"answered"}
+{"id":"modular-L2-s7-1","answer":"1","tokens":1602,"planner":0,"executors":1602,"nodes":3,"ending":"answered"}
+{"id":"modular-L3-s7-1","answer":"1","tokens":1316,"planner":0,"executors":1316,"nodes":3,"ending":"answered"}
+{"id":"assignment-L1-s7-1","answer":"judge","tokens":1725,"planner":0,"executors":1725,"nodes":2,"ending":"answered"}
+{"id":"counting-L2-s7-1","answer":"2908","tokens":4515,"planner":0,"executors":4515,"nodes":1,"ending":"out of steps"}
+{"id":"assignment-L2-s7-1","answer":"nurse","tokens":3761,"planner":0,"executors":3761,"nodes":2,"ending":"out of steps"}
+{"id":"assignment-L3-s7-1","answer":"chef","tokens":1038,"planner":0,"executors":1038,"nodes":3,"ending":"answered"}
+{"id":"counting-L3-s7-1","answer":"1260","tokens":9737,"planner":0,"executors":9737,"nodes":8,"ending":"out of steps"}
+{"id":"counting-L1-s7-1","answer":"276","tokens":12831,"planner":0,"executors":12831,"nodes":7,"ending":"out of steps"}

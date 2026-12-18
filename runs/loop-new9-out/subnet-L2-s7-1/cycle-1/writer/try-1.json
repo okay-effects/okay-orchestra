@@ -1,0 +1,1 @@
+{"text":"```json\n{\"class\":\"subnet\",\"address\":\"10.254.210.216\",\"prefix\":26,\"ask\":{\"what\":\"What is the broadcast address of the subnet?\",\"kind\":{\"t\":\"Choice\",\"options\":[\"10.254.210.255\"]}},\"unused\":[]}\n```","errors":[],"analysis":"Analysis: nothing to fix."}

@@ -1,0 +1,1 @@
+Two AaBb parents (independent genes, A and B each completely dominant) have 5 offspring. What is the probability that EXACTLY 5 of them show the dominant phenotype for BOTH traits? Answer as a decimal (1% tolerance).

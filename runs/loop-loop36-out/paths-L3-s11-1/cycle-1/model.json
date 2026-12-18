@@ -1,0 +1,1 @@
+{"class":"grid-paths","rows":8,"cols":8,"start":{"row":0,"col":0},"goal":{"row":7,"col":7},"blocked":[{"row":0,"col":1},{"row":0,"col":6},{"row":0,"col":7},{"row":3,"col":6},{"row":4,"col":1}],"rule":{"t":"MaxTurns","turns":2},"ask":{"what":"How many different paths are there?","kind":{"t":"Count"}},"unused":[]}

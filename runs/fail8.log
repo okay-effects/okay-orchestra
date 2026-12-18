@@ -1,0 +1,28 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-fail.jsonl /Users/sergiy/work/my/okay-orchestra/runs/fail8-out.jsonl 10
+[error] [fork] mlx-community/Qwen3.5-4B-MLX-4bit on http://127.0.0.1:58657
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_eb6079da/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [3/10] resistors-L1-s1-1: 16 (answered, think>compute, 7784 tokens, 374 s)
+[error] [2/10] beam-L2-s1-2: 49 (answered, think>compute>compute, 17383 tokens, 863 s)
+[error] [1/10] counting-L3-s1-1: 10376 (answered, think>think>verify, 6379 tokens, 1440 s)
+[error] [5/10] subnet-L2-s1-1: 10.164.71.127 (answered, think>think>think>compute, 12920 tokens, 1094 s)
+[error] [4/10] amat-L1-s1-2: 9.8 (out of steps, think>compute>verify>compute>think>compute>think, 24345 tokens, 1837 s)
+[error] [7/10] stoich-L1-s1-1: 2.43 (answered, think>compute>verify, 8351 tokens, 465 s)
+[error] [6/10] projectile-L3-s1-2: 55.47 (answered, think>compute>verify>compute, 27430 tokens, 1648 s)
+[error] [9/10] genetics-L3-s1-2: 0.0563 (answered, think>compute, 10899 tokens, 692 s)
+[error] [10/10] modular-L3-s1-1: 0 (answered, think>verify, 576 tokens, 128 s)
+[error] [8/10] stoich-L2-s1-1: 9.73 (answered, think>compute>verify>compute, 14531 tokens, 1024 s)
+[error] done: 10 answered
+[success] Total time: 3240 s (0:54:00.0), completed Dec 13, 2026, 7:29:52 PM
+done: fail8

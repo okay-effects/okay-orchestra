@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"10","reads":["h1","model-check (weaker than an exact check): The model provides hit rate = 0.90, L1 cache hit time = 2 ns, and main memory access time = 80 ns. The standard AMAT formula is hit_time + miss_rate × miss_penalty = 2 + (1 - 0.90) × 80 = 2 + 0.10 × 80 = 2 + 8 = 10 ns, which matches the claimed answer exactly."]}

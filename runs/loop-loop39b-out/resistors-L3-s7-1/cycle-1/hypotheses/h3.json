@@ -1,0 +1,1 @@
+{"id":"h3","about":["*"],"claim":"the answer is 36.9: More precise calculation: R_parallel = 1/(1/330+1/470+1/220) = 1/(0.003030+0.002128+0.004545) = 1/0.009703 ≈ 103.06 ohm; R_total = 220+103.06 = 323.06 ohm; I = 12/323.06 ≈ 37.1 mA.","expects":"36.9"}

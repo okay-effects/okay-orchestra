@@ -1,0 +1,4 @@
+05:02:02 quiet: promoting
+stable := 20261214-233947-97d4815 (was 20261214-080054-97d4815; channels.sh rollback undoes it)
+{"loaded":{"model":"mlx-community/Qwen4-35B-A3B-oQ4e-mtp","adapter":null,"bytes":22415190882,"mixture":true,"expert_slot
+05:02:32 starting all35

@@ -1,0 +1,1 @@
+{"id":"h2","about":["*"],"claim":"the answer is 3: x=64, repeat 22 times. Halving: 64→32→16→8→4→2→1 (6 iterations). Then odd: 1→6 (7th). 6→3 (8th). 3→16 (9th). 16→8→4→2→1 (13th). Cycle of length 7 starting at step 6. Steps remaining after step 6: 16. 16 mod 7 = 2. From x=1, advance 2: step1→6, step2→3. Result is 3.","expects":"3"}

@@ -1,0 +1,80 @@
+start: new15 at 255345f loop: patches wired in — the writer's retries are a patch to the refuted model (only its last state told), the amendment a patch, a check's slice by the paths a hypothesis uses; diff and the patch language one algorithm (spec 3.4)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13518 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 6 Scala sources to /Users/sergiy/work/my/okay-weft-bench/core/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/core/src/main/scala/weft/Expr.scala:196:55 
+[warn] 196 |      qCheck("embed", w, s, b, group, bits).flatMap { (n, k) =>
+[warn]     |                                                       ^
+[warn]     |                                               unused local definition
+[warn] one warning found
+[info] done compiling
+[info] compiling 35 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Folds.scala:5:13 
+[warn] 5 |import Json.{obj, str}
+[warn]   |             ^^^
+[warn]   |             unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Model.scala:3:33 
+[warn] 3 |import okay.calc.{Dim, Quantity, Units}
+[warn]   |                                 ^^^^^
+[warn]   |                                 unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:158:8 
+[warn] 158 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Typed.scala:3:63 
+[warn] 3 |import scala.compiletime.{constValue, erasedValue, summonFrom, summonInline}
+[warn]   |                                                               ^^^^^^^^^^^^
+[warn]   |                                                             unused import
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:57:35 
+[warn] 57 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:174:21 
+[warn] 174 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:183:77 
+[warn] 183 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:232:44 
+[warn] 232 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:386:33 
+[warn] 386 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:392:18 
+[warn] 392 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 10 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-new15.jsonl /Users/sergiy/work/my/okay-orchestra/runs/new15-out.jsonl 15
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_e81f1c44/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/15] resistors-L1-s7-1: 6.51737968 (answered, 197 tokens, 34 s)
+[error] [2/15] resistors-L2-s7-1: 18.2053323 (answered, 228 tokens, 36 s)
+[error] [3/15] resistors-L3-s7-1: 40.1967436 (answered, 260 tokens, 43 s)
+[error] [4/15] beam-L1-s7-1: 75.3348214 (answered, 106 tokens, 23 s)
+[error] [5/15] beam-L2-s7-1: 0.578703704 (answered, 166 tokens, 28 s)
+[error] [6/15] beam-L3-s7-1: 0.232514881 (answered, 127 tokens, 27 s)
+[error] [7/15] amat-L1-s7-1:  (the model of the task could not be made valid in 3 tries: [Typed] memory: '0' should be a time (ns), 293 tokens, 54 s)
+[error] [8/15] amat-L2-s7-1: 3.2 (answered, 171 tokens, 24 s)
+[error] [9/15] amat-L3-s7-1: 2.36 (answered, 122 tokens, 17 s)
+[error] [10/15] projectile-L1-s7-1: 7.96381244 (answered, 78 tokens, 15 s)
+[error] [11/15] projectile-L2-s7-1: 25.2905199 (answered, 79 tokens, 10 s)
+[error] [12/15] projectile-L3-s7-1: 89.6817282 (answered, 82 tokens, 10 s)
+[error] [13/15] genetics-L1-s7-1: 0.322998046875 (answered, 322 tokens, 49 s)
+[error] [14/15] genetics-L2-s7-1: 0.363372802734 (answered, 99 tokens, 15 s)
+[error] [15/15] genetics-L3-s7-1: 0.0563135147095 (answered, 164 tokens, 27 s)
+[success] Total time: 420 s (0:07:00.0), completed Dec 18, 2026, 10:17:35 AM
+done: new15

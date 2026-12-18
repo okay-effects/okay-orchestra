@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"modpow\",\"base\":28,\"exponent\":36,\"modulus\":13,\"ask\":{\"what\":\"What is 28^36 mod 13?\",\"kind\":{\"t\":\"Typed\",\"type\":\"Int\"}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}
