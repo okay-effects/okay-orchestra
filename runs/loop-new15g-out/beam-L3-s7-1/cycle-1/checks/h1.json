@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"0.232514881","evidence":["I = b h^3 / 12 = 0.00000432 m^4","deflection at mid-span = P L^3 / (48 E I) = 0.0002325148809523809523809523809523810 m","moment = P L / 4 = 375.0 N m","stress = M (h/2) / I = 5208333.333333333333333333333333333 Pa"]}

@@ -1,0 +1,19 @@
+start: new15g at 62af26d validate: a name the writer gives (a fact's or an item's name, a link's ends) is a label, not asked of the prose; its value is; a species' formula still is (spec 4)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-names-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-names/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-names/)
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-new15.jsonl /Users/sergiy/work/my/okay-orchestra/runs/new15g-out.jsonl 15
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-names/target/bg-jobs/sbt_1e61766a/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/15] resistors-L1-s7-1: 6.51737968 (answered, 199 tokens, 41 s)
+[error] [2/15] resistors-L2-s7-1: 18.2053323 (answered, 226 tokens, 38 s)
+[error] [3/15] resistors-L3-s7-1: 40.1967436 (answered, 256 tokens, 42 s)
+[error] [4/15] beam-L1-s7-1: 75.3348214 (answered, 111 tokens, 43 s)
+[error] [5/15] beam-L2-s7-1: 0.578703704 (answered, 116 tokens, 32 s)
+[error] [6/15] beam-L3-s7-1: 0.232514881 (answered, 169 tokens, 33 s)

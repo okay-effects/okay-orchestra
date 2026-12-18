@@ -1,0 +1,1 @@
+{"class":"grid-paths","rows":6,"cols":6,"start":{"row":0,"col":0},"goal":{"row":5,"col":5},"blocked":[{"row":0,"col":2},{"row":1,"col":1},{"row":4,"col":2},{"row":5,"col":3}],"rule":{"t":"Free"},"ask":{"what":"How many different paths are there?","kind":{"t":"Count"}},"unused":[]}

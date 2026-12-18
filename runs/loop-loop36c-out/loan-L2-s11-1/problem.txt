@@ -1,0 +1,1 @@
+A loan of 20000 has an annual rate of 10%, compounded monthly (rate/12 a month). At the end of each month, interest is added and then a payment of 300 is made. After month 4 the annual rate becomes 8% (still compounded monthly, rate/12). What is the balance right after the payment of month 24? Answer with the number (1% tolerance).

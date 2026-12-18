@@ -381,3 +381,10 @@ memory in `levels` and left `memory` null, then wrote "1 GB", then "0" — three
 A required field written null or of the wrong dimension is what the grammar at the gateway now rules out (okay-weft
 882031d, okay-mlx 44ffb94: `response_format {"type":"weft_grammar","name":"schema","kind":<the type as JSON>}`).
 Next: the same sets with the grammar on (after promotion to :8090), against new15 and loop39c.
+
+## loop36c / knights3 — the hard set on the one-tree code (2026-12-18, Qwen4-35B, okay-weft dfce42c, fix 4065a72)
+
+loop36c: **33/36** right, 190 tokens a right task (loop36: 36/36, 388). The 3 misses had one cause, found by the hard set:
+the knights solver returned names for a count asked as `Typed(Int)` (knights-L1 ×2 "no hypothesis", knights-L2-s11-2 wrong).
+Fixed in 4065a72 (+ a test). Rerun of the three (knights3): **3/3 right**, 201–237 tokens, 32–39 s. So the hard set is 36/36 again,
+at about half the tokens of loop36 (the exact classes answer without a model check).

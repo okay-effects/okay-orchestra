@@ -1,0 +1,67 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 7 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E029] Pattern Match Exhaustivity Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/ModelGrammar.scala:97:22 
+[warn] 97 |  def of(ty: Ty): G = ty match
+[warn]    |                      ^^
+[warn]    |match may not be exhaustive.
+[warn]    |
+[warn]    |It would fail on pattern case: Frac, Pct, Ip, Cidr, Date, weft.graph.loop.Ty.Qty(_)
+[warn]    |
+[warn]    | longer explanation available when compiling with `-explain`
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Folds.scala:5:13 
+[warn] 5 |import Json.{obj, str}
+[warn]   |             ^^^
+[warn]   |             unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Model.scala:3:33 
+[warn] 3 |import okay.calc.{Dim, Quantity, Units}
+[warn]   |                                 ^^^^^
+[warn]   |                                 unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:159:8 
+[warn] 159 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:57:35 
+[warn] 57 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:175:21 
+[warn] 175 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:184:77 
+[warn] 184 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:233:44 
+[warn] 233 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:387:33 
+[warn] 387 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:393:18 
+[warn] 393 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 10 warnings found
+[info] done compiling
+[info] compiling 2 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] 10 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-knights3.jsonl /Users/sergiy/work/my/okay-orchestra/runs/knights3-out.jsonl 3
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_7abe134/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/3] knights-L1-s11-1: 1 (answered, 201 tokens, 36 s)
+[error] [2/3] knights-L1-s11-2: 1 (answered, 201 tokens, 39 s)
+[error] [3/3] knights-L2-s11-2: 4 (answered, 237 tokens, 32 s)
+[success] Total time: 114 s (0:01:54.0), completed Dec 18, 2026, 6:54:35 PM
+done: knights3

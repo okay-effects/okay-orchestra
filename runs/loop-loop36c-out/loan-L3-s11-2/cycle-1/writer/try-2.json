@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"12\",\"why\":\"number of months per year for compounding, already encoded in the loan class's monthly rate convention (rate/12)\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

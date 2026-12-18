@@ -1,0 +1,1 @@
+Reaction 1 X + 1 Y -> 1 Z. Molar masses (g/mol): X 28.014, Y 32.060, Z 60.074. 10 g of X react with 90 g of Y until one runs out. How many grams of Z form? Answer with the number (2% tolerance).

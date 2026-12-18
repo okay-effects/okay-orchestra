@@ -1,0 +1,1 @@
+Reaction 2 X + 1 Y -> 1 Z. Molar masses (g/mol): X 12.011, Y 32.060, Z 56.082. 24 g of X react with 90 g of Y until one runs out. How many grams of the other reagent are left over? Answer with the number (2% tolerance).

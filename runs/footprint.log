@@ -3482,3 +3482,17 @@
 18:22:28 pid=40267 total=[97 MB] untagged=[88 MB] gpu=[16 KB] posts=77150
 18:24:28 pid=40267 total=[97 MB] untagged=[88 MB] gpu=[16 KB] posts=77150
 18:26:28 pid=40267 total=[97 MB] untagged=[88 MB] gpu=[16 KB] posts=77150
+18:28:28 pid=40267 total=[9006 MB] untagged=[1298 MB] gpu=[7525 MB] posts=77152
+18:30:29 pid=40267 total=[9536 MB] untagged=[1547 MB] gpu=[7736 MB] posts=77157
+18:32:29 pid=40267 total=[9618 MB] untagged=[1556 MB] gpu=[7872 MB] posts=77162
+18:34:29 pid=40267 total=[9676 MB] untagged=[1556 MB] gpu=[7930 MB] posts=77165
+18:36:30 pid=40267 total=[10 GB] untagged=[1556 MB] gpu=[7960 MB] posts=77171
+18:38:30 pid=40267 total=[9530 MB] untagged=[1556 MB] gpu=[7783 MB] posts=77181
+18:40:30 pid=40267 total=[9508 MB] untagged=[1556 MB] gpu=[7761 MB] posts=77185
+18:42:31 pid=90603 total=[9613 MB] untagged=[2355 MB] gpu=[7073 MB] posts=77189
+18:44:31 pid=90603 total=[10 GB] untagged=[2456 MB] gpu=[7575 MB] posts=77192
+18:46:31 pid=90603 total=[10 GB] untagged=[2457 MB] gpu=[7831 MB] posts=77199
+18:48:32 pid=90603 total=[10 GB] untagged=[2457 MB] gpu=[7738 MB] posts=77212
+18:50:32 pid=90603 total=[10 GB] untagged=[2457 MB] gpu=[7696 MB] posts=77219
+18:52:32 pid=99381 total=[10 GB] untagged=[2456 MB] gpu=[7603 MB] posts=77228
+18:54:33 pid=99381 total=[10 GB] untagged=[2457 MB] gpu=[8074 MB] posts=77237

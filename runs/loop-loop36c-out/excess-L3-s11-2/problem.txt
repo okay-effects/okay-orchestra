@@ -1,0 +1,1 @@
+Reaction 2 X + 2 Y -> 1 Z. Molar masses (g/mol): X 2.016, Y 31.998, Z 68.028. 10 g of X (which is only 90% pure: the rest does not react) react with 90 g of Y until one runs out, and only 60% of the theoretical amount of Z is actually obtained. How many grams of Z are obtained? Answer with the number (2% tolerance).

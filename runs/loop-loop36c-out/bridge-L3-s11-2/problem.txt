@@ -1,0 +1,1 @@
+A source of 24 V is connected between nodes A (+) and D (0 V). Resistors: R1 = 50 ohm between A and B, R2 = 60 ohm between A and C, R3 = 100 ohm between B and D, R4 = 80 ohm between C and D, and R5 = 30 ohm between B and C. What power is dissipated in R5, in watts? Answer with the number (2% tolerance).

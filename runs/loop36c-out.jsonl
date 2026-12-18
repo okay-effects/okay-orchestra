@@ -1,0 +1,36 @@
+{"id":"bridge-L1-s11-1","answer":"0.136363636","tokens":247,"planner":0,"executors":247,"nodes":1,"ending":"answered"}
+{"id":"bridge-L1-s11-2","answer":"0.27483871","tokens":247,"planner":0,"executors":247,"nodes":1,"ending":"answered"}
+{"id":"bridge-L2-s11-1","answer":"0.0166089965","tokens":256,"planner":0,"executors":256,"nodes":1,"ending":"answered"}
+{"id":"bridge-L2-s11-2","answer":"0.0576419214","tokens":262,"planner":0,"executors":262,"nodes":1,"ending":"answered"}
+{"id":"bridge-L3-s11-1","answer":"0.996539792","tokens":259,"planner":0,"executors":259,"nodes":1,"ending":"answered"}
+{"id":"bridge-L3-s11-2","answer":"0.0164473528","tokens":260,"planner":0,"executors":260,"nodes":1,"ending":"answered"}
+{"id":"schedule-L1-s11-1","answer":"16","tokens":188,"planner":0,"executors":188,"nodes":1,"ending":"answered"}
+{"id":"schedule-L1-s11-2","answer":"10","tokens":199,"planner":0,"executors":199,"nodes":1,"ending":"answered"}
+{"id":"schedule-L2-s11-1","answer":"22","tokens":230,"planner":0,"executors":230,"nodes":1,"ending":"answered"}
+{"id":"schedule-L2-s11-2","answer":"14","tokens":202,"planner":0,"executors":202,"nodes":1,"ending":"answered"}
+{"id":"schedule-L3-s11-1","answer":"19","tokens":205,"planner":0,"executors":205,"nodes":1,"ending":"answered"}
+{"id":"schedule-L3-s11-2","answer":"13","tokens":197,"planner":0,"executors":197,"nodes":1,"ending":"answered"}
+{"id":"paths-L1-s11-1","answer":"23","tokens":91,"planner":0,"executors":91,"nodes":1,"ending":"answered"}
+{"id":"paths-L1-s11-2","answer":"19","tokens":91,"planner":0,"executors":91,"nodes":1,"ending":"answered"}
+{"id":"paths-L2-s11-1","answer":"78","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"paths-L2-s11-2","answer":"24","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"paths-L3-s11-1","answer":"5","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"paths-L3-s11-2","answer":"11","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"knights-L1-s11-1","answer":"","tokens":1203,"planner":0,"executors":1203,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"knights-L1-s11-2","answer":"","tokens":1016,"planner":0,"executors":1016,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"knights-L2-s11-1","answer":"5","tokens":229,"planner":0,"executors":229,"nodes":1,"ending":"answered"}
+{"id":"knights-L2-s11-2","answer":"","tokens":1326,"planner":0,"executors":1326,"nodes":1,"ending":"answered"}
+{"id":"knights-L3-s11-1","answer":"3","tokens":285,"planner":0,"executors":285,"nodes":1,"ending":"answered"}
+{"id":"knights-L3-s11-2","answer":"4","tokens":289,"planner":0,"executors":289,"nodes":1,"ending":"answered"}
+{"id":"loan-L1-s11-1","answer":"37789.24","tokens":145,"planner":0,"executors":145,"nodes":1,"ending":"answered"}
+{"id":"loan-L1-s11-2","answer":"16242.84","tokens":133,"planner":0,"executors":133,"nodes":1,"ending":"answered"}
+{"id":"loan-L2-s11-1","answer":"15830.08","tokens":152,"planner":0,"executors":152,"nodes":1,"ending":"answered"}
+{"id":"loan-L2-s11-2","answer":"3825.65","tokens":149,"planner":0,"executors":149,"nodes":1,"ending":"answered"}
+{"id":"loan-L3-s11-1","answer":"5271.52","tokens":168,"planner":0,"executors":168,"nodes":1,"ending":"answered"}
+{"id":"loan-L3-s11-2","answer":"89.37","tokens":167,"planner":0,"executors":167,"nodes":1,"ending":"answered"}
+{"id":"excess-L1-s11-1","answer":"8.306067","tokens":173,"planner":0,"executors":173,"nodes":1,"ending":"answered"}
+{"id":"excess-L1-s11-2","answer":"57.969361","tokens":172,"planner":0,"executors":172,"nodes":1,"ending":"answered"}
+{"id":"excess-L2-s11-1","answer":"21.444278","tokens":216,"planner":0,"executors":216,"nodes":1,"ending":"answered"}
+{"id":"excess-L2-s11-2","answer":"21.444278","tokens":215,"planner":0,"executors":215,"nodes":1,"ending":"answered"}
+{"id":"excess-L3-s11-1","answer":"10.063611","tokens":266,"planner":0,"executors":266,"nodes":1,"ending":"answered"}
+{"id":"excess-L3-s11-2","answer":"57.402213","tokens":169,"planner":0,"executors":169,"nodes":1,"ending":"answered"}

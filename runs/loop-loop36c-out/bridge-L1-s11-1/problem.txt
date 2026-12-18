@@ -1,0 +1,1 @@
+A source of 6 V is connected between nodes A (+) and D (0 V). Resistors: R1 = 60 ohm between A and B, R2 = 60 ohm between A and C, R3 = 40 ohm between B and D, R4 = 20 ohm between C and D, and R5 = 60 ohm between B and C. What is the total current drawn from the source, in amperes? Answer with the number (2% tolerance).
