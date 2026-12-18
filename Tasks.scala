@@ -140,10 +140,11 @@ object Gen:
     val jobs = Vector("pilot", "nurse", "chef", "judge", "poet", "clerk").take(3 + lv)
     def perms(n: Int): List[List[Int]] = (0 until n).toList.permutations.toList
     val ps = perms(names.size)
-    // clues until the solution is unique
+    // clues until the solution is unique (a cap of 12 clues left assignment-L2-s7-1 of tasks1.jsonl with three
+    // solutions, Eli nurse in two and pilot in one: only clues that cut are kept, so this ends)
     val truth = ps(r.nextInt(ps.size))
     var cands = ps; val clues = scala.collection.mutable.ListBuffer.empty[String]
-    while cands.size > 1 && clues.size < 12 do
+    while cands.size > 1 do
       val i = r.nextInt(names.size); val j = r.nextInt(jobs.size)
       val holds = truth(i) == j
       val kept = cands.filter(p => (p(i) == j) == holds)

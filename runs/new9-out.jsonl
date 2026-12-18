@@ -1,0 +1,9 @@
+{"id":"subnet-L1-s7-1","answer":"10.253.49.255","tokens":68,"planner":0,"executors":68,"nodes":1,"ending":"answered"}
+{"id":"subnet-L2-s7-1","answer":"10.254.210.255","tokens":75,"planner":0,"executors":75,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s7-1","answer":"10.86.79.255","tokens":57,"planner":0,"executors":57,"nodes":1,"ending":"answered"}
+{"id":"modular-L1-s7-1","answer":"1","tokens":116,"planner":0,"executors":116,"nodes":1,"ending":"answered"}
+{"id":"modular-L2-s7-1","answer":"1","tokens":126,"planner":0,"executors":126,"nodes":1,"ending":"answered"}
+{"id":"modular-L3-s7-1","answer":"1","tokens":134,"planner":0,"executors":134,"nodes":1,"ending":"answered"}
+{"id":"assignment-L1-s7-1","answer":"judge","tokens":129,"planner":0,"executors":129,"nodes":1,"ending":"answered"}
+{"id":"assignment-L2-s7-1","answer":"","tokens":1502,"planner":0,"executors":1502,"nodes":1,"ending":"All three refutations converge on the same point: the given facts do not uniquely determine Eli's job — multiple valid a"}
+{"id":"assignment-L3-s7-1","answer":"chef","tokens":244,"planner":0,"executors":244,"nodes":1,"ending":"answered"}

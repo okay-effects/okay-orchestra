@@ -344,3 +344,14 @@ Hybrid (loop where a solver proved it, agentic for the rest): fb39 run, see belo
 path (probing, stoich, counting: seconds each), 30 by the agentic fallback; the one wrong: assignment-L3-s7-1 (agentic, 1677 tokens).
 Right answers 780 tokens a task. The gain is time and tokens on the covered classes, not accuracy on the rest: to widen it, add
 a type + solver + answer selection per class (beam, resistors, amat, subnet, projectile, genetics, modular, assignment, code trace).
+
+## new9 — the loop's exact classes assignment, subnet, modpow (2026-12-18, Qwen4-35B, gateway :8090)
+
+From hybrid39's wrong and slow tasks: okay-weft 39bc8bf adds three classes with a type, a validator and an exact solver.
+On their 9 tasks of tasks1.jsonl: **8 answered exactly, all right**, 57–244 tokens and 8–25 s each (hybrid39's agentic
+fallback on the same 9: 51–862 s, up to 5812 tokens; subnet-L1 alone 862 s). assignment-L3 — hybrid39's one wrong
+("pilot", which a fact forbids) — is "chef" now, proved. The ninth, assignment-L2-s7-1, the loop refuses: **the task is
+ambiguous** — its 12 facts leave three assignments (Eli nurse in two, pilot in one); the key "nurse" was a coin the
+agentic path won. The generator capped clues at 12 (`Tasks.assignment`); fixed to add clues until the solution is
+unique. tasks1.jsonl stays as it is (the baselines were run on it); read assignment-L2 as ambiguous there.
+With these, the exact path covers 17 of tasks1's 39 (probing, stoich, counting, subnet, modular, assignment).
