@@ -388,3 +388,24 @@ loop36c: **33/36** right, 190 tokens a right task (loop36: 36/36, 388). The 3 mi
 the knights solver returned names for a count asked as `Typed(Int)` (knights-L1 ×2 "no hypothesis", knights-L2-s11-2 wrong).
 Fixed in 4065a72 (+ a test). Rerun of the three (knights3): **3/3 right**, 201–237 tokens, 32–39 s. So the hard set is 36/36 again,
 at about half the tokens of loop36 (the exact classes answer without a model check).
+
+## grammar at the gateway — new15g, loop39g, loop39h (2026-12-18, Qwen4-35B, gateway :8090)
+
+The loop's every ask decodes under the grammar of its reply's type, sent in the request (okay-weft TyJson,
+okay-mlx `schema`): the writer a model or a patch to it, the amendment a patch or no fault, hypotheses' `uses` the
+model's places, checks and analyses their records.
+
+| run | code | right | tokens a right answer |
+|---|---|---|---|
+| new15 (no grammar) | okay-weft 255345f | 14/15 | 162 |
+| new15g | 62af26d | **15/15** | — |
+| loop39c (no grammar) | 365d3cc | 33/39 | 176 |
+| loop39g (answer before working) | 62af26d | 32/39 | 123 |
+| loop39h (working first) | d9c4e71, okay-mlx c7e5e35 | **36/39** | 197 |
+
+- new15g: amat-L1, refused in new15 (`memory` null), is right: a required field cannot be written null.
+- loop39g lost trace and loops: the grammar fixes field order, `value` came before `reason`, so the model had to answer
+  before it reasoned; it wrote junk (":reason", ":program") and the working after. With the working first (loop39h) all
+  three trace tasks are right (loop39c: 1 of 3).
+- loop39h's 3 not right are loops-L1..L3 (no class for a loop yet; L2 "answered" with an empty value, fixed in okay-weft
+  0a6ef17). assignment-L2 is right but the task is ambiguous (new9): a coin.
