@@ -1,0 +1,1 @@
+{"answer":":question:","because":["h1","model-check (weaker than an exact check): Starting from x=488, applying the Collatz rules (even: x/2, odd: 3x+1) for exactly 29 iterations yields x=4. The sequence is: 488→244→122→61→184→92→46→23→70→35→106→53→160→80→40→20→10→5→16→8→4→2→1→4→2→1→4→2→1→4. After 29 iterations, x=4, which is printed as an Int."],"cycles":1}

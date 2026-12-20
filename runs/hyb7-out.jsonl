@@ -1,0 +1,7 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":179,"planner":0,"executors":179,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":179,"planner":0,"executors":179,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s7-1","answer":"45","tokens":145,"planner":0,"executors":145,"nodes":1,"ending":"answered"}
+{"id":"trace-L3-s7-1","answer":"4","tokens":181,"planner":0,"executors":181,"nodes":1,"ending":"answered"}
+{"id":"loops-L2-s7-1","answer":"36","tokens":145,"planner":0,"executors":145,"nodes":1,"ending":"answered"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":1539,"planner":0,"executors":1539,"nodes":2,"ending":"answered"}
+{"id":"assignment-L2-s7-1","answer":"nurse","tokens":5258,"planner":0,"executors":5258,"nodes":2,"ending":"answered"}

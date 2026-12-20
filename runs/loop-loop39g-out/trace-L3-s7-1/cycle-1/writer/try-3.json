@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"facts\",\"value\":{\"name\":\"divisor\",\"value\":{\"t\":\"Int\",\"v\":2},\"words\":\"x = x / 2 (integer)\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value","facts[2].value"],"claim":"the answer is :computed: We need to count pairs (i,j) with 0 <= i < 16, i <= j < 16, and (i+j) % 4 == 2. For each i, j ranges from i to 15. The values of j satisfying (i+j)%4==2 are j ≡ (2-i) mod 4. Counting valid j in [i,15] for each i and summing yields 64.","expects":":computed"}

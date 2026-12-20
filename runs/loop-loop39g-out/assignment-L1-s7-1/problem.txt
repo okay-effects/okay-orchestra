@@ -1,0 +1,1 @@
+4 people (Ann, Bob, Cy, Dee) have 4 different jobs (pilot, nurse, chef, judge), one each. Facts: Cy is not the pilot. Bob is the nurse. Ann is not the judge. Dee is not the judge. Ann is the chef. Which job does Cy have? Answer with one word.

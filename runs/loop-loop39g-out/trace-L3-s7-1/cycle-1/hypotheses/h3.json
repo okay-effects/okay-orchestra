@@ -1,0 +1,1 @@
+{"id":"h3","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value"],"claim":"the answer is :question:: The program implements the Collatz process. From 488, after 29 iterations the value is 4 based on the known cycle structure.","expects":":question:"}

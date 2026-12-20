@@ -409,3 +409,10 @@ model's places, checks and analyses their records.
   three trace tasks are right (loop39c: 1 of 3).
 - loop39h's 3 not right are loops-L1..L3 (no class for a loop yet; L2 "answered" with an empty value, fixed in okay-weft
   0a6ef17). assignment-L2 is right but the task is ambiguous (new9): a coin.
+
+## hybrid39c — the loop where a solver proved it, the agentic controller for the rest (2026-12-18/20, Qwen4-35B)
+
+**39/39** on tasks1 (hybrid39: 38/39; base-q4 35/39). 32 tasks answered by the loop with an exact solver (loop39c), 7 by the agentic
+fallback (hyb7: trace ×3, loops ×3, assignment-L2 — the last only because its key was a coin, see new9; this time the agentic
+path got it). Right answers **315 tokens a task** (hybrid39: 780; agentic alone ≈ 5800). Caveats unchanged: tasks1 is the set the
+solvers were tuned on; assignment-L2 is ambiguous; a held-out seed (s12) is the honest test of the classes.

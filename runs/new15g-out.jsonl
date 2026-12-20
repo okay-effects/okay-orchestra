@@ -4,3 +4,12 @@
 {"id":"beam-L1-s7-1","answer":"75.3348214","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
 {"id":"beam-L2-s7-1","answer":"0.578703704","tokens":116,"planner":0,"executors":116,"nodes":1,"ending":"answered"}
 {"id":"beam-L3-s7-1","answer":"0.232514881","tokens":169,"planner":0,"executors":169,"nodes":1,"ending":"answered"}
+{"id":"amat-L1-s7-1","answer":"10","tokens":87,"planner":0,"executors":87,"nodes":1,"ending":"answered"}
+{"id":"amat-L2-s7-1","answer":"3.2","tokens":104,"planner":0,"executors":104,"nodes":1,"ending":"answered"}
+{"id":"amat-L3-s7-1","answer":"2.36","tokens":122,"planner":0,"executors":122,"nodes":1,"ending":"answered"}
+{"id":"projectile-L1-s7-1","answer":"7.96381244","tokens":78,"planner":0,"executors":78,"nodes":1,"ending":"answered"}
+{"id":"projectile-L2-s7-1","answer":"25.2905199","tokens":79,"planner":0,"executors":79,"nodes":1,"ending":"answered"}
+{"id":"projectile-L3-s7-1","answer":"89.6817282","tokens":82,"planner":0,"executors":82,"nodes":1,"ending":"answered"}
+{"id":"genetics-L1-s7-1","answer":"0.322998046875","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"genetics-L2-s7-1","answer":"0.363372802734","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"genetics-L3-s7-1","answer":"0.0563135147095","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}

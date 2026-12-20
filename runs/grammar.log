@@ -17,3 +17,67 @@ start: new15g at 62af26d validate: a name the writer gives (a fact's or an item'
 [error] [4/15] beam-L1-s7-1: 75.3348214 (answered, 111 tokens, 43 s)
 [error] [5/15] beam-L2-s7-1: 0.578703704 (answered, 116 tokens, 32 s)
 [error] [6/15] beam-L3-s7-1: 0.232514881 (answered, 169 tokens, 33 s)
+[error] [7/15] amat-L1-s7-1: 10 (answered, 87 tokens, 5 s)
+[error] [8/15] amat-L2-s7-1: 3.2 (answered, 104 tokens, 6 s)
+[error] [9/15] amat-L3-s7-1: 2.36 (answered, 122 tokens, 7 s)
+[error] [10/15] projectile-L1-s7-1: 7.96381244 (answered, 78 tokens, 6 s)
+[error] [11/15] projectile-L2-s7-1: 25.2905199 (answered, 79 tokens, 5 s)
+[error] [12/15] projectile-L3-s7-1: 89.6817282 (answered, 82 tokens, 4 s)
+[error] [13/15] genetics-L1-s7-1: 0.322998046875 (answered, 99 tokens, 5 s)
+[error] [14/15] genetics-L2-s7-1: 0.363372802734 (answered, 99 tokens, 5 s)
+[error] [15/15] genetics-L3-s7-1: 0.0563135147095 (answered, 99 tokens, 5 s)
+[success] Total time: 278 s (0:04:38.0), completed Dec 18, 2026, 6:55:33 PM
+done: new15g
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-names-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-names/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-names/)
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/loop39g-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-names/target/bg-jobs/sbt_e7290c27/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1:  (The refutation points out that the model's extracted facts (x=256, 14 iterations, even/odd rules) are correct, but the m, 717 tokens, 76 s)
+[error] [2/39] trace-L2-s7-1: :reason (answered, 684 tokens, 47 s)
+[error] [3/39] trace-L3-s7-1: :question: (answered, 1506 tokens, 101 s)
+[error] [4/39] loops-L1-s7-1:  (The refutation indicates the model's output was not in the expected JSON format, meaning the structural output was malfo, 1171 tokens, 86 s)
+[error] [5/39] loops-L2-s7-1:  (The refutation indicates the model's output was not in valid JSON format, meaning the structural output was malformed ra, 1107 tokens, 75 s)
+[error] [6/39] loops-L3-s7-1: :program (answered, 760 tokens, 58 s)
+[error] [7/39] probing-L1-s7-1: 8 (answered, 95 tokens, 7 s)
+[error] [8/39] probing-L2-s7-1: 5 (answered, 101 tokens, 6 s)
+[error] [9/39] probing-L3-s7-1: 8 (answered, 114 tokens, 7 s)
+[error] [10/39] resistors-L1-s7-1: 6.51737968 (answered, 199 tokens, 17 s)
+[error] [11/39] resistors-L2-s7-1: 18.2053323 (answered, 226 tokens, 15 s)
+[error] [12/39] resistors-L3-s7-1: 40.1967436 (answered, 256 tokens, 17 s)
+[error] [13/39] beam-L1-s7-1: 75.3348214 (answered, 119 tokens, 9 s)
+[error] [14/39] beam-L2-s7-1: 0.578703704 (answered, 120 tokens, 8 s)
+[error] [15/39] beam-L3-s7-1: 0.232514881 (answered, 160 tokens, 12 s)
+[error] [16/39] amat-L1-s7-1: 10 (answered, 87 tokens, 5 s)
+[error] [17/39] amat-L2-s7-1: 3.2 (answered, 104 tokens, 5 s)
+[error] [18/39] amat-L3-s7-1: 2.36 (answered, 122 tokens, 6 s)
+[error] [19/39] subnet-L1-s7-1: 10.253.49.255 (answered, 55 tokens, 3 s)
+[error] [20/39] subnet-L2-s7-1: 10.254.210.255 (answered, 56 tokens, 3 s)
+[error] [21/39] subnet-L3-s7-1: 10.86.79.255 (answered, 54 tokens, 3 s)
+[error] [22/39] projectile-L1-s7-1: 7.96381244 (answered, 78 tokens, 5 s)
+[error] [23/39] projectile-L2-s7-1: 25.2905199 (answered, 79 tokens, 4 s)
+[error] [24/39] projectile-L3-s7-1: 89.6817282 (answered, 82 tokens, 5 s)
+[error] [25/39] stoich-L1-s7-1: 4.863568 (answered, 171 tokens, 9 s)
+[error] [26/39] stoich-L2-s7-1: 46.166323 (answered, 174 tokens, 9 s)
+[error] [27/39] stoich-L3-s7-1: 21.39415 (answered, 173 tokens, 8 s)
+[error] [28/39] genetics-L1-s7-1: 0.322998046875 (answered, 99 tokens, 5 s)
+[error] [29/39] genetics-L2-s7-1: 0.363372802734 (answered, 99 tokens, 5 s)
+[error] [30/39] genetics-L3-s7-1: 0.0563135147095 (answered, 99 tokens, 5 s)
+[error] [31/39] modular-L1-s7-1: 1 (answered, 58 tokens, 3 s)
+[error] [32/39] modular-L2-s7-1: 1 (answered, 58 tokens, 3 s)
+[error] [33/39] modular-L3-s7-1: 1 (answered, 62 tokens, 3 s)
+[error] [34/39] counting-L1-s7-1: 276 (answered, 159 tokens, 16 s)
+[error] [35/39] counting-L2-s7-1: 1451 (answered, 163 tokens, 13 s)
+[error] [36/39] counting-L3-s7-1: 12836 (answered, 166 tokens, 13 s)
+[error] [37/39] assignment-L1-s7-1: judge (answered, 120 tokens, 8 s)
+[error] [38/39] assignment-L2-s7-1:  (All refutations share the observation that the given facts only eliminate Eli from two items (poet and chef), leaving nu, 634 tokens, 41 s)
+[error] [39/39] assignment-L3-s7-1: chef (answered, 229 tokens, 13 s)
+[success] Total time: 733 s (0:12:13.0), completed Dec 18, 2026, 7:07:48 PM
+done: loop39g

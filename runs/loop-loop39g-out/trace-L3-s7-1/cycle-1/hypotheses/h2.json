@@ -1,0 +1,1 @@
+{"id":"h2","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value"],"claim":"the answer is :question:: Tracing the Collatz sequence from 488 for 29 steps: the sequence reaches 1 at step 22, then cycles 4,2,1. Step 29 lands on 4.","expects":":question:"}
