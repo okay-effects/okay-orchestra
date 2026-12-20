@@ -1,0 +1,1 @@
+{"answer":"475","because":["h1","model-check (weaker than an exact check): The model asks for distance in meters. Given speed = 114 km/h and time = 15 s, converting: 114 km/h = 114000 m / 3600 s = 31.6667 m/s. Distance = 31.6667 × 15 = 475 m. The answer 475 matches the model's expected quantity (unit: m, relTolerance: 0.01)."],"cycles":1}

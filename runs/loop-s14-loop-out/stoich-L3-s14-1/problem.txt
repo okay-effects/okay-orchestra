@@ -1,0 +1,1 @@
+Reaction N2 + 3 H2 -> 2 NH3. 5 g of N2 (M = 28.014 g/mol) react with 5 g of H2 (M = 2.016 g/mol) completely until one reagent runs out. M(NH3) = 17.031 g/mol. How many grams of NH3 form? Answer with the number (2% tolerance).

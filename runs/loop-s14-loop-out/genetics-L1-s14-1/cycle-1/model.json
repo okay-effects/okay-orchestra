@@ -1,0 +1,1 @@
+{"class":"genetics","parent1":"AaBb","parent2":"AaBb","phenotype":[{"gene":"A","dominant":true},{"gene":"B","dominant":true}],"offspring":3,"count":2,"atLeast":false,"ask":{"what":"Probability that exactly 2 of 3 offspring show the dominant phenotype for both traits","kind":{"t":"Typed","ty":"Dec"}},"unused":[]}

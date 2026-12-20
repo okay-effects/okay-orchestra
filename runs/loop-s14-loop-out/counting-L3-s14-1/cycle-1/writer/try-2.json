@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2\",\"why\":\"The '2' in 'no two neighbouring numbers' is part of the phrase describing the NoEqualNeighbours constraint, not a separate numeric value.\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

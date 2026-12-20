@@ -1,0 +1,1 @@
+{"class":"program","python":["x = 421","for i in range(20):","    if x % 2 == 0:","        x = x // 2","    else:","        x = x * 7 + 1","answer = x"],"ask":{"what":"What does it print?","kind":{"t":"Typed","ty":"Int"}},"unused":[]}

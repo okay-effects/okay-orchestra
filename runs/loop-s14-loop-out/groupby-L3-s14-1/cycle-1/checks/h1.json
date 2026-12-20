@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"The query filters to product=='A' before finding the max region, answering 'region with largest product-A total' rather than 'region with largest overall total, then product A in it.' The answer 478 is coincidentally correct here but the query logic does not match the question."}

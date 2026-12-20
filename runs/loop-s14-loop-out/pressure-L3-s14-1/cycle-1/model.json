@@ -1,0 +1,1 @@
+{"class":"other","facts":[{"name":"force","value":{"t":"Qty","v":"1440 N"},"words":"A force of 1440 N"},{"name":"area","value":{"t":"Qty","v":"6 cm2"},"words":"presses on an area of 6 cm2"}],"links":[{"from":"force","to":"area","relation":"presses on"}],"ask":{"what":"What is the pressure, in kPa?","kind":{"t":"Typed","ty":"Dec"}},"unused":[]}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 475: Convert 114 km/h to m/s: 114 × 1000 / 3600 = 31.6667 m/s. Then distance = speed × time = 31.6667 × 15 = 475 m.","expects":"475"}

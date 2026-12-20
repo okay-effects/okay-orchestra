@@ -1,0 +1,1 @@
+{"class":"projectile","speed":"20 m/s","angleDegrees":30,"height":"5 m","gravity":"9.81 m/s^2","ask":{"what":"What is the horizontal distance travelled until it hits the ground, in m?","kind":{"t":"Quantity","unit":"m","relTolerance":0.02}},"unused":[]}

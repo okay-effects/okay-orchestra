@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"750","reads":["h1","model-check (weaker than an exact check): The model asks for distance in meters. Given speed = 120 km/h and time = 22.5 s, we convert: 120 km/h = 120000 m / 3600 s = 33.333... m/s. Distance = 33.333... × 22.5 = 750 m. The claimed answer of 750 matches the expected computation exactly."]}

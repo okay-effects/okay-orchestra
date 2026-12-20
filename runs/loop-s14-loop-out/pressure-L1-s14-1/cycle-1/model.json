@@ -1,0 +1,1 @@
+{"class":"other","facts":[{"name":"force","value":{"t":"Qty","v":"240 N"},"words":"A force of 240 N"},{"name":"area","value":{"t":"Qty","v":"8 cm2"},"words":"presses on an area of 8 cm2"}],"links":[],"ask":{"what":"What is the pressure, in kPa?","kind":{"t":"Typed","ty":"Dec"}},"unused":[]}

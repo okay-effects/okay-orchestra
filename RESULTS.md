@@ -489,3 +489,10 @@ not the phrasing, so this is a test of the numbers and of the writer, not of new
     model check (weaker), and this is its failure. Next: a table's hypothesis as a query program over its rows, run
     exactly, so the reading of the question is in code the check reads.
   - loops-L2: the program never set `answer` in 3 tries (refused, not wrong).
+
+## s12b — the whole held-out seed again, with the new classes (2026-12-20, okay-weft 7afa303)
+
+Loop alone **70/72** (s12 at 18bbf4c: 47/72), 145 tokens a right task. Hybrid (the agentic fallback for the 10 tasks the loop did not
+prove) **70/72**, **303 tokens a task** (67/72, 553 before). The three tasks the loop had "proved" wrongly (npv-L3, realrate-L2/L3) are
+exact now. Two wrong: amat-L1-s12-1 (agentic "8.9"; the loop's memory-hierarchy class did not prove it) and groupby-L3-s12-1 (agentic,
+3662 tokens).

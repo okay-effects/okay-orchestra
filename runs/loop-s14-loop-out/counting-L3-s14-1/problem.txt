@@ -1,0 +1,1 @@
+Count the sequences of 8 integers, each from 1 to 7, whose sum is exactly 22 and in which no two neighbouring numbers are equal. Answer with the number only.

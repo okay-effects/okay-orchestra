@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value"],"claim":"the answer is 175: Convert 84 km/h to m/s: 84 × 1000 / 3600 = 23.333... m/s. Then distance = speed × time = 23.333... × 7.5 = 175 m.","expects":"175"}

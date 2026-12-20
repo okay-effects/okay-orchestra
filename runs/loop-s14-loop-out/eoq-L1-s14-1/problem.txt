@@ -1,0 +1,1 @@
+Yearly demand 5000 units, ordering cost 25 per order, holding cost 1.5000 per unit per year. The economic order quantity (units)? Answer with the number (1% tolerance).

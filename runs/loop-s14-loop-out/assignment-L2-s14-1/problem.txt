@@ -1,0 +1,1 @@
+5 people (Ann, Bob, Cy, Dee, Eli) have 5 different jobs (pilot, nurse, chef, judge, poet), one each. Facts: Bob is the poet. Ann is not the nurse. Eli is not the pilot. Ann is not the chef. Eli is the chef. Dee is not the judge. Cy is the nurse. Which job does Dee have? Answer with one word.

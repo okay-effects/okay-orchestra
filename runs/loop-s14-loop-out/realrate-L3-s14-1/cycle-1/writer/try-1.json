@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"real-value\",\"principal\":5000.0,\"nominalRate\":0.09,\"inflation\":0.03,\"years\":5,\"ask\":{\"what\":\"What is the deposit worth after 5 years in purchasing power of today's money?\",\"kind\":{\"t\":\"Quantity\",\"unit\":\"today's money\",\"relTolerance\":0.01}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

@@ -1,0 +1,1 @@
+{"class":"breakeven","price":25,"variableCost":15,"fixedCosts":48000,"targetProfit":10000,"taxRate":0.2,"ask":{"what":"How many units must be sold per period to reach a profit after tax of 10000?","kind":{"t":"Quantity","unit":"units","relTolerance":0.01}},"unused":[]}

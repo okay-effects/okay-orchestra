@@ -1,0 +1,1 @@
+A memory hierarchy: L1 (hit 0.9500, 1 ns), L2 (hit 0.6000, 8 ns), L3 (hit 0.9000, 30 ns), memory (100 ns). A miss goes on to the next level; each level's time is paid whenever it is accessed. Average memory access time in ns? Answer with the number (1% tolerance).

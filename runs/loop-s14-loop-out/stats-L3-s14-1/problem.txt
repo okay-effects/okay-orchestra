@@ -1,0 +1,1 @@
+Values: 40, 72, 52, 38, 54, 77, 95, 34, 82, 37, 97, 93, 77, 40, 93. What is the sample standard deviation (n - 1 in the denominator)? Answer with the number (1% tolerance).

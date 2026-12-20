@@ -1,0 +1,1 @@
+A metric grows from 120 to 168.3100 over 5 years at a constant yearly rate. What is the compound annual growth rate, in percent? Answer with the number (2% tolerance).

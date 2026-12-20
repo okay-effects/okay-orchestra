@@ -1,0 +1,1 @@
+A memory hierarchy: an L1 cache (hit rate 0.9500, 2 ns) then main memory (80 ns). A miss goes on to the next level; each level's time is paid whenever it is accessed. Average memory access time in ns? Answer with the number (1% tolerance).

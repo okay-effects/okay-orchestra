@@ -1,0 +1,1 @@
+Reaction 2 H2 + O2 -> 2 H2O. 3 g of H2 (M = 2.016 g/mol) react with 51 g of O2 (M = 31.998 g/mol) completely until one reagent runs out. M(H2O) = 18.015 g/mol. How many grams of H2O form? Answer with the number (2% tolerance).

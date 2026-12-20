@@ -1,0 +1,1 @@
+{"class":"elasticity","elasticity":-2,"oldPrice":20,"newPrice":18,"quantity":200,"ask":{"what":"What is the percent change in revenue?","kind":{"t":"Typed","ty":"Dec"}},"unused":[{"text":"2","why":"The prose says elasticity is -2, which is already captured in the elasticity field; the standalone '2' is the same value."}]}

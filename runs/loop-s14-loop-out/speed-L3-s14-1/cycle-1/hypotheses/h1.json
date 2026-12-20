@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 750: distance = speed × time. Convert 120 km/h to m/s: 120 × 1000 / 3600 = 33.333... m/s. Then distance = 33.333... × 22.5 = 750 m.","expects":"750"}

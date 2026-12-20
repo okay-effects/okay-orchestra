@@ -1,0 +1,1 @@
+{"class":"assignment","people":["Ann","Bob","Cy","Dee"],"items":["pilot","nurse","chef","judge"],"facts":[{"person":"Dee","item":"judge","holds":false},{"person":"Cy","item":"chef","holds":true},{"person":"Ann","item":"judge","holds":false},{"person":"Ann","item":"pilot","holds":false}],"ask":{"what":"Which job does Bob have?","kind":{"t":"Typed","ty":"Text"}},"unused":[]}

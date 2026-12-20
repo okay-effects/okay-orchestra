@@ -1,0 +1,1 @@
+{"class":"subnet","address":"10.22.167.113","prefix":27,"ask":{"what":"What is the broadcast address of the subnet?","kind":{"t":"Typed","ty":"Cidr"}},"unused":[]}

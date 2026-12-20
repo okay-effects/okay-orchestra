@@ -1,0 +1,1 @@
+Price elasticity of demand is -2 (assume the percentage change in quantity is the elasticity times the percentage change in price). Price changes from 10 to 8; quantity was 500. What is the new quantity demanded? Answer with the number (2% tolerance).

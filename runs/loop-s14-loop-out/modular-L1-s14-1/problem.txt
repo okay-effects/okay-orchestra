@@ -1,0 +1,1 @@
+What is 16^71 mod 11 ? Answer with the number only.

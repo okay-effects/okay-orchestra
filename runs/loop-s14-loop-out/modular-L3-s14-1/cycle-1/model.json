@@ -1,0 +1,1 @@
+{"class":"mod-pow","base":31,"exponent":4600,"modulus":13,"ask":{"what":"What is 31^4600 mod 13?","kind":{"t":"Typed","ty":"Int"}},"unused":[]}

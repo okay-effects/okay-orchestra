@@ -1,0 +1,1 @@
+{"class":"npv","outlay":2000,"flows":[1000,1200,600],"rate":0.05,"ask":{"what":"Net present value","kind":{"t":"Quantity","unit":"currency","relTolerance":0.01}},"unused":[]}

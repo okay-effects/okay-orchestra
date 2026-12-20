@@ -1,0 +1,1 @@
+A product sells for 80 with a variable cost of 48 per unit; fixed costs are 12000 per period. How many units must be sold per period to reach a profit of 5000? Answer with the number (1% tolerance).

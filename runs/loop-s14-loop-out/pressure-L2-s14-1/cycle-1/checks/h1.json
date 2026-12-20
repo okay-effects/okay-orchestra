@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"2400","evidence":["model-check (weaker than an exact check): The model asks for pressure in kPa given Force = 960 N and Area = 4 cm². Converting: 4 cm² = 4 × 10⁻⁴ m². Pressure = 960 / (4 × 10⁻⁴) = 2,400,000 Pa = 2400 kPa. The claim's arithmetic and unit conversions are correct and match the model's inputs and requested output unit."]}

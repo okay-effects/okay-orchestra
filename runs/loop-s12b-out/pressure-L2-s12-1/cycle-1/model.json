@@ -1,0 +1,1 @@
+{"class":"other","facts":[{"name":"force","value":{"t":"Qty","v":"480 N"},"words":"A force of 480 N"},{"name":"area","value":{"t":"Qty","v":"4 cm2"},"words":"presses on an area of 4 cm2"}],"links":[{"from":"force","to":"area","relation":"presses on"}],"ask":{"what":"What is the pressure, in kPa?","kind":{"t":"Quantity","unit":"kPa","relTolerance":0.01}},"unused":[]}

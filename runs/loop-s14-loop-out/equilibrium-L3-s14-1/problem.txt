@@ -1,0 +1,1 @@
+Demand (as a function of the price buyers pay): Q = 189 - 3P. Supply: Q = 14 + 1P, where P is the price sellers receive; buyers pay P plus a per-unit tax of 2. What is the equilibrium QUANTITY? Answer with the number (1% tolerance).

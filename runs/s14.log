@@ -1,0 +1,127 @@
+start: loop at 0dc7ab2 Workshop: weft workshop gc — models of promoted versions no alias reaches, after a grace time
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 3 Scala sources to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:179:8 
+[warn] 179 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:418:8 
+[warn] 418 |    val sample = low.contains("sample") || low.contains("n - 1") || low.contains("n-1")
+[warn]     |        ^^^^^^
+[warn]     |        unused local definition
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:73:35 
+[warn] 73 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:195:21 
+[warn] 195 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:204:77 
+[warn] 204 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:253:44 
+[warn] 253 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:519:33 
+[warn] 519 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:525:18 
+[warn] 525 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 9 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-s14.jsonl /Users/sergiy/work/my/okay-orchestra/runs/s14-loop-out.jsonl 72
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_14a9d35b/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/72] trace-L1-s14-1: 1269 (answered, 110 tokens, 45 s)
+[error] [2/72] trace-L2-s14-1: 3028 (answered, 110 tokens, 30 s)
+[error] [3/72] trace-L3-s14-1: 4452 (answered, 110 tokens, 24 s)
+[error] [4/72] loops-L1-s14-1: 16 (answered, 135 tokens, 49 s)
+[error] [5/72] loops-L2-s14-1: 51 (answered, 106 tokens, 52 s)
+[error] [6/72] loops-L3-s14-1: 78 (answered, 135 tokens, 89 s)
+[error] [7/72] probing-L1-s14-1: 1 (answered, 90 tokens, 57 s)
+[error] [8/72] probing-L2-s14-1: 21 (answered, 102 tokens, 22 s)
+[error] [9/72] probing-L3-s14-1: 9 (answered, 113 tokens, 17 s)
+[error] [10/72] resistors-L1-s14-1: 9.00244965 (answered, 198 tokens, 72 s)
+[error] [post] IllegalArgumentException: requirement failed: no HTTP answer; again in 1 s
+[error] [post] ConnectException: Connection refused; again in 2 s
+[error] [post] ConnectException: Connection refused; again in 4 s
+[error] [post] ConnectException: Connection refused; again in 8 s
+[error] [11/72] resistors-L2-s14-1: 33.041958 (answered, 226 tokens, 79 s)
+[error] [12/72] resistors-L3-s14-1: 83.5714286 (answered, 258 tokens, 38 s)
+[error] [13/72] beam-L1-s14-1: 0.930059524 (answered, 76 tokens, 12 s)
+[error] [14/72] beam-L2-s14-1: 0.289351852 (answered, 73 tokens, 11 s)
+[error] [15/72] beam-L3-s14-1: 6.59179688 (answered, 73 tokens, 8 s)
+[error] [16/72] amat-L1-s14-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] memory: '0 GB' is not a number with a unit that i, 305 tokens, 45 s)
+[error] [17/72] amat-L2-s14-1: 3.4 (answered, 125 tokens, 32 s)
+[error] [18/72] amat-L3-s14-1: 2.2 (answered, 105 tokens, 11 s)
+[error] [19/72] subnet-L1-s14-1: 10.22.167.127 (answered, 56 tokens, 6 s)
+[error] [20/72] subnet-L2-s14-1: 10.50.149.63 (answered, 54 tokens, 6 s)
+[error] [21/72] subnet-L3-s14-1: 10.254.77.255 (answered, 55 tokens, 6 s)
+[error] [22/72] projectile-L1-s14-1: 5.09683996 (answered, 78 tokens, 11 s)
+[error] [23/72] projectile-L2-s14-1: 25.2905199 (answered, 79 tokens, 8 s)
+[error] [24/72] projectile-L3-s14-1: 42.5063987 (answered, 81 tokens, 9 s)
+[error] [25/72] stoich-L1-s14-1: 26.808036 (answered, 175 tokens, 19 s)
+[error] [26/72] stoich-L2-s14-1: 6.07946 (answered, 171 tokens, 19 s)
+[error] [27/72] stoich-L3-s14-1: 6.07946 (answered, 170 tokens, 25 s)
+[error] [28/72] genetics-L1-s14-1: 0.415283203125 (answered, 94 tokens, 14 s)
+[error] [29/72] genetics-L2-s14-1: 0.363372802734 (answered, 94 tokens, 12 s)
+[error] [30/72] genetics-L3-s14-1: 0.103039741516 (answered, 94 tokens, 16 s)
+[error] [31/72] modular-L1-s14-1: 5 (answered, 57 tokens, 9 s)
+[error] [32/72] modular-L2-s14-1: 7 (answered, 59 tokens, 9 s)
+[error] [33/72] modular-L3-s14-1: 1 (answered, 61 tokens, 13 s)
+[error] [34/72] counting-L1-s14-1: 670 (answered, 159 tokens, 53 s)
+[error] [35/72] counting-L2-s14-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold, 167 tokens, 37 s)
+[error] [36/72] counting-L3-s14-1: 20316 (answered, 140 tokens, 28 s)
+[error] [37/72] assignment-L1-s14-1: judge (answered, 107 tokens, 13 s)
+[error] [38/72] assignment-L2-s14-1: pilot (answered, 154 tokens, 15 s)
+[error] [39/72] assignment-L3-s14-1: judge (answered, 265 tokens, 29 s)
+[error] [40/72] breakeven-L1-s14-1: 1200 (answered, 93 tokens, 11 s)
+[error] [41/72] breakeven-L2-s14-1: 3200 (answered, 101 tokens, 20 s)
+[error] [42/72] breakeven-L3-s14-1: 1328.125 (answered, 104 tokens, 15 s)
+[error] [43/72] npv-L1-s14-1: 559.118886 (answered, 77 tokens, 9 s)
+[error] [44/72] npv-L2-s14-1: 755.688216 (answered, 81 tokens, 9 s)
+[error] [45/72] npv-L3-s14-1: 747.601691 (answered, 87 tokens, 10 s)
+[error] [46/72] eoq-L1-s14-1: 408.24829 (answered, 61 tokens, 12 s)
+[error] [47/72] eoq-L2-s14-1: 600 (answered, 74 tokens, 17 s)
+[error] [48/72] eoq-L3-s14-1: 300 (answered, 73 tokens, 14 s)
+[error] [49/72] groupby-L1-s14-1: North (answered, 416 tokens, 73 s)
+[error] [50/72] groupby-L2-s14-1:  (no hypothesis could be made, 311 tokens, 41 s)
+[error] [51/72] groupby-L3-s14-1:  (The refutation points out that the model's query logic filters to product A first and then finds the region with the lar, 967 tokens, 133 s)
+[error] [52/72] stats-L1-s14-1: 46.7777778 (answered, 66 tokens, 8 s)
+[error] [53/72] stats-L2-s14-1: 55 (answered, 72 tokens, 8 s)
+[error] [54/72] stats-L3-s14-1: 24.0974213 (answered, 94 tokens, 9 s)
+[error] [55/72] cagr-L1-s14-1: 6.99970037% (answered, 96 tokens, 20 s)
+[error] [56/72] cagr-L2-s14-1: 54.16 (answered, 65 tokens, 8 s)
+[error] [57/72] cagr-L3-s14-1: 17.6747751 (answered, 72 tokens, 15 s)
+[error] [58/72] equilibrium-L1-s14-1: 31 (answered, 104 tokens, 26 s)
+[error] [59/72] equilibrium-L2-s14-1: 32.8 (answered, 104 tokens, 20 s)
+[error] [60/72] equilibrium-L3-s14-1: 56.25 (answered, 101 tokens, 19 s)
+[error] [61/72] realrate-L1-s14-1: 1151.27607 (answered, 84 tokens, 8 s)
+[error] [62/72] realrate-L2-s14-1: 5823.12639 (answered, 84 tokens, 10 s)
+[error] [63/72] realrate-L3-s14-1: 6636.1527 (answered, 84 tokens, 9 s)
+[error] [64/72] elasticity-L1-s14-1: 700 (answered, 72 tokens, 8 s)
+[error] [65/72] elasticity-L2-s14-1: -12 (answered, 110 tokens, 20 s)
+[error] [66/72] elasticity-L3-s14-1: 8 (answered, 175 tokens, 32 s)
+[error] [67/72] speed-L1-s14-1: 75 (answered, 340 tokens, 47 s)
+[error] [68/72] speed-L2-s14-1: 475 (answered, 352 tokens, 30 s)
+[error] [69/72] speed-L3-s14-1: 750 (answered, 370 tokens, 54 s)
+[error] [70/72] pressure-L1-s14-1: 300 (answered, 391 tokens, 69 s)
+[error] [71/72] pressure-L2-s14-1: 2400 (answered, 336 tokens, 24 s)

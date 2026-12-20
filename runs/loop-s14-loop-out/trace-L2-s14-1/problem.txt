@@ -1,0 +1,1 @@
+A program: x = 421; repeat 20 times: if x is even then x = x / 2 (integer) else x = x * 7 + 1; then print x. What does it print? Answer with the number only.

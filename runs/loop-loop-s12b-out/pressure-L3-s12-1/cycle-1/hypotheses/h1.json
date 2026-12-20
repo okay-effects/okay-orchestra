@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 1800: Pressure = Force / Area. Force = 1080 N, Area = 6 cm² = 6 × 10⁻⁴ m². Pressure = 1080 / (6 × 10⁻⁴) = 1,800,000 Pa = 1800 kPa.","expects":"1800"}

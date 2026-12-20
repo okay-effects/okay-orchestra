@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"breakeven\",\"price\":25.0,\"variableCost\":15.0,\"fixedCosts\":12000.0,\"targetProfit\":0.0,\"taxRate\":0.0,\"ask\":{\"what\":\"How many units must be sold per period to reach a profit of 0?\",\"kind\":{\"t\":\"Quantity\",\"unit\":\"units\",\"relTolerance\":0.01}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

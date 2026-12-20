@@ -1,0 +1,1 @@
+A car goes at 60 km/h for 8 s at a constant speed. How far does it go, in meters? Answer with the number only (m).

@@ -1,0 +1,1 @@
+{"class":"elasticity","elasticity":-2,"oldPrice":50,"newPrice":55,"quantity":500,"ask":{"what":"What is the percent change in revenue?","kind":{"t":"Typed","ty":"Dec"}},"unused":[{"text":"2","why":"The prose says elasticity is -2; the 2 is the magnitude, already captured by elasticity=-2"}]}

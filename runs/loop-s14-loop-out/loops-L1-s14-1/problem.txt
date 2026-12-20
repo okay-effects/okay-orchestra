@@ -1,0 +1,1 @@
+How many times is the statement count += 1 executed in: for i in 0 until 12: for j in i until 12: if (i + j) % 5 == 1: count += 1 ? Answer with the number only.

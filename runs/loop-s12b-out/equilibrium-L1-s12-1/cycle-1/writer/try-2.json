@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"demandSlope\",\"value\":3}],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"3\",\"why\":\"coefficient in Q = 136 - 3P; the demandSlope field stores it as a positive magnitude per convention\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

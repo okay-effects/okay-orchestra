@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2% tolerance\",\"why\":\"This is the grading tolerance for the answer, not a value needed to compute the percent change in revenue.\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

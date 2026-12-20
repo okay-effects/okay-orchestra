@@ -1,0 +1,1 @@
+{"class":"other","facts":[{"name":"speed","value":{"t":"Qty","v":"36 km/h"},"words":"A car goes at 36 km/h"},{"name":"time","value":{"t":"Qty","v":"7.5000 s"},"words":"for 7.5000 s at a constant speed"}],"links":[],"ask":{"what":"How far does it go, in meters?","kind":{"t":"Quantity","unit":"m","relTolerance":0.01}},"unused":[]}

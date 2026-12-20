@@ -1,0 +1,1 @@
+Yearly demand 2400 units, ordering cost 25 per order, holding cost 2 per unit per year. The minimum total yearly cost of ordering plus holding (at the economic order quantity)? Answer with the number (1% tolerance).

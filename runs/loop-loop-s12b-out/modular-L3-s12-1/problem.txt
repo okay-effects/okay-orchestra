@@ -1,0 +1,1 @@
+What is 22^3400 mod 17 ? Answer with the number only.

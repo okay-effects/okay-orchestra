@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"hashing\",\"size\":23,\"keys\":[475,457,639,405,197,865,732,462,528,534,301,754,484,853],\"probe\":{\"t\":\"Linear\",\"step\":1},\"modulus\":23,\"ask\":{\"what\":\"At which index does the last key land?\",\"kind\":{\"t\":\"Index\",\"from\":0}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

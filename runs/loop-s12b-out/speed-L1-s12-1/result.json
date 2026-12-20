@@ -1,0 +1,1 @@
+{"answer":"","because":["h1","model-check (weaker than an exact check): The model asks for distance in meters. Given speed = 54 km/h and time = 2.5 s, the conversion 54 km/h → 54×1000/3600 = 15 m/s is correct. Then distance = 15 × 2.5 = 37.5 m. The answer matches the expected quantity (37.5 m) within the 1% relative tolerance."],"cycles":1}

@@ -1,0 +1,1 @@
+A 12 V source drives resistor R1 = 100 ohm in series with a parallel group of 680, 680, 100, 100 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.

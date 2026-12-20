@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"175","evidence":["model-check (weaker than an exact check): The model asks for distance in meters given speed = 84 km/h and time = 7.5 s. Converting: 84 km/h = 84000 m / 3600 s = 23.333... m/s. Distance = 23.333... × 7.5 = 175 m. The claim's arithmetic is correct and the answer matches the expected unit (m) and value."]}

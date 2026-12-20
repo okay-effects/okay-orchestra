@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 75: Convert 36 km/h to m/s: 36 × 1000 / 3600 = 10 m/s. Then distance = speed × time = 10 × 7.5 = 75 m.","expects":"75"}

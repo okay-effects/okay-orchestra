@@ -1,0 +1,1 @@
+A 9 V source drives resistor R1 = 220 ohm in series with a parallel group of 220, 220, 100 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.

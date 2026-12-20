@@ -1,0 +1,1 @@
+Host 10.22.167.113/27: what is the BROADCAST address of its subnet? Answer as a dotted address only.

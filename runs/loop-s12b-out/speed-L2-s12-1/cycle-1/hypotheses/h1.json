@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value"],"claim":"the answer is 133.33: distance = speed × time = 60 km/h × 8 s. Convert 60 km/h to m/s: 60 × 1000 / 3600 = 16.667 m/s. Then 16.667 × 8 = 133.33 m.","expects":"133.33"}

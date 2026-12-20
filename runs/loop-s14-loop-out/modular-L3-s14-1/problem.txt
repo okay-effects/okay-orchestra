@@ -1,0 +1,1 @@
+What is 31^4600 mod 13 ? Answer with the number only.
