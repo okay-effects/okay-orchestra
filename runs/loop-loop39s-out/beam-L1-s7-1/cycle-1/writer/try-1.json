@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"beam\",\"length\":\"3 m\",\"load\":\"1000 N\",\"width\":\"20 mm\",\"height\":\"40 mm\",\"modulus\":\"70 GPa\",\"ask\":{\"what\":\"Maximum deflection in mm\",\"kind\":{\"t\":\"Quantity\",\"unit\":\"mm\",\"relTolerance\":0.02}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

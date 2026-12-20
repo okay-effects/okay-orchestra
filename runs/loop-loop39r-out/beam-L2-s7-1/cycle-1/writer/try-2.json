@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"2 (mid-span)\",\"why\":\"descriptive context for where the point load is applied; the beam class formula assumes mid-span point load\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

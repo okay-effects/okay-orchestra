@@ -454,3 +454,11 @@ exact solver; its numbers are the prose's, read from the code without comments.
   and loops never right). The one refused, beam-L1, is the validator's: "2% tolerance" was held by `ask.relTolerance`
   but counted as dropped; fixed after the run (okay-weft, "the answer's tolerance the prose states is held by the ask").
 - assignment-L2 is right in loop39r but the task is ambiguous (new9).
+
+## fin24 — the closed-form classes (npv, real value, growth, eoq, breakeven, elasticity, stats, equilibrium) through the model (2026-12-20, s12)
+
+First run: 0/24 — every task ended in an error: `Validate.consistent` had no case for the new classes (a MatchError; the writer's models
+were right). Fixed (4c84552) and a sweep test now validates + solves one sample of every class. Second run: **23/24 right, 90 tokens a
+task** (the tasks the hybrid sent to the agentic fallback at 553 tokens, and three of them it answered wrongly as "proved"). The 24th,
+cagr-L1: "in percent" asked as `Pct` gave 700%; a rate asked as Pct is a percent value now (fix 58c174f+). Next: fin13, the same
+eight areas on a fresh seed (13) — the s12 tasks were used to build the classes, s13 is the held-out test of them.

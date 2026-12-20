@@ -1,0 +1,1 @@
+What is 28^36 mod 13 ? Answer with the number only.

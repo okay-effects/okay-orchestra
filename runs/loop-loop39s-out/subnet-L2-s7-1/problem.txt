@@ -1,0 +1,1 @@
+Host 10.254.210.216/26: what is the BROADCAST address of its subnet? Answer as a dotted address only.

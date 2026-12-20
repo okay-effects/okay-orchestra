@@ -1,0 +1,1 @@
+{"class":"memory-hierarchy","levels":[{"name":"L1","hitRate":0.95,"time":"1 ns"},{"name":"L2","hitRate":0.6,"time":"12 ns"},{"name":"memory","hitRate":1,"time":"80 ns"}],"memory":"80 ns","ask":{"what":"Average memory access time in ns","kind":{"t":"Quantity","unit":"ns","relTolerance":0.01}},"unused":[]}

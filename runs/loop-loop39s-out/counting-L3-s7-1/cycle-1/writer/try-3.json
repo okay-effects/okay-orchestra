@@ -1,0 +1,1 @@
+{"text":"{\"put\":[],\"append\":[{\"to\":\"unused\",\"value\":{\"text\":\"Answer with the number only\",\"why\":\"instruction about answer format, not a numeric value\"}},{\"to\":\"unused\",\"value\":{\"text\":\"2\",\"why\":\"refutation artifact, not a value stated in the task\"}}],\"remove\":[\"unused[0]\"]}","errors":[],"analysis":"Analysis: nothing to fix."}

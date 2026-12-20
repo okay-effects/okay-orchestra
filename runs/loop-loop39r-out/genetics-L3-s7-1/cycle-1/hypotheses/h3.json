@@ -1,0 +1,1 @@
+{"id":"h3","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value","facts[4].value","facts[5].value"],"claim":"the answer is 0.05631: The cross is AaBb × AaBb. Probability of dominant phenotype for both traits in one offspring = 9/16. For 5 independent offspring all showing this: (9/16)^5 = 0.05631.","expects":"0.05631"}
