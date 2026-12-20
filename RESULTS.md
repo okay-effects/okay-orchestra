@@ -435,3 +435,22 @@ s12fix3 (okay-weft 18bbf4c): npv-L3 ">1465", realrate-L2 "Cannot be determined f
 None is a proved answer any more — all three are model-check or refused, so the hybrid sends them to the agentic fallback instead of
 accepting a wrong number as proved. What the fallback gets on them is the next measurement (the right fix is classes for npv and the
 real rate, which would answer them exactly).
+
+## the class program, typed answers — loop39p, prog6, loop39q, loop39r (2026-12-20, Qwen4-35B, gateway :8090)
+
+A task that states a program (trace: what it prints; loops: how often a statement runs) is the class `program`: the
+model is that program in Weft's `Prog` (exact Python subset), one line an item, setting `answer`; running it is the
+exact solver; its numbers are the prose's, read from the code without comments.
+
+| run | okay-weft | right | tokens a right answer | what changed |
+|---|---|---|---|---|
+| loop39h | d9c4e71 | 36/39 | 197 | (before: grammar, working first) |
+| loop39p | de7747d | 32/39 | 123 | `program`, the source as one string: written on one line, loop and `answer` inside a comment; numbers in comments refuted |
+| prog6 | 9345fad | 6/6 trace+loops | 110–151 | one line an item, comments left out |
+| loop39q | 9345fad | 36/39 | 136 | loops right; subnet-L2/L3 and genetics-L3 lost to model checks |
+| loop39r | 0a4de3f | **38/39** | 164 | a hypothesis's value of the type asked (no ":dec 0.0563"); an address asked as a block takes the solver's |
+
+- loop39r: every task of tasks1 but one right; trace and loops by running the program (110–151 tokens, before 650–1500
+  and loops never right). The one refused, beam-L1, is the validator's: "2% tolerance" was held by `ask.relTolerance`
+  but counted as dropped; fixed after the run (okay-weft, "the answer's tolerance the prose states is held by the ask").
+- assignment-L2 is right in loop39r but the task is ambiguous (new9).
