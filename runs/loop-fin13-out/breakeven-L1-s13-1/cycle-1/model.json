@@ -1,0 +1,1 @@
+{"class":"breakeven","price":25,"variableCost":10,"fixedCosts":48000,"targetProfit":0,"taxRate":0,"ask":{"what":"How many units must be sold per period to reach a profit of 0","kind":{"t":"Quantity","unit":"units","relTolerance":0.01}},"unused":[]}

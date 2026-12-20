@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"elasticity\",\"elasticity\":-0.5000,\"oldPrice\":50,\"newPrice\":45,\"quantity\":500,\"ask\":{\"what\":\"What is the new quantity demanded?\",\"kind\":{\"t\":\"Quantity\",\"unit\":\"units\",\"relTolerance\":0.02}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

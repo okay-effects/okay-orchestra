@@ -462,3 +462,9 @@ were right). Fixed (4c84552) and a sweep test now validates + solves one sample 
 task** (the tasks the hybrid sent to the agentic fallback at 553 tokens, and three of them it answered wrongly as "proved"). The 24th,
 cagr-L1: "in percent" asked as `Pct` gave 700%; a rate asked as Pct is a percent value now (fix 58c174f+). Next: fin13, the same
 eight areas on a fresh seed (13) — the s12 tasks were used to build the classes, s13 is the held-out test of them.
+
+## fin13 — the closed-form classes on a fresh seed (2026-12-20, Qwen4-35B, seed 13, okay-weft 7afa303)
+
+**24/24 right, 91 tokens a task**, no wrong answer. The eight areas (npv, real rate, cagr, eoq, breakeven, elasticity, stats,
+equilibrium) were built from seed 12 and tested on seed 13, unseen: they generalise. (The templates of a generator vary the numbers,
+not the phrasing, so this is a test of the numbers and of the writer, not of new wordings; a held-out set of other wording is open.)

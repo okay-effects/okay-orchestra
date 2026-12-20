@@ -1,0 +1,1 @@
+{"class":"eoq","demand":2400,"orderCost":25,"holdingCost":1.5,"ask":{"what":"The minimum total yearly cost of ordering plus holding at the economic order quantity","kind":{"t":"Quantity","unit":"currency","relTolerance":0.01}},"unused":[]}

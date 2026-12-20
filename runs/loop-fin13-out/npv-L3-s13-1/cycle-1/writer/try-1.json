@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"npv\",\"outlay\":1000.0,\"flows\":[300.0,700.0,700.0,700.0,400.0],\"rate\":0.08,\"ask\":{\"what\":\"Net present value\",\"kind\":{\"t\":\"Quantity\",\"unit\":\"currency\",\"relTolerance\":0.01}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

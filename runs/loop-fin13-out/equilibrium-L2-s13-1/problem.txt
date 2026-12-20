@@ -1,0 +1,1 @@
+Demand (as a function of the price buyers pay): Q = 173 - 2P. Supply: Q = 15 + 1P, where P is the price sellers receive; buyers pay P plus a per-unit tax of 2. What is the equilibrium PRICE paid by buyers? Answer with the number (1% tolerance).

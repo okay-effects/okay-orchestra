@@ -1,0 +1,73 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:179:8 
+[warn] 179 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:418:8 
+[warn] 418 |    val sample = low.contains("sample") || low.contains("n - 1") || low.contains("n-1")
+[warn]     |        ^^^^^^
+[warn]     |        unused local definition
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:73:35 
+[warn] 73 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:195:21 
+[warn] 195 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:204:77 
+[warn] 204 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:253:44 
+[warn] 253 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:519:33 
+[warn] 519 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:525:18 
+[warn] 525 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 8 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-fin13.jsonl /Users/sergiy/work/my/okay-orchestra/runs/fin13-out.jsonl 24
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_8ea924a6/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/24] breakeven-L1-s13-1: 3200 (answered, 92 tokens, 37 s)
+[error] [2/24] breakeven-L2-s13-1: 687.5 (answered, 101 tokens, 41 s)
+[error] [3/24] breakeven-L3-s13-1: 760.416667 (answered, 102 tokens, 24 s)
+[error] [4/24] npv-L1-s13-1: 440.096574 (answered, 77 tokens, 13 s)
+[error] [5/24] npv-L2-s13-1: 4620.63132 (answered, 85 tokens, 16 s)
+[error] [6/24] npv-L3-s13-1: 1220.3517 (answered, 87 tokens, 14 s)
+[error] [7/24] eoq-L1-s13-1: 346.410162 (answered, 59 tokens, 16 s)
+[error] [8/24] eoq-L2-s13-1: 1549.19334 (answered, 75 tokens, 16 s)
+[error] [9/24] eoq-L3-s13-1: 424.264069 (answered, 73 tokens, 10 s)
+[error] [10/24] stats-L1-s13-1: 54 (answered, 71 tokens, 13 s)
+[error] [11/24] stats-L2-s13-1: 78 (answered, 73 tokens, 12 s)
+[error] [12/24] stats-L3-s13-1: 26.9154149 (answered, 90 tokens, 10 s)
+[error] [13/24] cagr-L1-s13-1: 10.9998377% (answered, 96 tokens, 27 s)
+[error] [14/24] cagr-L2-s13-1: 157.57 (answered, 86 tokens, 14 s)
+[error] [15/24] cagr-L3-s13-1: 4.95980854 (answered, 71 tokens, 9 s)
+[error] [16/24] equilibrium-L1-s13-1: 25.1666667 (answered, 106 tokens, 21 s)
+[error] [17/24] equilibrium-L2-s13-1: 53.3333333 (answered, 106 tokens, 21 s)
+[error] [18/24] equilibrium-L3-s13-1: 60 (answered, 101 tokens, 40 s)
+[error] [19/24] realrate-L1-s13-1: 1090.85589 (answered, 84 tokens, 11 s)
+[error] [20/24] realrate-L2-s13-1: 5399.8078 (answered, 84 tokens, 8 s)
+[error] [21/24] realrate-L3-s13-1: 5763.97643 (answered, 84 tokens, 9 s)
+[error] [22/24] elasticity-L1-s13-1: 525 (answered, 70 tokens, 10 s)
+[error] [23/24] elasticity-L2-s13-1: 8 (answered, 180 tokens, 46 s)
+[error] [24/24] elasticity-L3-s13-1: -5.5 (answered, 137 tokens, 23 s)
+[success] Total time: 464 s (0:07:44.0), completed Dec 20, 2026, 8:55:21 PM
+done: fin13

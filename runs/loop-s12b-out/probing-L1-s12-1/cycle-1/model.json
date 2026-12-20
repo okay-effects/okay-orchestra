@@ -1,0 +1,1 @@
+{"class":"hashing","size":11,"keys":[113,500,292,776,527,176,848,507],"probe":{"t":"Linear","step":1},"modulus":11,"ask":{"what":"At which index does the last key (507) land?","kind":{"t":"Index","from":0}},"unused":[]}

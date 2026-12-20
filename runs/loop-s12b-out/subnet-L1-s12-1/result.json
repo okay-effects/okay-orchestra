@@ -1,0 +1,1 @@
+{"answer":"10.29.167.255","because":["h1","mask 255.255.252.0, network 10.29.164.0, broadcast 10.29.167.255, 1022 usable host(s)"],"cycles":1}

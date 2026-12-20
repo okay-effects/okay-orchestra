@@ -1,0 +1,1 @@
+Values: 6, 86, 80, 97, 54, 91, 80, 16, 15, 81, 9, 76. What is the median? Answer with the number (1% tolerance).

@@ -1,0 +1,21 @@
+{"id":"trace-L1-s12-1","answer":"2366","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s12-1","answer":"3659","tokens":110,"planner":0,"executors":110,"nodes":1,"ending":"answered"}
+{"id":"trace-L3-s12-1","answer":"145832","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s12-1","answer":"38","tokens":135,"planner":0,"executors":135,"nodes":1,"ending":"answered"}
+{"id":"loops-L2-s12-1","answer":"","tokens":244,"planner":0,"executors":244,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Inconsistent] python: the program never sets `answer`"}
+{"id":"loops-L3-s12-1","answer":"70","tokens":135,"planner":0,"executors":135,"nodes":1,"ending":"answered"}
+{"id":"probing-L1-s12-1","answer":"2","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"probing-L2-s12-1","answer":"6","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"probing-L3-s12-1","answer":"4","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s12-1","answer":"39.0651085","tokens":200,"planner":0,"executors":200,"nodes":1,"ending":"answered"}
+{"id":"resistors-L2-s12-1","answer":"7.96231044","tokens":224,"planner":0,"executors":224,"nodes":1,"ending":"answered"}
+{"id":"resistors-L3-s12-1","answer":"30.2881394","tokens":261,"planner":0,"executors":261,"nodes":1,"ending":"answered"}
+{"id":"beam-L1-s12-1","answer":"7.44047619","tokens":71,"planner":0,"executors":71,"nodes":1,"ending":"answered"}
+{"id":"beam-L2-s12-1","answer":"2.20458554","tokens":71,"planner":0,"executors":71,"nodes":1,"ending":"answered"}
+{"id":"beam-L3-s12-1","answer":"0.205993652","tokens":77,"planner":0,"executors":77,"nodes":1,"ending":"answered"}
+{"id":"amat-L1-s12-1","answer":"9","tokens":87,"planner":0,"executors":87,"nodes":1,"ending":"answered"}
+{"id":"amat-L2-s12-1","answer":"4.4","tokens":124,"planner":0,"executors":124,"nodes":1,"ending":"answered"}
+{"id":"amat-L3-s12-1","answer":"2.16","tokens":104,"planner":0,"executors":104,"nodes":1,"ending":"answered"}
+{"id":"subnet-L1-s12-1","answer":"10.29.167.255","tokens":56,"planner":0,"executors":56,"nodes":1,"ending":"answered"}
+{"id":"subnet-L2-s12-1","answer":"10.211.243.255","tokens":56,"planner":0,"executors":56,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s12-1","answer":"10.10.41.255","tokens":55,"planner":0,"executors":55,"nodes":1,"ending":"answered"}

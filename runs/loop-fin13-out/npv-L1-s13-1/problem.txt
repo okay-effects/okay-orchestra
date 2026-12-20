@@ -1,0 +1,1 @@
+A project costs 2000 now and returns 1400, 600, 1000 at the ends of years 1 to 3. Discount rate 12% a year. Net present value? Answer with the number (1% tolerance).

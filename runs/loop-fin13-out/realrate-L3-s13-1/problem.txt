@@ -1,0 +1,1 @@
+A deposit of 5000 earns 7% a year (nominal, compounded yearly); inflation is 4% a year. What is the deposit worth after 5 years in PURCHASING POWER of today's money? Answer with the number (1% tolerance).

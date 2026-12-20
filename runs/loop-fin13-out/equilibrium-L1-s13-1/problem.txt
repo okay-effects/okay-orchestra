@@ -1,0 +1,1 @@
+Demand (as a function of the price buyers pay): Q = 178 - 3P. Supply: Q = 27 + 3P. What is the equilibrium PRICE paid by buyers? Answer with the number (1% tolerance).

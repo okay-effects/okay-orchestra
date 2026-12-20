@@ -1,0 +1,1 @@
+A metric grows from 120 to 277.5700 over 6 years at a constant yearly rate. What is the total absolute increase over the period? Answer with the number (2% tolerance).
