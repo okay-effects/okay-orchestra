@@ -468,3 +468,24 @@ eight areas on a fresh seed (13) — the s12 tasks were used to build the classe
 **24/24 right, 91 tokens a task**, no wrong answer. The eight areas (npv, real rate, cagr, eoq, breakeven, elasticity, stats,
 equilibrium) were built from seed 12 and tested on seed 13, unseen: they generalise. (The templates of a generator vary the numbers,
 not the phrasing, so this is a test of the numbers and of the writer, not of new wordings; a held-out set of other wording is open.)
+
+## loop39s, s12b — tasks1 again, the held-out seed again (2026-12-20, Qwen4-35B, gateway :8090)
+
+| run | okay-weft | set | right | tokens a right answer | was |
+|---|---|---|---|---|---|
+| loop39s | f92d637 | tasks1 (39) | 38/39 | 151 | loop39r 38/39 |
+| s12b | 58c174f | s12 (72, held out) | **68/72** loop alone | 146 | loop-s12 47/72, hybrid 67/72 |
+
+- loop39s: beam-L1 right (the tolerance fix); assignment-L2, the ambiguous task, had no hypothesis this time.
+- s12b, the loop alone beats the earlier hybrid (loop + agentic fallback): trace and loops by the class `program`, npv,
+  real value, cagr, elasticity, equilibrium, stats, eoq by the closed-form classes (5c4c231), pressure by the units
+  as words (okay-calc cm2, years; a9f66c1). 22 tasks the loop gained, 1 lost (speed-L1).
+- The four not right, three of them answered wrong as if proved:
+  - cagr-L1 "700.048219%": a rate asked as Pct was shown ×100 twice; fixed in 7afa303 (after the run started).
+  - speed-L1 "": class `other`, the hypothesis value was free text and came back empty, the model check held, so an
+    empty answer ended as answered; fixed in 78ac5cc (a quantity asked is answered as a number; nothing is no answer).
+  - groupby-L3 383 (key 293): the table read right; the hypothesis read "the region with the largest total" as the
+    region with the largest total of C, and the model check agreed. A table has no exact solver: the answer is a
+    model check (weaker), and this is its failure. Next: a table's hypothesis as a query program over its rows, run
+    exactly, so the reading of the question is in code the check reads.
+  - loops-L2: the program never set `answer` in 3 tries (refused, not wrong).
