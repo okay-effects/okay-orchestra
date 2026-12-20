@@ -1,0 +1,1 @@
+{"answer":"","because":["h1","model-check (weaker than an exact check): The claim uses the correct CAGR formula with the model's values: initial=120 (facts[0]), final=168.31 (facts[1]), years=5 (facts[2]). The computation (168.31/120)^(1/5)-1 = (1.40258)^(0.2)-1 ≈ 0.0700 = 7.00% is mathematically correct and matches the expected answer type (Pct)."],"cycles":1}

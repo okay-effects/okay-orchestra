@@ -1,0 +1,1 @@
+{"class":"loan","principal":"5000","rates":[{"fromMonth":1,"annualRate":0.09}],"monthlyPayment":"0","oneOffs":[],"months":4,"ask":{"what":"Real purchasing power after 4 years in today's money","kind":{"t":"Quantity","unit":"currency","relTolerance":0.01}},"unused":[{"text":"inflation is 4% a year","why":"Used to deflate nominal value; handled outside the loan model"}]}

@@ -1,0 +1,1 @@
+{"id":"h3","about":["ask","facts[0].value","facts[1].value","facts[2].value"],"claim":"the answer is 8.31%: Using the approximation formula: %ΔR ≈ %ΔP + %ΔQ + (%ΔP×%ΔQ). With midpoint: %ΔP = -10.526%, %ΔQ = 21.053%. %ΔR ≈ -10.526 + 21.053 + (-10.526×21.053/100) = 10.527 - 2.216 = 8.31%.","expects":"8.31%"}

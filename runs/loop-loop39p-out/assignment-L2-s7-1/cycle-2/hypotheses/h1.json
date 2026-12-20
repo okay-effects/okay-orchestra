@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[3].holds","facts[15].holds"],"claim":"the answer is chef: Looking at the facts for Eli: Eli-poet is false, Eli-chef is false, and Eli-chef is true. The last fact states Eli holds chef (holds: true).","expects":"chef"}

@@ -1,0 +1,1 @@
+A simply supported beam of length 1.5000 m carries a point load of 500 N at mid-span. Rectangular section 20 mm wide, 80 mm high (bending about the horizontal axis), E = 200 GPa. Maximum deflection in mm? Answer with the number (2% tolerance).

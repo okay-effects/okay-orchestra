@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"months\",\"value\":4},{\"at\":\"ask.kind.unit\",\"value\":\"currency\"}],\"append\":[],\"remove\":[]}","errors":["[Inconsistent] rates: the first rate holds from month 1"],"analysis":"Analysis: 1 part(s) contradict each other (rates): check the names the parts refer to and the ranges."}

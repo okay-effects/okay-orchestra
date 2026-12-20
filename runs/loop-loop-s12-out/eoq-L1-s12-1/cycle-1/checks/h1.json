@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"400","evidence":["model-check (weaker than an exact check): The EOQ formula is sqrt(2*D*S/H). From the model fields: D=1200 (facts[0]), S=100 (facts[1]), H=1.5 (facts[2]). Computing: 2*1200*100 = 240000; 240000/1.5 = 160000; sqrt(160000) = 400. The claimed answer of 400 matches the calculation, and the unit 'units' matches the ask field."]}

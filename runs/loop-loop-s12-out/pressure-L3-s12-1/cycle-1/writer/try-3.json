@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"facts[1].value.v\",\"value\":\"6 cm2\"}],\"append\":[],\"remove\":[]}","errors":["[Unreadable] patch: facts[1].value.v: '6 cm2' is not a number with a unit that is known"],"analysis":"Analysis: the text is not a model of the schema; write one JSON object whose fields are exactly the class's fields."}

@@ -1,0 +1,73 @@
+start: loop39p at 4dd7f6a Workshop step 4: policy (compare gate, owner approval for programs), report and approve events, ungated rollback
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 19 Scala sources to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E029] Pattern Match Exhaustivity Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/ModelGrammar.scala:99:22 
+[warn] 99 |  def of(ty: Ty): G = ty match
+[warn]    |                      ^^
+[warn]    |match may not be exhaustive.
+[warn]    |
+[warn]    |It would fail on pattern case: Frac, Pct, Ip, Cidr, Date, weft.graph.loop.Ty.Qty(_)
+[warn]    |
+[warn]    | longer explanation available when compiling with `-explain`
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Folds.scala:5:13 
+[warn] 5 |import Json.{obj, str}
+[warn]   |             ^^^
+[warn]   |             unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] three warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks1.jsonl /Users/sergiy/work/my/okay-orchestra/runs/loop39p-out.jsonl 39
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_a6bf95c6/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/39] trace-L1-s7-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 9, the prose never states, 657 tokens, 195 s)
+[error] [2/39] trace-L2-s7-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] no JSON object, 5400 tokens, 823 s)
+[error] [3/39] trace-L3-s7-1:  (the model of the task could not be made valid in 3 tries: [Inconsistent] python: does not parse: unexpected :, 220 tokens, 42 s)
+[error] [4/39] loops-L1-s7-1:  (no hypothesis could be made, 847 tokens, 112 s)
+[error] [5/39] loops-L2-s7-1:  (no hypothesis could be made, 822 tokens, 112 s)
+[error] [6/39] loops-L3-s7-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 24, the prose never state, 294 tokens, 47 s)
+[error] [7/39] probing-L1-s7-1: 8 (answered, 95 tokens, 13 s)
+[error] [8/39] probing-L2-s7-1: 5 (answered, 106 tokens, 13 s)
+[error] [9/39] probing-L3-s7-1: 8 (answered, 119 tokens, 15 s)
+[error] [10/39] resistors-L1-s7-1: 6.51737968 (answered, 201 tokens, 34 s)
+[error] [11/39] resistors-L2-s7-1: 18.2053323 (answered, 227 tokens, 33 s)
+[error] [12/39] resistors-L3-s7-1: 40.1967436 (answered, 258 tokens, 41 s)
+[error] [13/39] beam-L1-s7-1: 75.3348214 (answered, 162 tokens, 32 s)
+[error] [14/39] beam-L2-s7-1: 0.578703704 (answered, 116 tokens, 21 s)
+[error] [15/39] beam-L3-s7-1: 0.232514881 (answered, 119 tokens, 19 s)
+[error] [16/39] amat-L1-s7-1: 10 (answered, 88 tokens, 11 s)
+[error] [17/39] amat-L2-s7-1: 3.2 (answered, 130 tokens, 16 s)
+[error] [18/39] amat-L3-s7-1: 2.36 (answered, 122 tokens, 14 s)
+[error] [19/39] subnet-L1-s7-1: 10.253.49.255 (answered, 55 tokens, 7 s)
+[error] [20/39] subnet-L2-s7-1: 10.254.210.255 (answered, 56 tokens, 7 s)
+[error] [21/39] subnet-L3-s7-1: 10.86.79.255 (answered, 54 tokens, 8 s)
+[error] [22/39] projectile-L1-s7-1: 7.96381244 (answered, 78 tokens, 10 s)
+[error] [23/39] projectile-L2-s7-1: 25.2905199 (answered, 79 tokens, 12 s)
+[error] [24/39] projectile-L3-s7-1: 89.6817282 (answered, 82 tokens, 15 s)
+[error] [25/39] stoich-L1-s7-1: 4.863568 (answered, 171 tokens, 35 s)
+[error] [26/39] stoich-L2-s7-1: 46.166323 (answered, 174 tokens, 35 s)
+[error] [27/39] stoich-L3-s7-1: 21.39415 (answered, 173 tokens, 20 s)
+[error] [28/39] genetics-L1-s7-1: 0.322998046875 (answered, 94 tokens, 14 s)
+[error] [29/39] genetics-L2-s7-1: 0.363372802734 (answered, 94 tokens, 17 s)
+[error] [30/39] genetics-L3-s7-1: 0.0563135147095 (answered, 94 tokens, 13 s)
+[error] [31/39] modular-L1-s7-1: 1 (answered, 57 tokens, 13 s)
+[error] [32/39] modular-L2-s7-1: 1 (answered, 57 tokens, 14 s)
+[error] [33/39] modular-L3-s7-1: 1 (answered, 61 tokens, 14 s)
+[error] [34/39] counting-L1-s7-1: 276 (answered, 160 tokens, 64 s)
+[error] [35/39] counting-L2-s7-1: 1451 (answered, 158 tokens, 59 s)
+[error] [36/39] counting-L3-s7-1: 12836 (answered, 161 tokens, 69 s)
+[error] [37/39] assignment-L1-s7-1: judge (answered, 129 tokens, 16 s)
+[error] [38/39] assignment-L2-s7-1: chef (answered, 851 tokens, 126 s)
+[error] [39/39] assignment-L3-s7-1: chef (answered, 229 tokens, 28 s)
+[success] Total time: 2194 s (0:36:34.0), completed Dec 20, 2026, 2:25:25 PM
+done: loop39p

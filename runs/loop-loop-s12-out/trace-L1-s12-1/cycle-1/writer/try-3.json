@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"python\",\"value\":\"x = 386; count = 0; while count < 14: if x % 2 == 0: x = x // 2 else: x = x * 5 + 1 count += 1 answer = x\"}],\"append\":[],\"remove\":[]}","errors":["[Inconsistent] python: does not parse: unexpected :"],"analysis":"Analysis: 1 part(s) contradict each other (python): check the names the parts refer to and the ranges."}

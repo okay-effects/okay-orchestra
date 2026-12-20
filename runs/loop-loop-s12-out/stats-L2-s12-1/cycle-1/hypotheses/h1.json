@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value","facts[4].value","facts[5].value","facts[6].value","facts[7].value","facts[8].value","facts[9].value","facts[10].value"],"claim":"the answer is 33: Sort the 11 values: 16, 28, 29, 29, 30, 33, 42, 45, 72, 82, 87. The median is the 6th value (middle of 11).","expects":"33"}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value","facts[4].value","facts[5].value","facts[6].value","facts[7].value","facts[8].value"],"claim":"the answer is :[58.666666666666664]: Sum all nine values: 92+10+76+49+95+36+47+76+47 = 528. Divide by 9: 528/9 = 58.666...","expects":":[58.666666666666664]"}

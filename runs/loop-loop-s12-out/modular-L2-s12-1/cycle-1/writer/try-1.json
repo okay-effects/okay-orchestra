@@ -1,0 +1,1 @@
+{"text":"{\"class\":\"mod-pow\",\"base\":24,\"exponent\":980,\"modulus\":17,\"ask\":{\"what\":\"What is 24^980 mod 17?\",\"kind\":{\"t\":\"Typed\",\"ty\":\"Int\"}},\"unused\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

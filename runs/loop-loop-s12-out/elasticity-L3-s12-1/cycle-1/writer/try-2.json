@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"links[0].relation\",\"value\":\"assume the percentage change in quantity is the elasticity times the percentage change in price\"}],\"append\":[{\"to\":\"facts\",\"value\":{\"name\":\"tolerance\",\"value\":{\"t\":\"Dec\",\"v\":2},\"words\":\"2% tolerance\"}}],\"remove\":[]}","errors":[],"analysis":"Analysis: nothing to fix."}

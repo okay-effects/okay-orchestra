@@ -416,3 +416,17 @@ model's places, checks and analyses their records.
 fallback (hyb7: trace ×3, loops ×3, assignment-L2 — the last only because its key was a coin, see new9; this time the agentic
 path got it). Right answers **315 tokens a task** (hybrid39: 780; agentic alone ≈ 5800). Caveats unchanged: tasks1 is the set the
 solvers were tuned on; assignment-L2 is ambiguous; a held-out seed (s12) is the honest test of the classes.
+
+## s12 — a held-out seed (2026-12-20, Qwen4-35B, 72 tasks: tasks1's areas + the hard areas, seed 12)
+
+The first test on tasks the solvers were not tuned on. **Loop alone 47/72**; the loop answers 36 with a solver proof, the agentic
+fallback (hybs12) takes the other 36. **Hybrid 67/72** (right 553 tokens a task). The classes generalise: knights, schedule, paths,
+bridge, excess, stoich, subnet and the rest of the exact classes answered right on the new seed.
+Five wrong: equilibrium-L3 (agentic, out of steps), groupby-L3 (agentic) and THREE the loop "proved": npv-L3, realrate-L2, realrate-L3
+— the writer forced a net present value and a real (inflation-deflated) value into the `Loan` class, listed "inflation is 4% a
+year" as unused ("handled outside the model"), and the loan solver returned a balance for a different question. A consistent
+misreading that passes validation: spec 12's open question, seen. Two guards (okay-weft 18bbf4c): a loan answers a balance only
+(the question must say balance/owe/outstanding/remaining/debt/left), and a percent of the task dropped as unused is refused unless
+the reason is the answer's tolerance/format. Rerun of the three: s12fix3.
+Also seen: units the validator does not know ("years", "today's money", "cm2") refuse right models of business/data/engineering
+tasks; the classes for npv, real rate, elasticity, cagr, groupby/stats are the next to add.

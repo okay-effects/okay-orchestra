@@ -1,0 +1,51 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-hybs12.jsonl /Users/sergiy/work/my/okay-orchestra/runs/hybs12-out.jsonl 36
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_b5a32ca4/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/36] trace-L1-s12-1: 2366 (answered, compute, 184 tokens, 76 s)
+[error] [2/36] trace-L2-s12-1: 3659 (answered, compute, 191 tokens, 77 s)
+[error] [4/36] loops-L1-s12-1: 38 (answered, compute, 147 tokens, 32 s)
+[error] [3/36] trace-L3-s12-1: 145832 (answered, compute, 181 tokens, 38 s)
+[error] [6/36] loops-L3-s12-1: 70 (answered, compute, 147 tokens, 35 s)
+[error] [5/36] loops-L2-s12-1: 45 (answered, compute, 145 tokens, 41 s)
+[error] [7/36] breakeven-L1-s12-1: 2000 (answered, think>verify, 744 tokens, 119 s)
+[error] [8/36] breakeven-L2-s12-1: 532 (answered, think>compute, 700 tokens, 159 s)
+[error] [10/36] npv-L1-s12-1: 408.72 (answered, compute, 161 tokens, 60 s)
+[error] [11/36] npv-L2-s12-1: 855.25 (answered, compute, 195 tokens, 44 s)
+[error] [12/36] eoq-L1-s12-1: 400 (answered, think>compute, 425 tokens, 124 s)
+[error] [13/36] eoq-L2-s12-1: 600.0 (answered, compute, 236 tokens, 44 s)
+[error] [9/36] breakeven-L3-s12-1: 6050 (answered, think>compute>compute, 2510 tokens, 378 s)
+[error] [14/36] eoq-L3-s12-1: 489.90 (answered, think>compute, 887 tokens, 145 s)
+[error] [15/36] groupby-L1-s12-1: South (answered, compute, 2613 tokens, 305 s)
+[error] [17/36] groupby-L3-s12-1: 383 (answered, compute, 3662 tokens, 346 s)
+[error] [16/36] groupby-L2-s12-1: North (answered, compute>compute, 5360 tokens, 596 s)
+[error] [18/36] stats-L1-s12-1: 58.666666666666664 (answered, compute, 175 tokens, 26 s)
+[error] [19/36] stats-L2-s12-1: 33 (answered, compute, 293 tokens, 39 s)
+[error] [20/36] stats-L3-s12-1: 30.030387540359445 (answered, compute, 322 tokens, 37 s)
+[error] [22/36] cagr-L2-s12-1: 416.7 (answered, compute, 106 tokens, 21 s)
+[error] [21/36] cagr-L1-s12-1: 7.000482185607293 (answered, compute, 161 tokens, 23 s)
+[error] [23/36] cagr-L3-s12-1: 17.6754 (answered, compute, 208 tokens, 46 s)
+[error] [24/36] equilibrium-L1-s12-1: 28 (answered, think>verify, 550 tokens, 90 s)
+[error] [25/36] equilibrium-L2-s12-1: 42.6667 (answered, think>verify>compute, 4130 tokens, 455 s)
+[error] [27/36] realrate-L1-s12-1: 5925.67 (answered, compute, 1633 tokens, 175 s)
+[error] [28/36] elasticity-L1-s12-1: 152 (answered, think>compute, 482 tokens, 114 s)
+[error] [26/36] equilibrium-L3-s12-1: 95.33333333333334 (out of steps, think>compute>verify>compute>think>compute, 6228 tokens, 1058 s)
+[error] [29/36] elasticity-L2-s12-1: 8% (answered, think>compute, 2675 tokens, 369 s)
+[error] [30/36] elasticity-L3-s12-1: -5.5 (answered, think>compute, 913 tokens, 152 s)
+[error] [31/36] speed-L1-s12-1: 37.5 (answered, compute, 1664 tokens, 153 s)
+[error] [32/36] speed-L2-s12-1: 133.33333333333334 (answered, compute, 163 tokens, 42 s)
+[error] [34/36] pressure-L1-s12-1: 1200 (answered, compute, 138 tokens, 22 s)
+[error] [35/36] pressure-L2-s12-1: 1200 (answered, think>verify>compute, 806 tokens, 240 s)
+[error] [33/36] speed-L3-s12-1: 175.0 (answered, compute, 3130 tokens, 346 s)
+[error] [36/36] pressure-L3-s12-1: 1800 (answered, think>verify>compute, 718 tokens, 104 s)
+[error] done: 36 answered
+[success] Total time: 3092 s (0:51:32.0), completed Dec 20, 2026, 3:38:38 PM
+done: hybs12

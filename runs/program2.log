@@ -1,0 +1,18 @@
+start: prog6 at 9345fad loop: program — one line an item, its numbers and its answer read from the code with comments left out (loop39p: a program on one line had its loop and answer inside a comment)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-prog6.jsonl /Users/sergiy/work/my/okay-orchestra/runs/prog6-out.jsonl 6
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_df6bb16e/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/6] trace-L1-s7-1: 1 (answered, 110 tokens, 33 s)
+[error] [2/6] trace-L2-s7-1: 3 (answered, 110 tokens, 9 s)
+[error] [3/6] trace-L3-s7-1: 4 (answered, 110 tokens, 10 s)
+[error] [4/6] loops-L1-s7-1: 45 (answered, 151 tokens, 29 s)
+[error] [5/6] loops-L2-s7-1: 36 (answered, 135 tokens, 14 s)

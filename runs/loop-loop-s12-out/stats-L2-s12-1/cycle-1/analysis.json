@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"33","reads":["h1","model-check (weaker than an exact check): The 11 values from the model fields are: 45, 29, 28, 87, 72, 29, 16, 30, 42, 33, 82. Sorted: 16, 28, 29, 29, 30, 33, 42, 45, 72, 82, 87. The median of 11 values is the 6th value, which is 33. The claim states the answer is 33, which matches."]}

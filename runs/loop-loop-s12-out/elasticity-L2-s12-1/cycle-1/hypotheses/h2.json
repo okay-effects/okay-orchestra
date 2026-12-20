@@ -1,0 +1,1 @@
+{"id":"h2","about":["ask","facts[0].value","facts[1].value","facts[2].value","facts[3].value"],"claim":"the answer is 8%: Using simple percentage change: %ΔP = (18-20)/20 = -10%. %ΔQ = -2×(-10%) = 20%. New Q = 240. New R = 18×240 = 4320. Old R = 20×200 = 4000. %ΔR = (4320-4000)/4000 = 8%.","expects":"8%"}

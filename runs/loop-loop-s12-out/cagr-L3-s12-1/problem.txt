@@ -1,0 +1,1 @@
+A metric grows from 120 to 140.3800 over 4 years at a constant yearly rate. What is how many years it takes at this same yearly growth rate to DOUBLE? Answer with the number (2% tolerance).

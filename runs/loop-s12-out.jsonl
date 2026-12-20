@@ -1,0 +1,72 @@
+{"id":"trace-L1-s12-1","answer":"","tokens":229,"planner":0,"executors":229,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Inconsistent] python: does not parse: unexpected :"}
+{"id":"trace-L2-s12-1","answer":"","tokens":736,"planner":0,"executors":736,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Inconsistent] python: does not parse: unexpected :"}
+{"id":"trace-L3-s12-1","answer":"","tokens":1866,"planner":0,"executors":1866,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Inconsistent] python: the program never sets `answer`"}
+{"id":"loops-L1-s12-1","answer":"","tokens":530,"planner":0,"executors":530,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 18, the prose never state"}
+{"id":"loops-L2-s12-1","answer":"","tokens":491,"planner":0,"executors":491,"nodes":1,"ending":"answered"}
+{"id":"loops-L3-s12-1","answer":"","tokens":452,"planner":0,"executors":452,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 25, the prose never state"}
+{"id":"probing-L1-s12-1","answer":"2","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"probing-L2-s12-1","answer":"6","tokens":99,"planner":0,"executors":99,"nodes":1,"ending":"answered"}
+{"id":"probing-L3-s12-1","answer":"4","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s12-1","answer":"39.0651085","tokens":198,"planner":0,"executors":198,"nodes":1,"ending":"answered"}
+{"id":"resistors-L2-s12-1","answer":"7.96231044","tokens":228,"planner":0,"executors":228,"nodes":1,"ending":"answered"}
+{"id":"resistors-L3-s12-1","answer":"30.2881394","tokens":258,"planner":0,"executors":258,"nodes":1,"ending":"answered"}
+{"id":"beam-L1-s12-1","answer":"7.44047619","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
+{"id":"beam-L2-s12-1","answer":"2.20458554","tokens":107,"planner":0,"executors":107,"nodes":1,"ending":"answered"}
+{"id":"beam-L3-s12-1","answer":"0.205993652","tokens":111,"planner":0,"executors":111,"nodes":1,"ending":"answered"}
+{"id":"amat-L1-s12-1","answer":"9","tokens":87,"planner":0,"executors":87,"nodes":1,"ending":"answered"}
+{"id":"amat-L2-s12-1","answer":"4.4","tokens":102,"planner":0,"executors":102,"nodes":1,"ending":"answered"}
+{"id":"amat-L3-s12-1","answer":"2.16","tokens":104,"planner":0,"executors":104,"nodes":1,"ending":"answered"}
+{"id":"subnet-L1-s12-1","answer":"10.29.167.255","tokens":55,"planner":0,"executors":55,"nodes":1,"ending":"answered"}
+{"id":"subnet-L2-s12-1","answer":"10.211.243.255","tokens":55,"planner":0,"executors":55,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s12-1","answer":"10.10.41.255","tokens":54,"planner":0,"executors":54,"nodes":1,"ending":"answered"}
+{"id":"projectile-L1-s12-1","answer":"23.8914373","tokens":78,"planner":0,"executors":78,"nodes":1,"ending":"answered"}
+{"id":"projectile-L2-s12-1","answer":"25.9276249","tokens":79,"planner":0,"executors":79,"nodes":1,"ending":"answered"}
+{"id":"projectile-L3-s12-1","answer":"30.9712338","tokens":82,"planner":0,"executors":82,"nodes":1,"ending":"answered"}
+{"id":"stoich-L1-s12-1","answer":"4.504032","tokens":173,"planner":0,"executors":173,"nodes":1,"ending":"answered"}
+{"id":"stoich-L2-s12-1","answer":"9.727136","tokens":170,"planner":0,"executors":170,"nodes":1,"ending":"answered"}
+{"id":"stoich-L3-s12-1","answer":"19.454273","tokens":172,"planner":0,"executors":172,"nodes":1,"ending":"answered"}
+{"id":"genetics-L1-s12-1","answer":"0.322998046875","tokens":94,"planner":0,"executors":94,"nodes":1,"ending":"answered"}
+{"id":"genetics-L2-s12-1","answer":"0.311462402344","tokens":94,"planner":0,"executors":94,"nodes":1,"ending":"answered"}
+{"id":"genetics-L3-s12-1","answer":"0.264959335327","tokens":94,"planner":0,"executors":94,"nodes":1,"ending":"answered"}
+{"id":"modular-L1-s12-1","answer":"14","tokens":57,"planner":0,"executors":57,"nodes":1,"ending":"answered"}
+{"id":"modular-L2-s12-1","answer":"4","tokens":59,"planner":0,"executors":59,"nodes":1,"ending":"answered"}
+{"id":"modular-L3-s12-1","answer":"16","tokens":61,"planner":0,"executors":61,"nodes":1,"ending":"answered"}
+{"id":"counting-L1-s12-1","answer":"383","tokens":158,"planner":0,"executors":158,"nodes":1,"ending":"answered"}
+{"id":"counting-L2-s12-1","answer":"2402","tokens":163,"planner":0,"executors":163,"nodes":1,"ending":"answered"}
+{"id":"counting-L3-s12-1","answer":"30536","tokens":164,"planner":0,"executors":164,"nodes":1,"ending":"answered"}
+{"id":"assignment-L1-s12-1","answer":"pilot","tokens":121,"planner":0,"executors":121,"nodes":1,"ending":"answered"}
+{"id":"assignment-L2-s12-1","answer":"pilot","tokens":193,"planner":0,"executors":193,"nodes":1,"ending":"answered"}
+{"id":"assignment-L3-s12-1","answer":"poet","tokens":226,"planner":0,"executors":226,"nodes":1,"ending":"answered"}
+{"id":"breakeven-L1-s12-1","answer":"2000","tokens":497,"planner":0,"executors":497,"nodes":1,"ending":"answered"}
+{"id":"breakeven-L2-s12-1","answer":"532","tokens":1289,"planner":0,"executors":1289,"nodes":1,"ending":"answered"}
+{"id":"breakeven-L3-s12-1","answer":"6050","tokens":683,"planner":0,"executors":683,"nodes":1,"ending":"answered"}
+{"id":"npv-L1-s12-1","answer":"","tokens":1933,"planner":0,"executors":1933,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 3, the model neither hold"}
+{"id":"npv-L2-s12-1","answer":"","tokens":508,"planner":0,"executors":508,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 1E+3, the model neither h"}
+{"id":"npv-L3-s12-1","answer":"-1496.14","tokens":307,"planner":0,"executors":307,"nodes":1,"ending":"answered"}
+{"id":"eoq-L1-s12-1","answer":"400","tokens":404,"planner":0,"executors":404,"nodes":1,"ending":"answered"}
+{"id":"eoq-L2-s12-1","answer":"600","tokens":671,"planner":0,"executors":671,"nodes":1,"ending":"answered"}
+{"id":"eoq-L3-s12-1","answer":"","tokens":627,"planner":0,"executors":627,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":669,"planner":0,"executors":669,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":654,"planner":0,"executors":654,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"","tokens":936,"planner":0,"executors":936,"nodes":1,"ending":"The refutation points out that the model's own data was incorrectly summed — rows were assigned to the wrong regions or "}
+{"id":"stats-L1-s12-1","answer":":[58.666666666666664]","tokens":530,"planner":0,"executors":530,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":643,"planner":0,"executors":643,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"","tokens":1281,"planner":0,"executors":1281,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"","tokens":604,"planner":0,"executors":604,"nodes":1,"ending":"answered"}
+{"id":"cagr-L2-s12-1","answer":"416.7","tokens":391,"planner":0,"executors":391,"nodes":1,"ending":"answered"}
+{"id":"cagr-L3-s12-1","answer":"","tokens":286,"planner":0,"executors":286,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'years' is not known; [Incomplete]"}
+{"id":"equilibrium-L1-s12-1","answer":"","tokens":311,"planner":0,"executors":311,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 136, the model neither ho"}
+{"id":"equilibrium-L2-s12-1","answer":"","tokens":389,"planner":0,"executors":389,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold"}
+{"id":"equilibrium-L3-s12-1","answer":"90.33","tokens":755,"planner":0,"executors":755,"nodes":1,"ending":"answered"}
+{"id":"realrate-L1-s12-1","answer":"","tokens":190,"planner":0,"executors":190,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'today's money' is not known"}
+{"id":"realrate-L2-s12-1","answer":"5151.7","tokens":161,"planner":0,"executors":161,"nodes":1,"ending":"answered"}
+{"id":"realrate-L3-s12-1","answer":"1029.51","tokens":232,"planner":0,"executors":232,"nodes":1,"ending":"answered"}
+{"id":"elasticity-L1-s12-1","answer":"","tokens":793,"planner":0,"executors":793,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"elasticity-L2-s12-1","answer":"8.95%","tokens":1506,"planner":0,"executors":1506,"nodes":1,"ending":"answered"}
+{"id":"elasticity-L3-s12-1","answer":"","tokens":633,"planner":0,"executors":633,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":353,"planner":0,"executors":353,"nodes":1,"ending":"answered"}
+{"id":"speed-L2-s12-1","answer":"133.33","tokens":480,"planner":0,"executors":480,"nodes":1,"ending":"answered"}
+{"id":"speed-L3-s12-1","answer":"175","tokens":360,"planner":0,"executors":360,"nodes":1,"ending":"answered"}
+{"id":"pressure-L1-s12-1","answer":"","tokens":286,"planner":0,"executors":286,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '4 cm2' is not a number "}
+{"id":"pressure-L2-s12-1","answer":"","tokens":286,"planner":0,"executors":286,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '4 cm2' is not a number "}
+{"id":"pressure-L3-s12-1","answer":"","tokens":253,"planner":0,"executors":253,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '6 cm2' is not a number "}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value","facts[1].value","facts[2].value"],"claim":"the answer is 90.33: With a per-unit tax of 5, buyers pay P+5 while sellers receive P. Substitute into demand: Q = 135 - 1(P+5) = 130 - P. Set equal to supply: 130 - P = 11 + 2P → 119 = 3P → P = 39.67. Equilibrium quantity Q = 11 + 2(39.67) = 90.33.","expects":"90.33"}

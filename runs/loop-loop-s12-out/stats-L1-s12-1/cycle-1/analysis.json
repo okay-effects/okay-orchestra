@@ -1,0 +1,1 @@
+{"analysis":"answer","value":":[58.666666666666664]","reads":["h1","model-check (weaker than an exact check): The nine values from the model are 92, 10, 76, 49, 95, 36, 47, 76, 47. Sum = 92+10+76+49+95+36+47+76+47 = 528. Mean = 528/9 = 58.666666666666664. The claim's arithmetic and final answer match the model fields exactly."]}

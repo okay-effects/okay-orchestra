@@ -1,0 +1,1 @@
+{"class":"program","python":["count = 0","for i in range(0, 16):","    for j in range(i, 16):","        if (i + j) % 4 == 2:","            count += 1","answer = count"],"ask":{"what":"How many times is the statement count += 1 executed?","kind":{"t":"Count"}},"unused":[]}

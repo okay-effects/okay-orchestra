@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"chef","evidence":["model-check (weaker than an exact check): The claim states that facts[3].holds is false and facts[15].holds is true, which matches the model fields exactly. The reasoning that Eli holds the job of chef based on the true fact is consistent with the model's data."]}

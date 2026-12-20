@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"416.7","reads":["h1","model-check (weaker than an exact check): The model provides two decimal facts: facts[0].value = 800 (initial) and facts[1].value = 1216.7 (final). The question asks for the total absolute increase. The computation 1216.7 - 800 = 416.7 is arithmetically correct and matches the claim."]}

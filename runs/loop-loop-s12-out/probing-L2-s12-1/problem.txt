@@ -1,0 +1,1 @@
+A hash table of size 17 with open addressing and linear probing (step +1, wrap around), h(key) = key mod 17. Keys inserted in order: 187, 387, 561, 68, 17, 66, 494, 246, 405, 630, 633. At which index does the LAST key land? Answer with the index (from 0) only.

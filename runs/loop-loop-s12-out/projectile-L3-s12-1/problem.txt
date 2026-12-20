@@ -1,0 +1,1 @@
+A ball is thrown at 15 m/s at 30 degrees above the horizontal from a height of 10 m. Ignore air resistance, g = 9.81 m/s^2. What is the horizontal distance travelled until it hits the ground, in m? Answer with the number (2% tolerance).

@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"months\",\"value\":3},{\"at\":\"ask.kind.unit\",\"value\":\"today's money\"}],\"append\":[],\"remove\":[]}","errors":["[Typed] ask.kind.unit: unit 'today's money' is not known"],"analysis":"Analysis: 1 quantity(ies) have the wrong dimension: likely a unit left out or a wrong field; write the unit the task gives."}

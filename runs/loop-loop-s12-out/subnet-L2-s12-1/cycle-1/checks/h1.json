@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"10.211.243.255","evidence":["mask 255.255.252.0, network 10.211.240.0, broadcast 10.211.243.255, 1022 usable host(s)"]}

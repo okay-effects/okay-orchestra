@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"10.10.41.255","reads":["h1","mask 255.255.255.192, network 10.10.41.192, broadcast 10.10.41.255, 62 usable host(s)"]}

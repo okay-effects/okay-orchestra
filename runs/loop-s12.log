@@ -1,0 +1,141 @@
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 39 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E029] Pattern Match Exhaustivity Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/ModelGrammar.scala:99:22 
+[warn] 99 |  def of(ty: Ty): G = ty match
+[warn]    |                      ^^
+[warn]    |match may not be exhaustive.
+[warn]    |
+[warn]    |It would fail on pattern case: Frac, Pct, Ip, Cidr, Date, weft.graph.loop.Ty.Qty(_)
+[warn]    |
+[warn]    | longer explanation available when compiling with `-explain`
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Folds.scala:5:13 
+[warn] 5 |import Json.{obj, str}
+[warn]   |             ^^^
+[warn]   |             unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Model.scala:3:33 
+[warn] 3 |import okay.calc.{Dim, Quantity, Units}
+[warn]   |                                 ^^^^^
+[warn]   |                                 unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:160:8 
+[warn] 160 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Typed.scala:3:63 
+[warn] 3 |import scala.compiletime.{constValue, erasedValue, summonFrom, summonInline}
+[warn]   |                                                               ^^^^^^^^^^^^
+[warn]   |                                                             unused import
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:58:35 
+[warn] 58 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:176:21 
+[warn] 176 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:185:77 
+[warn] 185 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:234:44 
+[warn] 234 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:403:33 
+[warn] 403 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/Solve.scala:409:18 
+[warn] 409 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 12 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-s12.jsonl /Users/sergiy/work/my/okay-orchestra/runs/loop-s12-out.jsonl 72
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_c60bb408/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/72] trace-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Inconsistent] python: does not parse: unexpected :, 229 tokens, 87 s)
+[error] [2/72] trace-L2-s12-1:  (the model of the task could not be made valid in 3 tries: [Inconsistent] python: does not parse: unexpected :, 736 tokens, 151 s)
+[error] [3/72] trace-L3-s12-1:  (the model of the task could not be made valid in 3 tries: [Inconsistent] python: the program never sets `answer`, 1866 tokens, 294 s)
+[error] [4/72] loops-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 18, the prose never state, 530 tokens, 186 s)
+[error] [5/72] loops-L2-s12-1:  (answered, 491 tokens, 211 s)
+[error] [6/72] loops-L3-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] python: the model holds 25, the prose never state, 452 tokens, 137 s)
+[error] [7/72] probing-L1-s12-1: 2 (answered, 95 tokens, 15 s)
+[error] [8/72] probing-L2-s12-1: 6 (answered, 99 tokens, 12 s)
+[error] [9/72] probing-L3-s12-1: 4 (answered, 114 tokens, 20 s)
+[error] [10/72] resistors-L1-s12-1: 39.0651085 (answered, 198 tokens, 37 s)
+[error] [11/72] resistors-L2-s12-1: 7.96231044 (answered, 228 tokens, 39 s)
+[error] [12/72] resistors-L3-s12-1: 30.2881394 (answered, 258 tokens, 40 s)
+[error] [13/72] beam-L1-s12-1: 7.44047619 (answered, 111 tokens, 19 s)
+[error] [14/72] beam-L2-s12-1: 2.20458554 (answered, 107 tokens, 29 s)
+[error] [15/72] beam-L3-s12-1: 0.205993652 (answered, 111 tokens, 21 s)
+[error] [16/72] amat-L1-s12-1: 9 (answered, 87 tokens, 11 s)
+[error] [17/72] amat-L2-s12-1: 4.4 (answered, 102 tokens, 13 s)
+[error] [18/72] amat-L3-s12-1: 2.16 (answered, 104 tokens, 13 s)
+[error] [19/72] subnet-L1-s12-1: 10.29.167.255 (answered, 55 tokens, 7 s)
+[error] [20/72] subnet-L2-s12-1: 10.211.243.255 (answered, 55 tokens, 7 s)
+[error] [21/72] subnet-L3-s12-1: 10.10.41.255 (answered, 54 tokens, 7 s)
+[error] [22/72] projectile-L1-s12-1: 23.8914373 (answered, 78 tokens, 12 s)
+[error] [23/72] projectile-L2-s12-1: 25.9276249 (answered, 79 tokens, 10 s)
+[error] [24/72] projectile-L3-s12-1: 30.9712338 (answered, 82 tokens, 10 s)
+[error] [25/72] stoich-L1-s12-1: 4.504032 (answered, 173 tokens, 20 s)
+[error] [26/72] stoich-L2-s12-1: 9.727136 (answered, 170 tokens, 19 s)
+[error] [27/72] stoich-L3-s12-1: 19.454273 (answered, 172 tokens, 17 s)
+[error] [28/72] genetics-L1-s12-1: 0.322998046875 (answered, 94 tokens, 13 s)
+[error] [29/72] genetics-L2-s12-1: 0.311462402344 (answered, 94 tokens, 16 s)
+[error] [30/72] genetics-L3-s12-1: 0.264959335327 (answered, 94 tokens, 10 s)
+[error] [31/72] modular-L1-s12-1: 14 (answered, 57 tokens, 7 s)
+[error] [32/72] modular-L2-s12-1: 4 (answered, 59 tokens, 9 s)
+[error] [33/72] modular-L3-s12-1: 16 (answered, 61 tokens, 13 s)
+[error] [34/72] counting-L1-s12-1: 383 (answered, 158 tokens, 32 s)
+[error] [35/72] counting-L2-s12-1: 2402 (answered, 163 tokens, 31 s)
+[error] [36/72] counting-L3-s12-1: 30536 (answered, 164 tokens, 30 s)
+[error] [37/72] assignment-L1-s12-1: pilot (answered, 121 tokens, 14 s)
+[error] [38/72] assignment-L2-s12-1: pilot (answered, 193 tokens, 21 s)
+[error] [39/72] assignment-L3-s12-1: poet (answered, 226 tokens, 30 s)
+[error] [40/72] breakeven-L1-s12-1: 2000 (answered, 497 tokens, 101 s)
+[error] [41/72] breakeven-L2-s12-1: 532 (answered, 1289 tokens, 210 s)
+[error] [42/72] breakeven-L3-s12-1: 6050 (answered, 683 tokens, 124 s)
+[error] [43/72] npv-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 3, the model neither hold, 1933 tokens, 160 s)
+[error] [44/72] npv-L2-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 1E+3, the model neither h, 508 tokens, 44 s)
+[error] [45/72] npv-L3-s12-1: -1496.14 (answered, 307 tokens, 46 s)
+[error] [46/72] eoq-L1-s12-1: 400 (answered, 404 tokens, 24 s)
+[error] [47/72] eoq-L2-s12-1: 600 (answered, 671 tokens, 58 s)
+[error] [48/72] eoq-L3-s12-1:  (answered, 627 tokens, 59 s)
+[error] [49/72] groupby-L1-s12-1: South (answered, 669 tokens, 47 s)
+[error] [50/72] groupby-L2-s12-1: North (answered, 654 tokens, 47 s)
+[error] [51/72] groupby-L3-s12-1:  (The refutation points out that the model's own data was incorrectly summed — rows were assigned to the wrong regions or , 936 tokens, 79 s)
+[error] [52/72] stats-L1-s12-1: :[58.666666666666664] (answered, 530 tokens, 35 s)
+[error] [53/72] stats-L2-s12-1: 33 (answered, 643 tokens, 49 s)
+[error] [54/72] stats-L3-s12-1:  (answered, 1281 tokens, 79 s)
+[error] [55/72] cagr-L1-s12-1:  (answered, 604 tokens, 51 s)
+[error] [56/72] cagr-L2-s12-1: 416.7 (answered, 391 tokens, 33 s)
+[error] [57/72] cagr-L3-s12-1:  (the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'years' is not known; [Incomplete], 286 tokens, 33 s)
+[error] [58/72] equilibrium-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 136, the model neither ho, 311 tokens, 28 s)
+[error] [59/72] equilibrium-L2-s12-1:  (the model of the task could not be made valid in 3 tries: [Incomplete] prose: the prose states 2, the model neither hold, 389 tokens, 37 s)
+[error] [60/72] equilibrium-L3-s12-1: 90.33 (answered, 755 tokens, 61 s)
+[error] [61/72] realrate-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'today's money' is not known, 190 tokens, 22 s)
+[error] [62/72] realrate-L2-s12-1: 5151.7 (answered, 161 tokens, 15 s)
+[error] [63/72] realrate-L3-s12-1: 1029.51 (answered, 232 tokens, 23 s)
+[error] [64/72] elasticity-L1-s12-1:  (no hypothesis could be made, 793 tokens, 51 s)
+[error] [65/72] elasticity-L2-s12-1: 8.95% (answered, 1506 tokens, 97 s)
+[error] [66/72] elasticity-L3-s12-1:  (answered, 633 tokens, 47 s)
+[error] [67/72] speed-L1-s12-1: 37.5 (answered, 353 tokens, 29 s)
+[error] [68/72] speed-L2-s12-1: 133.33 (answered, 480 tokens, 34 s)
+[error] [69/72] speed-L3-s12-1: 175 (answered, 360 tokens, 30 s)
+[error] [70/72] pressure-L1-s12-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '4 cm2' is not a number , 286 tokens, 23 s)
+[error] [71/72] pressure-L2-s12-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '4 cm2' is not a number , 286 tokens, 23 s)
+[error] [72/72] pressure-L3-s12-1:  (the model of the task could not be made valid in 3 tries: [Unreadable] patch: facts[1].value.v: '6 cm2' is not a number , 253 tokens, 19 s)
+[success] Total time: 3496 s (0:58:16.0), completed Dec 20, 2026, 2:46:35 PM
+done: loop-s12
