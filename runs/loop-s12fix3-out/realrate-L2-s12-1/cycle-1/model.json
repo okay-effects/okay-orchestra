@@ -1,0 +1,1 @@
+{"class":"loan","principal":"5000","rates":[{"fromMonth":1,"annualRate":0.09}],"monthlyPayment":"0","oneOffs":[],"months":4,"ask":{"what":"What is the deposit worth after 4 years in purchasing power of today's money?","kind":{"t":"Typed","ty":"Dec"}},"unused":[]}

@@ -430,3 +430,8 @@ misreading that passes validation: spec 12's open question, seen. Two guards (ok
 the reason is the answer's tolerance/format. Rerun of the three: s12fix3.
 Also seen: units the validator does not know ("years", "today's money", "cm2") refuse right models of business/data/engineering
 tasks; the classes for npv, real rate, elasticity, cagr, groupby/stats are the next to add.
+
+s12fix3 (okay-weft 18bbf4c): npv-L3 ">1465", realrate-L2 "Cannot be determined from the model", realrate-L3 unreadable (unit "today's money" unknown).
+None is a proved answer any more — all three are model-check or refused, so the hybrid sends them to the agentic fallback instead of
+accepting a wrong number as proved. What the fallback gets on them is the next measurement (the right fix is classes for npv and the
+real rate, which would answer them exactly).

@@ -1,0 +1,1 @@
+{"text":"{\"put\":[{\"at\":\"python[0]\",\"value\":\"answer = 0\"},{\"at\":\"python[4]\",\"value\":\"    answer += 1\"}],\"append\":[],\"remove\":[]}","errors":["[Inconsistent] python: does not parse: expected an indented block"],"analysis":"Analysis: 1 part(s) contradict each other (python): check the names the parts refer to and the ranges."}

@@ -3,3 +3,4 @@
 {"id":"trace-L3-s7-1","answer":"4","tokens":110,"planner":0,"executors":110,"nodes":1,"ending":"answered"}
 {"id":"loops-L1-s7-1","answer":"45","tokens":151,"planner":0,"executors":151,"nodes":1,"ending":"answered"}
 {"id":"loops-L2-s7-1","answer":"36","tokens":135,"planner":0,"executors":135,"nodes":1,"ending":"answered"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":151,"planner":0,"executors":151,"nodes":1,"ending":"answered"}

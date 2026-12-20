@@ -1,0 +1,3 @@
+{"id":"npv-L3-s12-1","answer":">1465","tokens":916,"planner":0,"executors":916,"nodes":1,"ending":"answered"}
+{"id":"realrate-L2-s12-1","answer":"Cannot be determined from the model","tokens":556,"planner":0,"executors":556,"nodes":1,"ending":"answered"}
+{"id":"realrate-L3-s12-1","answer":"","tokens":329,"planner":0,"executors":329,"nodes":1,"ending":"the model of the task could not be made valid in 3 tries: [Typed] ask.kind.unit: unit 'today's money' is not known; [Inc"}

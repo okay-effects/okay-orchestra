@@ -1,0 +1,11 @@
+{"id":"trace-L1-s7-1","answer":"1","tokens":110,"planner":0,"executors":110,"nodes":1,"ending":"answered"}
+{"id":"trace-L2-s7-1","answer":"3","tokens":109,"planner":0,"executors":109,"nodes":1,"ending":"answered"}
+{"id":"trace-L3-s7-1","answer":"4","tokens":110,"planner":0,"executors":110,"nodes":1,"ending":"answered"}
+{"id":"loops-L1-s7-1","answer":"45","tokens":151,"planner":0,"executors":151,"nodes":1,"ending":"answered"}
+{"id":"loops-L2-s7-1","answer":"36","tokens":135,"planner":0,"executors":135,"nodes":1,"ending":"answered"}
+{"id":"loops-L3-s7-1","answer":"108","tokens":151,"planner":0,"executors":151,"nodes":1,"ending":"answered"}
+{"id":"probing-L1-s7-1","answer":"8","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"probing-L2-s7-1","answer":"5","tokens":106,"planner":0,"executors":106,"nodes":1,"ending":"answered"}
+{"id":"probing-L3-s7-1","answer":"8","tokens":114,"planner":0,"executors":114,"nodes":1,"ending":"answered"}
+{"id":"resistors-L1-s7-1","answer":"6.51737968","tokens":204,"planner":0,"executors":204,"nodes":1,"ending":"answered"}
+{"id":"resistors-L2-s7-1","answer":"18.2053323","tokens":226,"planner":0,"executors":226,"nodes":1,"ending":"answered"}
