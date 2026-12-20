@@ -125,3 +125,27 @@ start: loop at 0dc7ab2 Workshop: weft workshop gc — models of promoted version
 [error] [69/72] speed-L3-s14-1: 750 (answered, 370 tokens, 54 s)
 [error] [70/72] pressure-L1-s14-1: 300 (answered, 391 tokens, 69 s)
 [error] [71/72] pressure-L2-s14-1: 2400 (answered, 336 tokens, 24 s)
+[error] [72/72] pressure-L3-s14-1: 2400 (answered, 344 tokens, 21 s)
+[success] Total time: 1881 s (0:31:21.0), completed Dec 20, 2026, 9:47:56 PM
+done: s14 loop
+start: agentic at da1ca2d spec: the Workshop on the gateway's /mcp, checked live
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] compiling 2 Scala sources to /Users/sergiy/work/my/okay-weft-bench/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-bench/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] one warning found
+[info] done compiling
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-s14sub.jsonl /Users/sergiy/work/my/okay-orchestra/runs/s14-agentic-out.jsonl 24
+[error] [fork] mlx-community/Qwen3.5-4B-MLX-4bit on http://127.0.0.1:59613
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_8c6b1ab3/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release

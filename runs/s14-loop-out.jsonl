@@ -69,3 +69,4 @@
 {"id":"speed-L3-s14-1","answer":"750","tokens":370,"planner":0,"executors":370,"nodes":1,"ending":"answered"}
 {"id":"pressure-L1-s14-1","answer":"300","tokens":391,"planner":0,"executors":391,"nodes":1,"ending":"answered"}
 {"id":"pressure-L2-s14-1","answer":"2400","tokens":336,"planner":0,"executors":336,"nodes":1,"ending":"answered"}
+{"id":"pressure-L3-s14-1","answer":"2400","tokens":344,"planner":0,"executors":344,"nodes":1,"ending":"answered"}

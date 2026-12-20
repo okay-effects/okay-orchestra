@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 2400: Pressure = Force / Area. Force = 1440 N, Area = 6 cm² = 6 × 10⁻⁴ m². Pressure = 1440 / (6 × 10⁻⁴) = 2,400,000 Pa = 2400 kPa.","expects":"2400"}

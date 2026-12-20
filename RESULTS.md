@@ -496,3 +496,6 @@ Loop alone **70/72** (s12 at 18bbf4c: 47/72), 145 tokens a right task. Hybrid (t
 prove) **70/72**, **303 tokens a task** (67/72, 553 before). The three tasks the loop had "proved" wrongly (npv-L3, realrate-L2/L3) are
 exact now. Two wrong: amat-L1-s12-1 (agentic "8.9"; the loop's memory-hierarchy class did not prove it) and groupby-L3-s12-1 (agentic,
 3662 tokens).
+
+amat3 (okay-weft 3d181e9, memory field renamed memoryTime): amat-L1/L2/L3 answered 9 / 4.4 / 2.16 by the exact class, 89–105 tokens each
+(amat-L1 first, 533 s waiting on a busy gateway). amat-L1's key is 9.0: right. s12 hybrid is 71/72 with it (groupby-L3 the one wrong).
