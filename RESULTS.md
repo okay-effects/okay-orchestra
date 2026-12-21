@@ -553,11 +553,20 @@ Seed 14 was seen by neither line (the loop was built on s12 and checked on s13, 
 s12 hybrid is **72/72** (loop alone 71/72 by the model: every task but the ones the agentic fallback takes; recount needed on the
 whole set). The last task waited 1613 s on a busy gateway (the answer itself 295 tokens).
 
-### s14, the loop's four refusals again (2026-12-21, partial: the runs were still going)
+### s14, the loop's four refusals again (2026-12-21, final)
 
-- The loop on main (e2e0967, with the memory-hierarchy fix d3d8057): **amat-L1 is right now (6, 90 tokens)** - the 2026-12-20
-  refusal was the writer reading the field `memory` as a size ('0 GB'), fixed by naming it `memoryTime`. The other three were
-  still running (the gateway had 7 generations queued; one task took 1059 s of waiting for 90 tokens of work).
-- `agentic` on the refused tasks, its coder the same Qwen4 (the 4B did not fit in memory beside it): **amat-L1 6.000 right (451
-  tokens), groupby-L2 West right (648 tokens)**; counting-L2 still running. With groupby-L3 (478, right, 3524 s) the hybrid
-  (loop, then `agentic` for what it refuses) would be 71/72 so far on seed 14 with no wrong answer from the loop.
+| the four tasks the loop refused | loop on main (e2e0967, after the fixes of the day) | `agentic` (coder = the same Qwen4) |
+|---|---|---|
+| amat-L1 | 6, right, 90 tokens | 6.000, right, 451 tokens |
+| counting-L2 | 5023, right, 161 tokens | 5023, right, 5139 tokens (6103 s) |
+| groupby-L2 | West, right, 249 tokens | West, right, 648 tokens |
+| groupby-L3 | 478, right, 296 tokens | 478, right, 20906 tokens (3524 s) |
+
+- **The loop now answers all four right (4/4), at 90-296 tokens each**: amat-L1 by the memory-hierarchy fix (the writer read the field
+  `memory` as a size, '0 GB'; it is `memoryTime` now), groupby-L2/L3 by the table classes (a table answers: an aggregate, the
+  group with the largest total, e2e0967). With these the loop on seed 14 is 72/72 with no wrong answer - but note that the fixes
+  were made after seeing these four failures, so 68/72 (before) is the honest held-out number and 72/72 is a regression check
+  of the fixes, not a new held-out result. Seed 15 would be the next held-out test.
+- `agentic` with Qwen4 as its own coder (no second model) also gets all three it was given, at 1.5-30 times the tokens and
+  45-100 minutes a task on a loaded machine (the times include waiting: the gateway had 7 generations queued, 17 GB in the
+  memory compressor).

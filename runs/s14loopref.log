@@ -51,3 +51,8 @@ start: loop again at e2e0967 loop: a table answers — an aggregate of a numeric
 [error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
 [error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 [error] [1/4] amat-L1-s14-1: 6 (answered, 90 tokens, 1059 s)
+[error] [2/4] counting-L2-s14-1: 5023 (answered, 161 tokens, 3306 s)
+[error] [3/4] groupby-L2-s14-1: West (answered, 249 tokens, 449 s)
+[error] [4/4] groupby-L3-s14-1: 478 (answered, 296 tokens, 282 s)
+[success] Total time: 5102 s (01:25:02.0), completed Dec 21, 2026, 3:03:04 PM
+done: s14loopref

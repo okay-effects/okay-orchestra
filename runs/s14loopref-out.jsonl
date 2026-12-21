@@ -1,1 +1,4 @@
 {"id":"amat-L1-s14-1","answer":"6","tokens":90,"planner":0,"executors":90,"nodes":1,"ending":"answered"}
+{"id":"counting-L2-s14-1","answer":"5023","tokens":161,"planner":0,"executors":161,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s14-1","answer":"West","tokens":249,"planner":0,"executors":249,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s14-1","answer":"478","tokens":296,"planner":0,"executors":296,"nodes":1,"ending":"answered"}
