@@ -149,3 +149,30 @@ start: agentic at da1ca2d spec: the Workshop on the gateway's /mcp, checked live
 [error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-bench/target/bg-jobs/sbt_8c6b1ab3/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
 [error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
 [error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [3/24] probing-L3-s14-1: 9 (answered, think>verify>compute>compute, 4488 tokens, 682 s)
+[error] [1/24] trace-L3-s14-1: 4452 (answered, think>compute>verify, 2591 tokens, 743 s)
+[error] [4/24] resistors-L3-s14-1: 83.5714 (answered, think>compute>verify, 3091 tokens, 452 s)
+[error] [6/24] amat-L3-s14-1: 2.200 (answered, think>verify>compute, 3015 tokens, 644 s)
+[error] [5/24] beam-L3-s14-1: 6.592 (answered, think>compute>compute>verify, 6530 tokens, 1263 s)
+[error] [2/24] loops-L3-s14-1: 78 (out of steps, think>compute>verify>compute>think>verify>think>compute, 11128 tokens, 2606 s)
+[error] [8/24] projectile-L3-s14-1: 42.51 (answered, think>compute>verify>compute>compute>compute, 11936 tokens, 1167 s)
+[error] [10/24] genetics-L3-s14-1: 0.1030 (answered, think>compute>verify, 1897 tokens, 366 s)
+[error] [11/24] modular-L3-s14-1: 1 (answered, think>compute>verify, 1140 tokens, 256 s)
+[error] [9/24] stoich-L3-s14-1: 6.079460269865067 (out of steps, think>compute>verify>compute>verify>think>compute>verify, 10605 tokens, 1215 s)
+[error] [13/24] assignment-L3-s14-1: judge (answered, think, 585 tokens, 152 s)
+[error] [7/24] subnet-L3-s14-1: 0.0.0.0 (out of steps, think>think>compute>compute>think>compute>compute>compute, 13459 tokens, 3333 s)
+[error] [14/24] breakeven-L3-s14-1: 1328.125 (answered, think>think>think>compute>compute>compute>compute, 9181 tokens, 1815 s)
+[error] [15/24] npv-L3-s14-1: 747.6017 (answered, think>compute>verify, 4117 tokens, 1143 s)
+[error] [16/24] eoq-L3-s14-1: 300 (answered, think>think>think>compute>verify>compute, 2479 tokens, 1021 s)
+[error] [18/24] stats-L3-s14-1: 24.0974 (answered, think>compute>verify, 2533 tokens, 590 s)
+[error] [19/24] cagr-L3-s14-1: 17.6748 (answered, think>compute>verify>compute, 1911 tokens, 457 s)
+[error] [12/24] counting-L3-s14-1: 20316 (out of steps, think>compute>verify>compute>compute>think, 27327 tokens, 4294 s)
+[error] [20/24] equilibrium-L3-s14-1: 141 (out of steps, think>compute>verify>compute>compute>compute>compute>compute, 4640 tokens, 541 s)
+[error] [21/24] realrate-L3-s14-1: 6636.15 (answered, think>compute>verify, 1781 tokens, 419 s)
+[error] [23/24] speed-L3-s14-1: 750 (answered, think>compute, 225 tokens, 47 s)
+[error] [24/24] pressure-L3-s14-1: 2400 (answered, think>compute, 400 tokens, 98 s)
+[error] [17/24] groupby-L3-s14-1: 478 (out of steps, think>compute>compute>compute>think>compute>think>verify, 20906 tokens, 3524 s)
+[error] [22/24] elasticity-L3-s14-1: 8 (out of steps, think>compute>compute>compute>compute>compute>compute>compute, 8700 tokens, 1478 s)
+[error] done: 24 answered
+[success] Total time: 9882 s (02:44:42.0), completed Dec 21, 2026, 12:32:40 AM
+done: s14 agentic

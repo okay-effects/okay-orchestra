@@ -525,3 +525,22 @@ tasks-gb12.jsonl).
   code only). The one refused in tq8, groupby-L3-s21, is a refusal, not a wrong answer.
 - The language grew to what the model writes: `key=t.get`, `defaultdict`, `Counter`, a change inside a comprehension or
   a function kept where the name lives, an unclosed bracket a parse error (it was an exception out of the parser).
+
+## s14 — the typed loop against `agentic` on a fresh seed (2026-12-20/21, Qwen4-35B + Qwen3.5-4B coder, gateway :8090)
+
+Seed 14 was seen by neither line (the loop was built on s12 and checked on s13, `agentic`'s fixes on the agentic7 failures).
+`tasks-s14.jsonl` (72, one per area and level, `--per 1`), `tasks-s14sub.jsonl` (the 24 L3 tasks); `runs/s14.sh`, `runs/s14.log`.
+
+| line | set | right | tokens a task | time |
+|---|---|---|---|---|
+| typed loop (okay-weft main) | all 72 | **68/72** | 149 | seconds to ~2 min a task |
+| typed loop | the 24 L3 | **23/24** | ~150 | |
+| `agentic` with the fixes (ORCH_PAR=3) | the 24 L3 | **22/24** | **6444** | up to 59 min a task (groupby-L3 3524 s) |
+
+- The loop is as right as `agentic` or better, on ~43 times fewer tokens, and takes minutes where `agentic` takes hours.
+  `agentic`'s two misses are runs "out of steps" (elasticity-L3 8 after 8700 tokens, a subnet-style answer 0.0.0.0): the
+  think/compute loop does not converge on them; the loop's miss on the L3 set is in `data`.
+- The loop's four misses over all 72: data 2 (L2, L3: the table reading, as in s12b), engineering 1 (L1), math 1 (L2).
+  The answers are in `runs/s14-loop-out.jsonl`; the per-task view of what failed is the next step (the checker prints only areas).
+- One seed, one run each: a 1-task difference on 24 is no ranking. What the numbers do say is the cost: the same accuracy
+  for ~2 orders of magnitude less compute, so `agentic` stays the fallback for tasks the loop refuses, not the main line.

@@ -1,0 +1,24 @@
+{"id":"probing-L3-s14-1","answer":"9","tokens":4488,"planner":0,"executors":4488,"nodes":4,"ending":"answered"}
+{"id":"trace-L3-s14-1","answer":"4452","tokens":2591,"planner":0,"executors":2591,"nodes":3,"ending":"answered"}
+{"id":"resistors-L3-s14-1","answer":"83.5714","tokens":3091,"planner":0,"executors":3091,"nodes":3,"ending":"answered"}
+{"id":"amat-L3-s14-1","answer":"2.200","tokens":3015,"planner":0,"executors":3015,"nodes":3,"ending":"answered"}
+{"id":"beam-L3-s14-1","answer":"6.592","tokens":6530,"planner":0,"executors":6530,"nodes":4,"ending":"answered"}
+{"id":"loops-L3-s14-1","answer":"78","tokens":11128,"planner":0,"executors":11128,"nodes":8,"ending":"out of steps"}
+{"id":"projectile-L3-s14-1","answer":"42.51","tokens":11936,"planner":0,"executors":11936,"nodes":6,"ending":"answered"}
+{"id":"genetics-L3-s14-1","answer":"0.1030","tokens":1897,"planner":0,"executors":1897,"nodes":3,"ending":"answered"}
+{"id":"modular-L3-s14-1","answer":"1","tokens":1140,"planner":0,"executors":1140,"nodes":3,"ending":"answered"}
+{"id":"stoich-L3-s14-1","answer":"6.079460269865067","tokens":10605,"planner":0,"executors":10605,"nodes":8,"ending":"out of steps"}
+{"id":"assignment-L3-s14-1","answer":"judge","tokens":585,"planner":0,"executors":585,"nodes":1,"ending":"answered"}
+{"id":"subnet-L3-s14-1","answer":"0.0.0.0","tokens":13459,"planner":0,"executors":13459,"nodes":8,"ending":"out of steps"}
+{"id":"breakeven-L3-s14-1","answer":"1328.125","tokens":9181,"planner":0,"executors":9181,"nodes":7,"ending":"answered"}
+{"id":"npv-L3-s14-1","answer":"747.6017","tokens":4117,"planner":0,"executors":4117,"nodes":3,"ending":"answered"}
+{"id":"eoq-L3-s14-1","answer":"300","tokens":2479,"planner":0,"executors":2479,"nodes":6,"ending":"answered"}
+{"id":"stats-L3-s14-1","answer":"24.0974","tokens":2533,"planner":0,"executors":2533,"nodes":3,"ending":"answered"}
+{"id":"cagr-L3-s14-1","answer":"17.6748","tokens":1911,"planner":0,"executors":1911,"nodes":4,"ending":"answered"}
+{"id":"counting-L3-s14-1","answer":"20316","tokens":27327,"planner":0,"executors":27327,"nodes":6,"ending":"out of steps"}
+{"id":"equilibrium-L3-s14-1","answer":"141","tokens":4640,"planner":0,"executors":4640,"nodes":8,"ending":"out of steps"}
+{"id":"realrate-L3-s14-1","answer":"6636.15","tokens":1781,"planner":0,"executors":1781,"nodes":3,"ending":"answered"}
+{"id":"speed-L3-s14-1","answer":"750","tokens":225,"planner":0,"executors":225,"nodes":2,"ending":"answered"}
+{"id":"pressure-L3-s14-1","answer":"2400","tokens":400,"planner":0,"executors":400,"nodes":2,"ending":"answered"}
+{"id":"groupby-L3-s14-1","answer":"478","tokens":20906,"planner":0,"executors":20906,"nodes":8,"ending":"out of steps"}
+{"id":"elasticity-L3-s14-1","answer":"8","tokens":8700,"planner":0,"executors":8700,"nodes":8,"ending":"out of steps"}
