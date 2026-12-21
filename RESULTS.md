@@ -570,3 +570,9 @@ whole set). The last task waited 1613 s on a busy gateway (the answer itself 295
 - `agentic` with Qwen4 as its own coder (no second model) also gets all three it was given, at 1.5-30 times the tokens and
   45-100 minutes a task on a loaded machine (the times include waiting: the gateway had 7 generations queued, 17 GB in the
   memory compressor).
+| tq9 | be89a84 | 20 | 11 | 1 | every hypothesis refuted → `again` before the diagnosis (not reached); s12-L3 misreading listed first, chosen, "proved" |
+| tq10 | 74dc499 | **21** | **12** | **0** | the choice of reading asked twice, the order reversed: a choice that follows the order is none |
+
+- tq10: every task of the set right, no refusal; `again` (§7) not needed by any task. The order check did not fire
+  either: the reversed asks agreed, and the reading chosen was right each time (in tq9 the same task's choice followed
+  the order). One run; the next measure is a second seed's groupby set, to see the choice hold.
