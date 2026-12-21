@@ -499,3 +499,29 @@ exact now. Two wrong: amat-L1-s12-1 (agentic "8.9"; the loop's memory-hierarchy 
 
 amat3 (okay-weft 3d181e9, memory field renamed memoryTime): amat-L1/L2/L3 answered 9 / 4.4 / 2.16 by the exact class, 89–105 tokens each
 (amat-L1 first, 533 s waiting on a busy gateway). amat-L1's key is 9.0: right. s12 hybrid is 71/72 with it (groupby-L3 the one wrong).
+
+## a table answered by queries — tq0 … tq8 (2026-12-21, Qwen4-35B, gateway :8090, beside other load)
+
+The class `table` had no solver: its answer was a free guess passed by a model check (s12b groupby-L3: the wrong group
+summed, "proved"). Now its hypotheses are QUERIES (okay-weft specs/loop.md §5.2): Prog programs over the rows, run
+exactly. Set: tasks-tq.jsonl, 21 = s12's groupby/stats + speed-L1, cagr-L1, loops-L2 + 12 new groupby (seeds 21–24,
+tasks-gb12.jsonl).
+
+| run | okay-weft | right /21 | new groupby /12 | wrong but "proved" | what changed, what the run showed |
+|---|---|---|---|---|---|
+| tq0 | 78ac5cc | — | 9 | 2 | before queries: a free answer, a model check |
+| tq1 | 6292bef | 8 | 0 | 0 | queries: every one failed — Prog had no `key=t.get`, no `defaultdict` |
+| tq2 | 6a1a146 | 15 | 7 | 1 | Prog grouping; queries still failed on rows by name and `;` |
+| tq4 | aae06d0 | 18 | 10 | 3 | Prog: a change inside a comprehension kept; rows as dicts too. All L3 misread, all "proved" |
+| tq5 | 1cfae60 | 19 | 10 | 0 | two readings, the words choose between them; a check recounted the rows and refuted a right 0 |
+| tq6 | 866c0d1 | 19 | 10 | 1 | the check sees code, not rows; it passed `max` over a dict's keys |
+| tq7 | 6986154 | 17 | 8 | 0 | two readings by the grammar, each query twice; four refused over a second version that failed |
+| tq8 | 431520b | **20** | **11** | **0** | a version that fails is no evidence; only two that run and differ refuse |
+
+- tq8 against tq0 on the same 12: 11 right against 9, no wrong answer "proved" against 2, 453 tokens a right task
+  (all 21) against 809.
+- What each layer caught, seen once each: the question's reading (two readings, a comparison chooses: tq5 s12-L3 293
+  right where tq4 "proved" 383); a bug in the code (two versions that run and differ); a check that recounts (it sees the
+  code only). The one refused in tq8, groupby-L3-s21, is a refusal, not a wrong answer.
+- The language grew to what the model writes: `key=t.get`, `defaultdict`, `Counter`, a change inside a comprehension or
+  a function kept where the name lives, an unclosed bracket a parse error (it was an exception out of the parser).
