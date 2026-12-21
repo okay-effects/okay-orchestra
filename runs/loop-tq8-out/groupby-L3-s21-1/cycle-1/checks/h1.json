@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"The question says 'the region with the largest total' (unqualified), which most naturally means the largest total across all products. The code instead finds the region with the largest total of product A only, which is a different computation."}

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","columns"],"claim":"the answer is 468: reading the question as \"Find the region with the largest total amount of product B, then return that total amount.\", the query computed it exactly:\ntotals = {}\n[totals.update({r[0]: totals.get(r[0], 0) + r[2]}) for r in rows if r[1] == 'B']\nanswer = max(totals.values())","expects":"468"}

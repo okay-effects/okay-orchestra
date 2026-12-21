@@ -546,3 +546,9 @@ Seed 14 was seen by neither line (the loop was built on s12 and checked on s13, 
   fallback's work (the hybrid), and a refusal costs a few hundred tokens where a wrong answer costs trust.
 - One seed, one run each: a 1-task difference on 24 is no ranking. What the numbers do say is the cost: the same accuracy
   for ~2 orders of magnitude less compute, so `agentic` stays the fallback for tasks the loop refuses, not the main line.
+
+## gb6 — the table class (groupby, seeds 12 and 13) (2026-12-21, Qwen4-35B, okay-weft e2e0967)
+
+**6/6 right, 247 tokens a task** (groupby-L3-s12-1: 293 in 294 tokens; the agentic fallback had 3662 tokens and was wrong). With it the
+s12 hybrid is **72/72** (loop alone 71/72 by the model: every task but the ones the agentic fallback takes; recount needed on the
+whole set). The last task waited 1613 s on a busy gateway (the answer itself 295 tokens).

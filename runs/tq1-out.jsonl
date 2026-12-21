@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":106,"planner":0,"executors":106,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"","tokens":268,"planner":0,"executors":268,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L2-s12-1","answer":"","tokens":321,"planner":0,"executors":321,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s12-1","answer":"","tokens":804,"planner":0,"executors":804,"nodes":1,"ending":"All refutations share the observation that the model's table data or query logic conflates 'largest total' across all pr"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":96,"planner":0,"executors":96,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":360,"planner":0,"executors":360,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"","tokens":266,"planner":0,"executors":266,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L2-s21-1","answer":"","tokens":310,"planner":0,"executors":310,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s21-1","answer":"","tokens":378,"planner":0,"executors":378,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L1-s22-1","answer":"","tokens":254,"planner":0,"executors":254,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L2-s22-1","answer":"","tokens":321,"planner":0,"executors":321,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s22-1","answer":"","tokens":823,"planner":0,"executors":823,"nodes":1,"ending":"All refutations agree that the model's answer of 518 for product A in the region with the largest total is incorrect, an"}
+{"id":"groupby-L1-s23-1","answer":"","tokens":260,"planner":0,"executors":260,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L2-s23-1","answer":"","tokens":320,"planner":0,"executors":320,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s23-1","answer":"536","tokens":617,"planner":0,"executors":617,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s24-1","answer":"","tokens":261,"planner":0,"executors":261,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L2-s24-1","answer":"","tokens":326,"planner":0,"executors":326,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":565,"planner":0,"executors":565,"nodes":1,"ending":"answered"}

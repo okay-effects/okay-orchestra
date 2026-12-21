@@ -1,0 +1,31 @@
+start: tq9 at be89a84 loop: every hypothesis refuted, once, new ones told why before the model is doubted — a table offers its untaken readings, then queries written again (tq8 groupby-L3-s21: the right reading was computed, the table amended)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 2 Scala sources to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] one warning found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq9-out.jsonl 21
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_58cf7c73/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/21] loops-L2-s12-1: 45 (answered, 106 tokens, 43 s)
+[error] [2/21] groupby-L1-s12-1: South (answered, 538 tokens, 78 s)
+[error] [query] the query fails: expected `)`, found :
+[error]     | answer = None; best = 0; [((best := row[2], answer := row[0]) if row[2] > best else None) for row in rows]
+[error] [3/21] groupby-L2-s12-1: North (answered, 561 tokens, 192 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(row[2] for row in rows if row[1]=='C' and row[0]==max(set(row[0] for row in rows), key=lambda reg: sum(row[2] for row in rows if row[0]==reg))
+[error] [4/21] groupby-L3-s12-1: 383 (answered, 736 tokens, 739 s)
+[error] [5/21] stats-L1-s12-1: 58.6666667 (answered, 66 tokens, 896 s)
+[error] [6/21] stats-L2-s12-1: 33 (answered, 72 tokens, 170 s)
+[error] [7/21] stats-L3-s12-1: 30.0303875 (answered, 90 tokens, 397 s)

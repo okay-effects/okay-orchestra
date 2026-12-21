@@ -1,0 +1,1 @@
+Values: 45, 29, 82, 28, 87, 72, 29, 16, 30, 42, 33. What is the median? Answer with the number (1% tolerance).

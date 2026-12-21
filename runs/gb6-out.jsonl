@@ -1,0 +1,6 @@
+{"id":"groupby-L1-s12-1","answer":"South","tokens":197,"planner":0,"executors":197,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":250,"planner":0,"executors":250,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"293","tokens":294,"planner":0,"executors":294,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s13-1","answer":"North","tokens":199,"planner":0,"executors":199,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s13-1","answer":"West","tokens":250,"planner":0,"executors":250,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s13-1","answer":"614","tokens":295,"planner":0,"executors":295,"nodes":1,"ending":"answered"}

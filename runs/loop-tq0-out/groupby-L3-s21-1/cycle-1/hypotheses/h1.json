@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","rows[2][2]","rows[6][2]","rows[17][2]"],"claim":"the answer is 457: First, compute total amount per region for product A: East: 156+110+191=457; North: 55+134=189; South: 148; West: 0. The largest total is East with 457.","expects":"457"}

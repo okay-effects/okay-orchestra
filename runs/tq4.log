@@ -1,0 +1,38 @@
+start: tq4 at aae06d0 Prog: an object changed in an inner scope is changed where its name lives; table queries: rows by column name (run again on dicts), several statements on a line (tq3)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 2 Scala sources to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq4-out.jsonl 21
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_511c9401/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/21] loops-L2-s12-1: 45 (answered, 220 tokens, 25 s)
+[error] [2/21] groupby-L1-s12-1: South (answered, 422 tokens, 33 s)
+[error] [3/21] groupby-L2-s12-1: North (answered, 601 tokens, 44 s)
+[error] [4/21] groupby-L3-s12-1: 383 (answered, 583 tokens, 45 s)
+[error] [5/21] stats-L1-s12-1: 58.6666667 (answered, 66 tokens, 6 s)
+[error] [6/21] stats-L2-s12-1: 33 (answered, 72 tokens, 5 s)
+[error] [7/21] stats-L3-s12-1: 30.0303875 (answered, 83 tokens, 5 s)
+[error] [8/21] cagr-L1-s12-1: 7.00048219% (answered, 95 tokens, 11 s)
+[error] [9/21] speed-L1-s12-1: 37.5 (answered, 334 tokens, 26 s)
+[error] [10/21] groupby-L1-s21-1: South (answered, 410 tokens, 30 s)
+[error] [11/21] groupby-L2-s21-1: South (answered, 499 tokens, 36 s)
+[error] [12/21] groupby-L3-s21-1: 457 (answered, 569 tokens, 42 s)
+[error] [13/21] groupby-L1-s22-1: South (answered, 406 tokens, 31 s)
+[error] [14/21] groupby-L2-s22-1: North (answered, 512 tokens, 37 s)
+[error] [15/21] groupby-L3-s22-1: 518 (answered, 634 tokens, 46 s)
+[error] [16/21] groupby-L1-s23-1: South (answered, 415 tokens, 32 s)
+[error] [17/21] groupby-L2-s23-1: East (answered, 507 tokens, 38 s)
+[error] [18/21] groupby-L3-s23-1: 536 (answered, 681 tokens, 52 s)
+[error] [19/21] groupby-L1-s24-1: South (answered, 422 tokens, 32 s)
+[error] [20/21] groupby-L2-s24-1: West (answered, 466 tokens, 31 s)
+[error] [21/21] groupby-L3-s24-1: 468 (answered, 566 tokens, 44 s)
+[success] Total time: 655 s (0:10:55.0), completed Dec 21, 2026, 1:15:11 AM
+done: tq4

@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","columns"],"claim":"the answer is South: reading the question as \"Which region has the largest total amount (sum of amounts grouped by region)?\", the query computed it exactly:\nanswer = max(set(r[0] for r in rows), key=lambda reg: sum(r[2] for r in rows if r[0] == reg))","expects":"South"}

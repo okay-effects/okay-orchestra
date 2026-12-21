@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"The question likely means: find the region with the largest total (across all products), then return product B's amount in that region. The code only considers product B rows when computing totals, so it finds the region with the largest product-B total, not the largest overall total."}

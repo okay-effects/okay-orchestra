@@ -1,0 +1,7 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":106,"planner":0,"executors":106,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":538,"planner":0,"executors":538,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":561,"planner":0,"executors":561,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"383","tokens":736,"planner":0,"executors":736,"nodes":1,"ending":"answered"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":90,"planner":0,"executors":90,"nodes":1,"ending":"answered"}

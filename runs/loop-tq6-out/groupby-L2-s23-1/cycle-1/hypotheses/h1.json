@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","columns"],"claim":"the answer is East: reading the question as \"Which region has the highest sum of amounts across all its rows?\", the query computed it exactly:\nfrom collections import defaultdict\ntotals = defaultdict(int)\nfor r in records: totals[r['region']] += r['amount']\nanswer = max(totals, key=totals.get)","expects":"East"}

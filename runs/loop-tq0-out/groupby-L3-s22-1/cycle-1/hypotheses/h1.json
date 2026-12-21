@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","rows[1][2]","rows[13][2]","rows[17][2]","rows[23][2]","rows[25][2]"],"claim":"the answer is 518: First, compute total amount of product A per region: East: 24+139+129=292; North: 22+58+109+160+169=518; South: 82+101+37=220. The largest total is North with 518.","expects":"518"}

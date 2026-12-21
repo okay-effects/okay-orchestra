@@ -1,0 +1,1 @@
+Values: 92, 10, 76, 49, 95, 36, 47, 76, 47. What is the mean? Answer with the number (1% tolerance).

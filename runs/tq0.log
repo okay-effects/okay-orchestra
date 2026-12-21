@@ -1,0 +1,70 @@
+start: tq0 at 78ac5cc loop: a quantity asked is answered as a number; a value that shows as nothing is no hypothesis (s12b speed-L1 'answered' with '' after a check that held)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 4 Scala sources to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Model.scala:3:33 
+[warn] 3 |import okay.calc.{Dim, Quantity, Units}
+[warn]   |                                 ^^^^^
+[warn]   |                                 unused import
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:179:8 
+[warn] 179 |    var facts = List(s"interest each month = balance * annualRate / 12, then the payment; a one-off is taken before the payment unless it is after the regular one")
+[warn]     |        ^^^^^
+[warn]     |        unset local variable, consider using an immutable val instead
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:418:8 
+[warn] 418 |    val sample = low.contains("sample") || low.contains("n - 1") || low.contains("n-1")
+[warn]     |        ^^^^^^
+[warn]     |        unused local definition
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:73:35 
+[warn] 73 |      if table(slot).nonEmpty then return left(s"the table is full at key $k")
+[warn]    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]    |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:195:21 
+[warn] 195 |        case None => return left(s"'${g.species}' is not a species")
+[warn]     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:204:77 
+[warn] 204 |    val prod = r.species.filter(_.side == Side.Product).headOption.getOrElse(return left("no product"))
+[warn]     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:253:44 
+[warn] 253 |      if Math.abs(a(piv)(col)) < 1e-12 then return Left("the circuit equations are singular: a floating part or a loop of sources")
+[warn]     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:519:33 
+[warn] 519 |      if t.gene.length != 1 then return left(s"'${t.gene}' is not a gene's letter")
+[warn]     |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] -- Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/Solve.scala:525:18 
+[warn] 525 |        case _ => return left(s"a parent does not have two alleles of ${t.gene}")
+[warn]     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead
+[warn] 10 warnings found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-gb12.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq0-out.jsonl 12
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_38a7775e/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/12] groupby-L1-s21-1: South (answered, 529 tokens, 44 s)
+[error] [2/12] groupby-L2-s21-1: South (answered, 973 tokens, 66 s)
+[error] [3/12] groupby-L3-s21-1: 457 (answered, 559 tokens, 44 s)
+[error] [4/12] groupby-L1-s22-1: South (answered, 662 tokens, 51 s)
+[error] [5/12] groupby-L2-s22-1: North (answered, 901 tokens, 62 s)
+[error] [6/12] groupby-L3-s22-1: 518 (answered, 606 tokens, 48 s)
+[error] [7/12] groupby-L1-s23-1: South (answered, 899 tokens, 60 s)
+[error] [8/12] groupby-L2-s23-1: East (answered, 1025 tokens, 69 s)
+[error] [9/12] groupby-L3-s23-1:  (The refutation claims that the model's region and product labels are insufficient to verify the grouping of rows, sugges, 823 tokens, 76 s)
+[error] [10/12] groupby-L1-s24-1: South (answered, 741 tokens, 48 s)
+[error] [11/12] groupby-L2-s24-1: West (answered, 909 tokens, 60 s)
+[error] [12/12] groupby-L3-s24-1: 468 (answered, 642 tokens, 46 s)
+[success] Total time: 677 s (0:11:17.0), completed Dec 21, 2026, 12:44:46 AM
+done: tq0

@@ -1,0 +1,55 @@
+start: tq7 at 6986154 loop: a table's two readings by the grammar, each query written twice — versions that disagree are a refusal (tq6 s22: max over a dict's keys, passed by the check)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] one warning found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq7-out.jsonl 21
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_5341ca01/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/21] loops-L2-s12-1: 45 (answered, 220 tokens, 25 s)
+[error] [2/21] groupby-L1-s12-1: South (answered, 472 tokens, 37 s)
+[error] [3/21] groupby-L2-s12-1: North (answered, 517 tokens, 38 s)
+[error] [4/21] groupby-L3-s12-1: 293 (answered, 770 tokens, 50 s)
+[error] [5/21] stats-L1-s12-1: 58.6666667 (answered, 66 tokens, 5 s)
+[error] [6/21] stats-L2-s12-1: 33 (answered, 72 tokens, 5 s)
+[error] [7/21] stats-L3-s12-1: 30.0303875 (answered, 83 tokens, 6 s)
+[error] [8/21] cagr-L1-s12-1: 7.00048219% (answered, 95 tokens, 10 s)
+[error] [9/21] speed-L1-s12-1: 37.5 (answered, 334 tokens, 27 s)
+[error] [10/21] groupby-L1-s21-1: South (answered, 562 tokens, 38 s)
+[error] [query] the query fails: name `r` is not defined
+[error]     | answer = max({r[0]: sum(r[2] for r in rows if r[0] == reg) for reg in set(r[0] for r in rows)}.items(), key=lambda x: x[1])[0]
+[error] [query] "Which region has the highest sum of amounts across all its rows?": its two queries disagree: South and fails
+[error] [11/21] groupby-L2-s21-1:  (no hypothesis could be made, 427 tokens, 31 s)
+[error] [12/21] groupby-L3-s21-1: 0 (answered, 817 tokens, 54 s)
+[error] [13/21] groupby-L1-s22-1: South (answered, 528 tokens, 38 s)
+[error] [14/21] groupby-L2-s22-1: North (answered, 583 tokens, 43 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(row[2] for row in rows if row[1]=='A' and row[0]==max(set(row[0] for row in rows), key=lambda reg: sum(row[2] for row in rows if row[0]==reg))
+[error] [query] "Find the region with the largest total amount (across all products), then return the total amount of product A in that region.": its two queries disagree: 292 and fails
+[error] [15/21] groupby-L3-s22-1:  (no hypothesis could be made, 569 tokens, 39 s)
+[error] [16/21] groupby-L1-s23-1: South (answered, 460 tokens, 32 s)
+[error] [query] the query fails: name `row` is not defined
+[error]     | answer = max({row[0]: sum(row[2] for row in rows if row[0] == reg) for reg in set(row[0] for row in rows)}.items(), key=lambda x: x[1])[0]
+[error] [query] "Which region has the largest total amount (sum of amounts grouped by region)?": its two queries disagree: East and fails
+[error] [17/21] groupby-L2-s23-1:  (no hypothesis could be made, 412 tokens, 30 s)
+[error] [18/21] groupby-L3-s23-1: 536 (answered, 751 tokens, 49 s)
+[error] [19/21] groupby-L1-s24-1: South (answered, 566 tokens, 39 s)
+[error] [20/21] groupby-L2-s24-1: West (answered, 568 tokens, 39 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(row[2] for row in rows if row[1]=='B' and row[0]==max(set(row[0] for row in rows), key=lambda reg: sum(row[2] for row in rows if row[0]==reg))
+[error] [query] "Find the region with the largest total amount (across all products), then return the total amount of product B in that region.": its two queries disagree: 468 and fails
+[error] [21/21] groupby-L3-s24-1:  (no hypothesis could be made, 565 tokens, 34 s)
+[success] Total time: 672 s (0:11:12.0), completed Dec 21, 2026, 1:55:04 AM
+done: tq7

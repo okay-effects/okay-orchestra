@@ -1,0 +1,28 @@
+Sales records (region | product | amount):
+North | A | 92
+West | B | 88
+North | B | 182
+South | C | 155
+South | A | 146
+West | B | 112
+North | C | 169
+North | B | 130
+South | B | 59
+West | B | 81
+North | B | 100
+West | C | 50
+West | A | 40
+North | B | 24
+East | A | 20
+East | A | 109
+North | A | 12
+East | B | 136
+East | B | 168
+North | A | 112
+West | B | 191
+East | B | 120
+North | B | 92
+East | B | 190
+East | C | 144
+East | A | 189
+What is the total amount of product B in the region with the largest total? Answer with the number only.

@@ -1,0 +1,1 @@
+{"analysis":"answer","value":"South","reads":["h1","model-check (weaker than an exact check): The ask is 'Which region has the largest total amount?' — this clearly means summing amounts per region and finding the region with the highest sum. The code groups by region, sums amounts, and takes the max by the summed value (not by name). This matches the question exactly."]}

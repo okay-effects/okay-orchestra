@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":220,"planner":0,"executors":220,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":515,"planner":0,"executors":515,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":518,"planner":0,"executors":518,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"293","tokens":745,"planner":0,"executors":745,"nodes":1,"ending":"answered"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":335,"planner":0,"executors":335,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"South","tokens":511,"planner":0,"executors":511,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"South","tokens":505,"planner":0,"executors":505,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s21-1","answer":"","tokens":841,"planner":0,"executors":841,"nodes":1,"ending":"All refutations agree that the model's answer is wrong because it fails to correctly identify the region with the larges"}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":416,"planner":0,"executors":416,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"North","tokens":559,"planner":0,"executors":559,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s22-1","answer":"","tokens":794,"planner":0,"executors":794,"nodes":1,"ending":"All refutations agree that the model's answer was incorrect — the correct total for product A in the region with the lar"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":441,"planner":0,"executors":441,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"East","tokens":525,"planner":0,"executors":525,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s23-1","answer":"536","tokens":926,"planner":0,"executors":926,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":494,"planner":0,"executors":494,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"West","tokens":505,"planner":0,"executors":505,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":875,"planner":0,"executors":875,"nodes":1,"ending":"answered"}

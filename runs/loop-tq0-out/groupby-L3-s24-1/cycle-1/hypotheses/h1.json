@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","rows[0][2]","rows[4][2]","rows[10][2]","rows[17][2]","rows[2][2]","rows[7][2]","rows[20][2]","rows[23][2]","rows[25][2]"],"claim":"the answer is 468: First, compute total amount of product B per region: North: 109+160+27+105=401; South: 146+14=160; East: 136+109+55+145+23=468; West: 0. The largest total is East with 468.","expects":"468"}

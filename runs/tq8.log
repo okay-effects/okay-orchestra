@@ -1,0 +1,48 @@
+start: tq8 at 431520b Prog: a source that ends inside a bracket is a parse error, not an IndexOutOfBounds out of the parser
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq8-out.jsonl 21
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_651eab97/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/21] loops-L2-s12-1: 45 (answered, 220 tokens, 22 s)
+[error] [2/21] groupby-L1-s12-1: South (answered, 472 tokens, 37 s)
+[error] [3/21] groupby-L2-s12-1: North (answered, 517 tokens, 38 s)
+[error] [4/21] groupby-L3-s12-1: 293 (answered, 770 tokens, 50 s)
+[error] [5/21] stats-L1-s12-1: 58.6666667 (answered, 66 tokens, 5 s)
+[error] [6/21] stats-L2-s12-1: 33 (answered, 72 tokens, 5 s)
+[error] [7/21] stats-L3-s12-1: 30.0303875 (answered, 83 tokens, 6 s)
+[error] [8/21] cagr-L1-s12-1: 7.00048219% (answered, 95 tokens, 10 s)
+[error] [9/21] speed-L1-s12-1: 37.5 (answered, 346 tokens, 26 s)
+[error] [10/21] groupby-L1-s21-1: South (answered, 557 tokens, 38 s)
+[error] [query] the query fails: name `r` is not defined
+[error]     | answer = max({r[0]: sum(r[2] for r in rows if r[0] == reg) for reg in set(r[0] for r in rows)}.items(), key=lambda x: x[1])[0]
+[error] [11/21] groupby-L2-s21-1: South (answered, 555 tokens, 41 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(rec['amount'] for rec in records if rec['product']=='A' and rec['region']==max(set(r[0] for r in rows), key=lambda reg: sum(x[2] for x in rows if x[0]==reg))
+[error] [12/21] groupby-L3-s21-1:  (All refutations share the observation that the model misinterpreted the scope of 'the region with the largest total'—it , 986 tokens, 77 s)
+[error] [13/21] groupby-L1-s22-1: South (answered, 528 tokens, 38 s)
+[error] [14/21] groupby-L2-s22-1: North (answered, 540 tokens, 41 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(row[2] for row in rows if row[1]=='A' and row[0]==max(set(row[0] for row in rows), key=lambda reg: sum(row[2] for row in rows if row[0]==reg))
+[error] [15/21] groupby-L3-s22-1: 292 (answered, 726 tokens, 51 s)
+[error] [16/21] groupby-L1-s23-1: South (answered, 457 tokens, 34 s)
+[error] [query] the query fails: name `row` is not defined
+[error]     | answer = max({row[0]: sum(row[2] for row in rows if row[0] == reg) for reg in set(row[0] for row in rows)}.items(), key=lambda x: x[1])[0]
+[error] [17/21] groupby-L2-s23-1: East (answered, 532 tokens, 39 s)
+[error] [18/21] groupby-L3-s23-1: 536 (answered, 733 tokens, 46 s)
+[error] [19/21] groupby-L1-s24-1: South (answered, 566 tokens, 39 s)
+[error] [20/21] groupby-L2-s24-1: West (answered, 568 tokens, 39 s)
+[error] [query] the query fails: expected `,`, found end
+[error]     | answer = sum(row[2] for row in rows if row[1]=='B' and row[0]==max(set(row[0] for row in rows), key=lambda reg: sum(row[2] for row in rows if row[0]==reg))
+[error] [21/21] groupby-L3-s24-1: 468 (answered, 672 tokens, 41 s)
+[success] Total time: 726 s (0:12:06.0), completed Dec 21, 2026, 2:09:08 AM
+done: tq8

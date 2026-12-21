@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","facts[0].value.v","facts[1].value.v"],"claim":"the answer is 37.5: Convert 54 km/h to m/s: 54 × 1000 / 3600 = 15 m/s. Then distance = speed × time = 15 m/s × 2.5 s = 37.5 m.","expects":"37.5"}

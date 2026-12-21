@@ -1,0 +1,22 @@
+Sales records (region | product | amount):
+South | C | 125
+West | A | 98
+East | A | 103
+North | C | 93
+West | C | 188
+West | C | 102
+West | B | 198
+South | A | 94
+West | C | 92
+North | C | 14
+West | A | 156
+East | B | 101
+West | B | 21
+South | A | 147
+East | A | 162
+West | A | 196
+East | C | 172
+South | C | 67
+East | B | 118
+North | C | 81
+Which region has the largest total amount? Answer with its name.

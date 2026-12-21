@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":220,"planner":0,"executors":220,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":414,"planner":0,"executors":414,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":481,"planner":0,"executors":481,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"293","tokens":628,"planner":0,"executors":628,"nodes":1,"ending":"answered"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":346,"planner":0,"executors":346,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"South","tokens":437,"planner":0,"executors":437,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"South","tokens":468,"planner":0,"executors":468,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s21-1","answer":"0","tokens":670,"planner":0,"executors":670,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":411,"planner":0,"executors":411,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"North","tokens":493,"planner":0,"executors":493,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s22-1","answer":"0","tokens":666,"planner":0,"executors":666,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":416,"planner":0,"executors":416,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"East","tokens":465,"planner":0,"executors":465,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s23-1","answer":"","tokens":893,"planner":0,"executors":893,"nodes":1,"ending":"All refutations share the observation that the model's query incorrectly restricts the 'largest total' computation to on"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":385,"planner":0,"executors":385,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"West","tokens":469,"planner":0,"executors":469,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":589,"planner":0,"executors":589,"nodes":1,"ending":"answered"}

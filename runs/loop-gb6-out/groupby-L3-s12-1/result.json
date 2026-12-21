@@ -1,0 +1,1 @@
+{"answer":"293","because":["h1","the measure is 'amount'","slice: product = C","totals by region: East 658, North 504, South 881, West 725","the Column(region,Text) with the largest total is South"],"cycles":1}

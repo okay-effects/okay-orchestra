@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"refuted","witness":"South has the largest overall total (83+50+180+21+85+169+149+105+39=881), but the query's logic only considers product C rows, so it would find West (198+185=383) as having the largest product-C total and return 383, not 881. The query does not match the question's intent."}

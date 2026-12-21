@@ -1,0 +1,40 @@
+start: tq3 at 630f739 loop: a table query that fails says why on the run's log
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] one warning found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq6.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq3-out.jsonl 6
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_46760fd8/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [query] the query fails: index must be an integer, not str
+[error]     | answer = max({r['region']: sum(row['amount'] for row in rows if row['region'] == r['region'] and row['product'] == 'C') for r in records if r['product'] == 'C'}.items(), key=lambda x: x[1])[1]
+[error] [1/6] groupby-L3-s12-1:  (no hypothesis could be made, 390 tokens, 30 s)
+[error] [query] the query fails: index must be an integer, not str
+[error]     | answer = max({r['region']: sum(row['amount'] for row in rows if row['product']=='A' and row['region']==r['region']) for r in records if r['product']=='A'}.values())
+[error] [2/6] groupby-L3-s21-1:  (no hypothesis could be made, 378 tokens, 27 s)
+[error] [query] the query never sets `answer`
+[error]     | from collections import defaultdict; totals = defaultdict(int); [totals.update({r[0]: totals[r[0]] + r[2]}) for r in rows]; answer = max(totals, key=totals.get)
+[error] [3/6] groupby-L2-s22-1:  (no hypothesis could be made, 321 tokens, 21 s)
+[error] [4/6] groupby-L3-s22-1: 518 (answered, 627 tokens, 44 s)
+[error] [query] the query fails: max of nothing
+[error]     | totals = {}
+[error]     | [totals.update({r[0]: totals.get(r[0], 0) + r[2]}) for r in rows if r[1] == 'B']
+[error]     | answer = max(totals.values())
+[error] [5/6] groupby-L3-s23-1:  (no hypothesis could be made, 376 tokens, 27 s)
+[error] [query] the query never sets `answer`
+[error]     | from collections import defaultdict; totals = defaultdict(int); [totals.update({r[0]: totals[r[0]] + r[2]}) for r in rows]; answer = max(totals, key=totals.get)
+[error] [6/6] groupby-L2-s24-1:  (no hypothesis could be made, 321 tokens, 23 s)
+[success] Total time: 176 s (0:02:56.0), completed Dec 21, 2026, 1:02:17 AM
+done: tq3

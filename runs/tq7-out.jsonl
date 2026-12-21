@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":220,"planner":0,"executors":220,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":472,"planner":0,"executors":472,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":517,"planner":0,"executors":517,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"293","tokens":770,"planner":0,"executors":770,"nodes":1,"ending":"answered"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":334,"planner":0,"executors":334,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"South","tokens":562,"planner":0,"executors":562,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"","tokens":427,"planner":0,"executors":427,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s21-1","answer":"0","tokens":817,"planner":0,"executors":817,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":528,"planner":0,"executors":528,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"North","tokens":583,"planner":0,"executors":583,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s22-1","answer":"","tokens":569,"planner":0,"executors":569,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":460,"planner":0,"executors":460,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"","tokens":412,"planner":0,"executors":412,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s23-1","answer":"536","tokens":751,"planner":0,"executors":751,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":566,"planner":0,"executors":566,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"West","tokens":568,"planner":0,"executors":568,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s24-1","answer":"","tokens":565,"planner":0,"executors":565,"nodes":1,"ending":"no hypothesis could be made"}

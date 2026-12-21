@@ -1,0 +1,43 @@
+start: tq6 at 866c0d1 loop: a table query's check judges the code, not the rows (tq5 groupby-L3-s21: the check recounted and refuted the right 0)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-prog-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-prog/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-prog/)
+[info] compiling 1 Scala source to /Users/sergiy/work/my/okay-weft-prog/graph/.jvm/target/scala-3.3.8/classes ...
+[warn] -- [E198] Unused Symbol Warning: /Users/sergiy/work/my/okay-weft-prog/graph/src/main/scala/weft/graph/loop/LoopMain.scala:17:82 
+[warn] 17 |  private def say(system: String, user: String, max: Int = 600, shape: List[Ty] = Nil): String =
+[warn]    |                                                                                  ^^^
+[warn]    |                                                   unused private member
+[warn] one warning found
+[info] done compiling
+[info] running (fork) weft.graph.loop.looprun http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-tq.jsonl /Users/sergiy/work/my/okay-orchestra/runs/tq6-out.jsonl 21
+[error] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/work/my/okay-weft-prog/target/bg-jobs/sbt_b3d5a702/target/545afab4/2c2e173d/scala3-library_3-3.3.8.jar)
+[error] WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+[error] WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[error] [1/21] loops-L2-s12-1: 45 (answered, 220 tokens, 23 s)
+[error] [2/21] groupby-L1-s12-1: South (answered, 414 tokens, 34 s)
+[error] [3/21] groupby-L2-s12-1: North (answered, 481 tokens, 36 s)
+[error] [4/21] groupby-L3-s12-1: 293 (answered, 628 tokens, 44 s)
+[error] [5/21] stats-L1-s12-1: 58.6666667 (answered, 66 tokens, 5 s)
+[error] [6/21] stats-L2-s12-1: 33 (answered, 72 tokens, 5 s)
+[error] [7/21] stats-L3-s12-1: 30.0303875 (answered, 83 tokens, 6 s)
+[error] [8/21] cagr-L1-s12-1: 7.00048219% (answered, 95 tokens, 10 s)
+[error] [9/21] speed-L1-s12-1: 37.5 (answered, 346 tokens, 27 s)
+[error] [10/21] groupby-L1-s21-1: South (answered, 437 tokens, 33 s)
+[error] [11/21] groupby-L2-s21-1: South (answered, 468 tokens, 35 s)
+[error] [12/21] groupby-L3-s21-1: 0 (answered, 670 tokens, 46 s)
+[error] [13/21] groupby-L1-s22-1: South (answered, 411 tokens, 32 s)
+[error] [14/21] groupby-L2-s22-1: North (answered, 493 tokens, 40 s)
+[error] [15/21] groupby-L3-s22-1: 0 (answered, 666 tokens, 49 s)
+[error] [16/21] groupby-L1-s23-1: South (answered, 416 tokens, 31 s)
+[error] [17/21] groupby-L2-s23-1: East (answered, 465 tokens, 36 s)
+[error] [18/21] groupby-L3-s23-1:  (All refutations share the observation that the model's query incorrectly restricts the 'largest total' computation to on, 893 tokens, 65 s)
+[error] [19/21] groupby-L1-s24-1: South (answered, 385 tokens, 30 s)
+[error] [20/21] groupby-L2-s24-1: West (answered, 469 tokens, 32 s)
+[error] [21/21] groupby-L3-s24-1: 468 (answered, 589 tokens, 36 s)
+[success] Total time: 659 s (0:10:59.0), completed Dec 21, 2026, 1:41:45 AM
+done: tq6

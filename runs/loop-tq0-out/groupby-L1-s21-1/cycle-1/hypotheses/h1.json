@@ -1,0 +1,1 @@
+{"id":"h1","about":["ask","rows[0][2]","rows[3][2]","rows[5][2]","rows[6][2]","rows[7][2]","rows[11][2]"],"claim":"the answer is South: Sum amounts by region: South = 117+53+144+162+99+115 = 690; North = 62+120+42+156+87+168+32 = 667; East = 44. South has the largest total.","expects":"South"}

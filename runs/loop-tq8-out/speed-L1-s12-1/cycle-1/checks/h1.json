@@ -1,0 +1,1 @@
+{"id":"h1","verdict":"proved","value":"37.5","evidence":["model-check (weaker than an exact check): The model asks for distance in meters. Given facts: speed = 54 km/h, time = 2.5000 s. Converting 54 km/h to m/s: 54 × 1000 / 3600 = 15 m/s. Distance = 15 × 2.5 = 37.5 m. The claimed answer of 37.5 matches the computation from the model's facts and the requested unit (m)."]}

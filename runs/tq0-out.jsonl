@@ -1,0 +1,12 @@
+{"id":"groupby-L1-s21-1","answer":"South","tokens":529,"planner":0,"executors":529,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"South","tokens":973,"planner":0,"executors":973,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s21-1","answer":"457","tokens":559,"planner":0,"executors":559,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":662,"planner":0,"executors":662,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"North","tokens":901,"planner":0,"executors":901,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s22-1","answer":"518","tokens":606,"planner":0,"executors":606,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":899,"planner":0,"executors":899,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"East","tokens":1025,"planner":0,"executors":1025,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s23-1","answer":"","tokens":823,"planner":0,"executors":823,"nodes":1,"ending":"The refutation claims that the model's region and product labels are insufficient to verify the grouping of rows, sugges"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":741,"planner":0,"executors":741,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"West","tokens":909,"planner":0,"executors":909,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":642,"planner":0,"executors":642,"nodes":1,"ending":"answered"}

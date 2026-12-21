@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":220,"planner":0,"executors":220,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":411,"planner":0,"executors":411,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":601,"planner":0,"executors":601,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"","tokens":390,"planner":0,"executors":390,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":350,"planner":0,"executors":350,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"South","tokens":421,"planner":0,"executors":421,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"South","tokens":494,"planner":0,"executors":494,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s21-1","answer":"457","tokens":551,"planner":0,"executors":551,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":400,"planner":0,"executors":400,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"","tokens":321,"planner":0,"executors":321,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s22-1","answer":"","tokens":843,"planner":0,"executors":843,"nodes":1,"ending":"All refutations agree that the model's table data is correct but the question asks for the total of product A specifical"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":448,"planner":0,"executors":448,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"East","tokens":506,"planner":0,"executors":506,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s23-1","answer":"","tokens":376,"planner":0,"executors":376,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":457,"planner":0,"executors":457,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"","tokens":321,"planner":0,"executors":321,"nodes":1,"ending":"no hypothesis could be made"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":644,"planner":0,"executors":644,"nodes":1,"ending":"answered"}

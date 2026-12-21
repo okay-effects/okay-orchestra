@@ -1,0 +1,21 @@
+{"id":"loops-L2-s12-1","answer":"45","tokens":220,"planner":0,"executors":220,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s12-1","answer":"South","tokens":472,"planner":0,"executors":472,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s12-1","answer":"North","tokens":517,"planner":0,"executors":517,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s12-1","answer":"293","tokens":770,"planner":0,"executors":770,"nodes":1,"ending":"answered"}
+{"id":"stats-L1-s12-1","answer":"58.6666667","tokens":66,"planner":0,"executors":66,"nodes":1,"ending":"answered"}
+{"id":"stats-L2-s12-1","answer":"33","tokens":72,"planner":0,"executors":72,"nodes":1,"ending":"answered"}
+{"id":"stats-L3-s12-1","answer":"30.0303875","tokens":83,"planner":0,"executors":83,"nodes":1,"ending":"answered"}
+{"id":"cagr-L1-s12-1","answer":"7.00048219%","tokens":95,"planner":0,"executors":95,"nodes":1,"ending":"answered"}
+{"id":"speed-L1-s12-1","answer":"37.5","tokens":346,"planner":0,"executors":346,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s21-1","answer":"South","tokens":557,"planner":0,"executors":557,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s21-1","answer":"South","tokens":555,"planner":0,"executors":555,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s21-1","answer":"","tokens":986,"planner":0,"executors":986,"nodes":1,"ending":"All refutations share the observation that the model misinterpreted the scope of 'the region with the largest total'—it "}
+{"id":"groupby-L1-s22-1","answer":"South","tokens":528,"planner":0,"executors":528,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s22-1","answer":"North","tokens":540,"planner":0,"executors":540,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s22-1","answer":"292","tokens":726,"planner":0,"executors":726,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s23-1","answer":"South","tokens":457,"planner":0,"executors":457,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s23-1","answer":"East","tokens":532,"planner":0,"executors":532,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s23-1","answer":"536","tokens":733,"planner":0,"executors":733,"nodes":1,"ending":"answered"}
+{"id":"groupby-L1-s24-1","answer":"South","tokens":566,"planner":0,"executors":566,"nodes":1,"ending":"answered"}
+{"id":"groupby-L2-s24-1","answer":"West","tokens":568,"planner":0,"executors":568,"nodes":1,"ending":"answered"}
+{"id":"groupby-L3-s24-1","answer":"468","tokens":672,"planner":0,"executors":672,"nodes":1,"ending":"answered"}

@@ -1,0 +1,53 @@
+start: s14ref at e2e0967 loop: a table answers — an aggregate of a numeric column, the group with the largest/smallest total, a slice, the aggregate inside the largest group; ties and unreadable questions are refused (groupby-L3-s12)
+[info] welcome to sbt 1.13.0 (Eclipse Adoptium Java 26.0.2.1)
+[info] loading global plugins from /Users/sergiy/.sbt/1.0/plugins
+[info] loading settings for project okay-weft-bench-build from plugins.sbt...
+[info] loading project definition from /Users/sergiy/work/my/okay-weft-bench/project
+[info] loading settings for project root from build.sbt...
+[info] resolving key references (13519 settings) ...
+[info] set current project to root (in build file:/Users/sergiy/work/my/okay-weft-bench/)
+[info] running (fork) weft.graph.agentic http://127.0.0.1:8090 mlx-community/Qwen3.5-4B-MLX-4bit http://127.0.0.1:8090 mlx-community/Qwen4-35B-A3B-oQ4e-mtp /Users/sergiy/work/my/okay-orchestra/tasks-s14ref.jsonl /Users/sergiy/work/my/okay-orchestra/runs/s14ref-out.jsonl 3
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 1 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 2 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 4 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 8 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [post] RuntimeException: HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB ; again in 15 s
+[error] [fork] mlx-community/Qwen3.5-4B-MLX-4bit stays on http://127.0.0.1:8090 (HTTP 507: {"error":"no room for mlx-community/Qwen3.5-4B-MLX-4bit: needs 3.0 GB + margin, the machine has 7.5 GB, pressure 2"})
+[error] [chat] mlx-community/Qwen4-35B-A3B-oQ4e-mtp shares http://127.0.0.1:8090 with mlx-community/Qwen3.5-4B-MLX-4bit: it runs as mlx-community/Qwen3.5-4B-MLX-4bit
