@@ -576,3 +576,7 @@ whole set). The last task waited 1613 s on a busy gateway (the answer itself 295
 - tq10: every task of the set right, no refusal; `again` (§7) not needed by any task. The order check did not fire
   either: the reversed asks agreed, and the reading chosen was right each time (in tq9 the same task's choice followed
   the order). One run; the next measure is a second seed's groupby set, to see the choice hold.
+- tq11 (okay-weft d572120, a new seed set: seeds 25–28, 12 groupby + 12 stats, tasks-gb25.jsonl): **24/24**, none
+  refused, none wrong. Every groupby went through `table` (queries), every stats through its closed-form class. With
+  tq10 (12/12 groupby) that is 24 of 24 groupby tasks right over two seed sets on the final code; `again` and the
+  order check never fired.
