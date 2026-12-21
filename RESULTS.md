@@ -552,3 +552,12 @@ Seed 14 was seen by neither line (the loop was built on s12 and checked on s13, 
 **6/6 right, 247 tokens a task** (groupby-L3-s12-1: 293 in 294 tokens; the agentic fallback had 3662 tokens and was wrong). With it the
 s12 hybrid is **72/72** (loop alone 71/72 by the model: every task but the ones the agentic fallback takes; recount needed on the
 whole set). The last task waited 1613 s on a busy gateway (the answer itself 295 tokens).
+
+### s14, the loop's four refusals again (2026-12-21, partial: the runs were still going)
+
+- The loop on main (e2e0967, with the memory-hierarchy fix d3d8057): **amat-L1 is right now (6, 90 tokens)** - the 2026-12-20
+  refusal was the writer reading the field `memory` as a size ('0 GB'), fixed by naming it `memoryTime`. The other three were
+  still running (the gateway had 7 generations queued; one task took 1059 s of waiting for 90 tokens of work).
+- `agentic` on the refused tasks, its coder the same Qwen4 (the 4B did not fit in memory beside it): **amat-L1 6.000 right (451
+  tokens), groupby-L2 West right (648 tokens)**; counting-L2 still running. With groupby-L3 (478, right, 3524 s) the hybrid
+  (loop, then `agentic` for what it refuses) would be 71/72 so far on seed 14 with no wrong answer from the loop.
