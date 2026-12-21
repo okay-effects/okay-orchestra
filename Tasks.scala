@@ -323,6 +323,9 @@ def readTask(line: String): (String, String, Int, Answer) =
         id -> ans }.toMap
       val rows = tasks.map((id, area, lv, a) => (area, lv, reply.get(id).exists(check(a, _))))
       println(f"${rows.count(_._3)}/${rows.size} correct")
+      for (id, _, _, key) <- tasks if !reply.get(id).exists(check(key, _)) do
+        val shown = key match { case Answer.Num(x, t) => s"$x (tol $t)"; case Answer.Str(v) => v; case Answer.Ints(vs) => vs.mkString(" ") }
+        println(s"  wrong: $id answered '${reply.getOrElse(id, "(none)").take(60)}', key $shown")
       for (area, rs) <- rows.groupBy(_._1).toList.sortBy(_._1) do
         println(f"  $area%-12s ${rs.count(_._3)}/${rs.size}  " + (1 to 3).map(l => s"L$l ${rs.count(x => x._2 == l && x._3)}/${rs.count(_._2 == l)}").mkString("  "))
     case _ => println("usage: gen --seed S --per N [--levels 1,2,3] | prompts tasks.jsonl | check tasks.jsonl answers.jsonl")

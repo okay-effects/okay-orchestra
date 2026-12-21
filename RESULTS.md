@@ -538,9 +538,11 @@ Seed 14 was seen by neither line (the loop was built on s12 and checked on s13, 
 | `agentic` with the fixes (ORCH_PAR=3) | the 24 L3 | **22/24** | **6444** | up to 59 min a task (groupby-L3 3524 s) |
 
 - The loop is as right as `agentic` or better, on ~43 times fewer tokens, and takes minutes where `agentic` takes hours.
-  `agentic`'s two misses are runs "out of steps" (elasticity-L3 8 after 8700 tokens, a subnet-style answer 0.0.0.0): the
-  think/compute loop does not converge on them; the loop's miss on the L3 set is in `data`.
-- The loop's four misses over all 72: data 2 (L2, L3: the table reading, as in s12b), engineering 1 (L1), math 1 (L2).
-  The answers are in `runs/s14-loop-out.jsonl`; the per-task view of what failed is the next step (the checker prints only areas).
+- **The loop has no wrong answer on seed 14: its four misses are all refusals (empty answers)**, `agentic`'s two are wrong
+  answers (`check` now prints each wrong task): subnet-L3 `0.0.0.0` (key 10.254.77.255) and equilibrium-L3 `141` (key 56.25).
+  The loop's refusals: amat-L1 (the model's memory read as '0 GB', "not a number with a unit"), counting-L2 (the prose states
+  a number the model neither holds nor refutes), groupby-L2 (no hypothesis), groupby-L3 (the refutation: the query filters to
+  product A first, then the region; `agentic` answered it right, 478, after 3524 s). So the loop's refusals are the
+  fallback's work (the hybrid), and a refusal costs a few hundred tokens where a wrong answer costs trust.
 - One seed, one run each: a 1-task difference on 24 is no ranking. What the numbers do say is the cost: the same accuracy
   for ~2 orders of magnitude less compute, so `agentic` stays the fallback for tasks the loop refuses, not the main line.
