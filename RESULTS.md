@@ -719,3 +719,37 @@ opencode:
   `loop_solve` by the client.
 - An agent that gets a refusal should say so, not guess (assignment): the door's description says a refusal is "no
   guess", okay-agent guessed anyway.
+
+## agent-solve — opencode with an agent of its own (agents/solve-opencode.json, 2026-12-22)
+
+`Agent.scala ... opencode-solve`: `opencode run --agent solve`, the agent's prompt "a task with a number or a choice
+goes to loop_solve first; report its answer as it came; a refusal is said, not answered" (opencode's tools still
+listed: the prompt stays ~13k tokens). Raw: runs/agent-door2-opencode-solve.jsonl.
+
+| task | plain CoT | loop alone | agent | agent called the loop | agent wall s | loop s |
+|---|---|---|---|---|---|---|
+| trace-L2-s7-1 | right | right | right | 2 | 493 | 55 |
+| loops-L2-s7-1 | right | wrong | right | 2 | 206 | 88 |
+| probing-L2-s7-1 | right | right | wrong | 1 | 255 | 37 |
+| resistors-L2-s7-1 | right | right | right | 1 | 578 | 85 |
+| beam-L2-s7-1 | right | right | right | 2 | 172 | 29 |
+| amat-L2-s7-1 | right | right | right | 1 | 178 | 61 |
+| subnet-L2-s7-1 | right | right | right | 2 | 132 | 26 |
+| projectile-L2-s7-1 | right | right | right | 1 | 97 | 25 |
+| stoich-L2-s7-1 | right | right | right | 3 | 70 | 13 |
+| genetics-L2-s7-1 | right | right | right | 1 | 49 | 6 |
+| modular-L2-s7-1 | right | right | right | 2 | 22 | 5 |
+| counting-L2-s7-1 | wrong | right | right | 2 | 36 | 11 |
+| assignment-L2-s7-1 | wrong | right | right | 1 | 143 | 52 |
+| **total** | 11/13 | 12/13 | 12/13 | | | |
+
+- **The loop called on 13 of 13, its answer right on 13 of 13**; the agent's text right 12/13 by the checker, 13/13
+  in substance (probing: "5" on the line after a preamble sentence).
+- Wall a task: median 143 s, of which the loop 5–88 s; the rest is opencode's own turns (2–3 a task, some reading
+  files first). The front that puts the loop in the agent's way works; opencode's weight is the turns around it.
+
+| front | right (13 L2), in substance | loop called by itself | wall median |
+|---|---|---|---|
+| opencode, default agent | 9/13 | 0 of 13 | 66 s |
+| opencode, agent `solve` | **13/13** | **13 of 13** | 143 s |
+| okay-agent | 12/13 | 13 of 14 | 65 s |

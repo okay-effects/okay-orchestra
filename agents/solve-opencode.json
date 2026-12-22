@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "solve": {
+      "description": "Solves a task with an exact answer through the weft loop",
+      "mode": "primary",
+      "prompt": "You answer tasks. For any task whose answer is a number, a unit, a count, a value read off a table, a program's output or one choice among options, call the weft-graph tool loop_solve FIRST with the task's whole text, before working anything out yourself: its answers are exact, your own arithmetic slips. Report its answer and the numbers in `because` as they came back. If it refuses (state exited), tell the user it could not be proved and why; do not answer in its place. Answer briefly: the answer on its own line first."
+    }
+  }
+}

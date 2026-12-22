@@ -4,10 +4,11 @@
 // THROUGH AN AGENT: each task asked as it is to an agent with the weft-graph door (free to call `loop_solve` or not),
 // in one fixed working directory (its system prompt the same each run: warm on the gateway). Two fronts:
 //   opencode   — `opencode run --format json` (a 13k-token system prompt; the door from its global config)
+//   opencode-solve — the same with its agent `solve` (a short prompt: loop_solve first; solve-cwd/opencode.json)
 //   okay-agent — `okay-agent --unattended` (a ~1.9k-token prompt; the door from .mcp.json in
 //                ~/.cache/okay-orchestra/light-cwd)
 //   scala-cli run Agent.scala Tasks.scala Hard.scala --server=false --main-class agent -- \
-//     tasks.jsonl out.jsonl <ids> <model> <opencode|okay-agent>
+//     tasks.jsonl out.jsonl <ids> <model> <opencode|opencode-solve|okay-agent>
 // `ids`: a comma list of ids, or a level like L2 (every task of that level), or all. All arguments given (a default
 // one is refused by the main's parser). Per task one line: the agent's final text, whether it is right (Tasks.scala
 // check, markdown dropped), the loop's calls and whether the loop's own answer is right, the wall time and (opencode)
@@ -34,7 +35,10 @@ final case class Ran(reply: String, loopCalls: Int, loopMs: Long, loopAnswers: V
     if !seen(id) then
       val prompt = Json.fromText(l).field("prompt").get.string
       val t0 = System.currentTimeMillis()
-      val r = if front == "okay-agent" then lightRun(prompt, model) else opencodeRun(prompt, model)
+      val r = front match
+        case "okay-agent" => lightRun(prompt, model)
+        case "opencode-solve" => opencodeRun(prompt, model, solve = true)
+        case _ => opencodeRun(prompt, model)
       val wall = System.currentTimeMillis() - t0
       val right = check(answer, r.reply.replace("*", ""))   // markdown: `**Nurse**` is the word nurse
       val loopRight = r.loopAnswers.lastOption.map(a => check(answer, a))
@@ -60,10 +64,16 @@ def runIn(dir: Path, command: String*): (Vector[String], Boolean) =
 
 def cache(name: String) = Path.of(sys.props("user.home"), ".cache", "okay-orchestra", name)
 
-/** opencode's events: the text parts, the tool parts calling loop_solve (their times and outputs) */
-def opencodeRun(prompt: String, model: String): Ran =
-  val (events, finished) = runIn(cache("agent-cwd"), "opencode", "run", "--archived", "--auto", "--format", "json",
-    "-m", model, prompt)
+/** opencode's events: the text parts, the tool parts calling loop_solve (their times and outputs). `solve`: its agent
+ * `solve` (agents/solve-opencode.json, copied into its directory: a short prompt that sends a task to loop_solve first) */
+def opencodeRun(prompt: String, model: String, solve: Boolean = false): Ran =
+  if solve then   // the agent from the repository, so the run is the same anywhere
+    Files.createDirectories(cache("solve-cwd"))
+    Files.copy(Path.of("agents/solve-opencode.json"), cache("solve-cwd").resolve("opencode.json"),
+      java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+  val (events, finished) = runIn(cache(if solve then "solve-cwd" else "agent-cwd"), Seq("opencode", "run",
+    "--archived", "--auto", "--format", "json") ++ (if solve then Seq("--agent", "solve") else Nil) ++ Seq(
+    "-m", model, prompt)*)
   val parts = events.flatMap(e => scala.util.Try(Json.fromText(e)).toOption).flatMap(_.field("part"))
   val texts = parts.filter(_.field("type").exists(_.string == "text")).flatMap(_.field("text")).map(_.string)
   val loops = parts.filter(p => p.field("type").exists(_.string == "tool") &&
