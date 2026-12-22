@@ -580,3 +580,41 @@ whole set). The last task waited 1613 s on a busy gateway (the answer itself 295
   refused, none wrong. Every groupby went through `table` (queries), every stats through its closed-form class. With
   tq10 (12/12 groupby) that is 24 of 24 groupby tasks right over two seed sets on the final code; `again` and the
   order check never fired.
+
+## agent — the tasks through an agent (opencode + the weft-graph door, Qwen4, 2026-12-22)
+
+Each task's prompt as it is to `opencode run` in one fixed directory (`Agent.scala`), the weft-graph door configured
+and nothing said about it: the agent free to call `loop_solve` or answer itself. The 13 L2 tasks of tasks1.jsonl
+(every area) beside plain CoT (base-q4.jsonl) and the loop alone (loop39h); the agent's reply read with its markdown
+dropped, and its first line too (it answers first, then explains — the checker reads the last word). Raw:
+runs/agent-q4.jsonl.
+
+| task | plain CoT | loop alone | agent | agent called the loop | agent wall s | loop s |
+|---|---|---|---|---|---|---|
+| trace-L2-s7-1 | right | right | right | 0 | 121 | 0 |
+| loops-L2-s7-1 | right | wrong | right | 0 | 110 | 0 |
+| probing-L2-s7-1 | right | right | wrong | 0 | 54 | 0 |
+| resistors-L2-s7-1 | right | right | wrong | 0 | 66 | 0 |
+| beam-L2-s7-1 | right | right | right | 0 | 122 | 0 |
+| amat-L2-s7-1 | right | right | right | 0 | 159 | 0 |
+| subnet-L2-s7-1 | right | right | right | 0 | 47 | 0 |
+| projectile-L2-s7-1 | right | right | right | 0 | 76 | 0 |
+| stoich-L2-s7-1 | right | right | right | 0 | 126 | 0 |
+| genetics-L2-s7-1 | right | right | right | 0 | 122 | 0 |
+| modular-L2-s7-1 | right | right | wrong | 0 | 44 | 0 |
+| counting-L2-s7-1 | wrong | right | right | 0 | 144 | 0 |
+| assignment-L2-s7-1 | wrong | right | right | 2 | 813 | 503 |
+| **total** | 11/13 | 12/13 | 10/13 | | | |
+
+- **The agent calls the loop by itself almost never**: 1 task of 14 (assignment, twice: the first call gave the exact
+  solver's "nurse", the second a model-check's "judge"; the agent kept nurse). On every number task it answered from
+  its head.
+- **Its misses are its own arithmetic**, short replies with no working: resistors "0.0187 A ≈ 32 mA" (18.2 mA),
+  modular 2 (1), probing 9 (5); amat-L1-s12 (not in the table) 89 ns for 9. Plain CoT, asked to think and end with
+  an answer, slips less (11/13); the loop alone 12/13.
+- **Wall time**: 44–159 s a task without the loop (the system prompt warm: 12799 cached); with it 813 s, 503 s inside
+  `loop_solve` (two calls).
+- So through a general agent the loop helps only when it is called, and it is not: the door's description does not
+  make the agent reach for it, and the agent's own answer is worse than plain CoT. Next (okay-weft SPRINT): a light
+  agent that solves through the loop always, or a rule in the door's description when to call it, measured on the
+  same 13.
