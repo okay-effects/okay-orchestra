@@ -650,7 +650,7 @@ Raw: runs/agent-light-q4.jsonl.
 | the loop alone (loop39h) | 12/13 | - | - |
 
 - **A short prompt makes the agent use the loop**: okay-agent called `loop_solve` on 10 of 14 tasks unasked, opencode
-  on 1. With the loop called the agent passed its answer on (8 of 10 right where the loop was right).
+  on 1. Where the loop answered right (7 of the 10 tasks) the agent kept its answer every time.
 - Its two misses: beam — right in substance (the loop gave metres, the agent converted to 0.5787 mm; its reply ends
   "(within 2% tolerance)", the checker reads the 2); amat L2 — the loop's answer was wrong this time (it was right in
   loop39h), and the agent added 1 + 0.6 + 1.6 = 4.8 on top.
