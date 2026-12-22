@@ -657,3 +657,65 @@ Raw: runs/agent-light-q4.jsonl.
 - **Wall time did not fall**: the prompt is shorter, but the loop itself (plan and run on Qwen4) costs 60–250 s; the
   tasks it answered from its head took 32–66 s. assignment took 2047 s: the agent called `graph_solve` (the older
   orchestrator) and polled `graph_status` five times before the loop again.
+
+## agent-door2 — the same tasks, the door listing the loop alone (okay-weft 0e93159, 2026-12-22)
+
+The door now lists `loop_solve`/`loop_status` only (`graph_*` behind WEFT_DOOR_GRAPH=1) and says "call it first for
+a number or a choice". The same tasks through both fronts. The machine was not quiet (swap 7.5 of 8 GB at the start,
+another session's job): the wall times are an upper bound. Raw: runs/agent-door2-opencode.jsonl (its s12b line is
+missing: the L2 table only), runs/agent-door2-okay-agent.jsonl.
+
+okay-agent:
+
+| task | plain CoT | loop alone | agent | agent called the loop | agent wall s | loop s |
+|---|---|---|---|---|---|---|
+| trace-L2-s7-1 | right | right | right | 1 | 69 | - |
+| loops-L2-s7-1 | right | wrong | right | 1 | 65 | - |
+| probing-L2-s7-1 | right | right | right | 0 | 150 | - |
+| resistors-L2-s7-1 | right | right | right | 1 | 55 | - |
+| beam-L2-s7-1 | right | right | right | 1 | 65 | - |
+| amat-L2-s7-1 | right | right | right | 1 | 55 | - |
+| subnet-L2-s7-1 | right | right | right | 1 | 22 | - |
+| projectile-L2-s7-1 | right | right | right | 1 | 29 | - |
+| stoich-L2-s7-1 | right | right | right | 1 | 60 | - |
+| genetics-L2-s7-1 | right | right | right | 1 | 124 | - |
+| modular-L2-s7-1 | right | right | right | 1 | 14 | - |
+| counting-L2-s7-1 | wrong | right | right | 1 | 84 | - |
+| assignment-L2-s7-1 | wrong | right | wrong | 1 | 128 | - |
+| **total** | 11/13 | 12/13 | 12/13 | | | |
+
+opencode:
+
+| task | plain CoT | loop alone | agent | agent called the loop | agent wall s | loop s |
+|---|---|---|---|---|---|---|
+| trace-L2-s7-1 | right | right | wrong | 0 | 66 | 0 |
+| loops-L2-s7-1 | right | wrong | right | 0 | 48 | 0 |
+| probing-L2-s7-1 | right | right | right | 0 | 38 | 0 |
+| resistors-L2-s7-1 | right | right | wrong | 0 | 26 | 0 |
+| beam-L2-s7-1 | right | right | right | 0 | 83 | 0 |
+| amat-L2-s7-1 | right | right | right | 0 | 84 | 0 |
+| subnet-L2-s7-1 | right | right | right | 0 | 30 | 0 |
+| projectile-L2-s7-1 | right | right | right | 0 | 68 | 0 |
+| stoich-L2-s7-1 | right | right | right | 0 | 85 | 0 |
+| genetics-L2-s7-1 | right | right | wrong | 0 | 108 | 0 |
+| modular-L2-s7-1 | right | right | right | 0 | 27 | 0 |
+| counting-L2-s7-1 | wrong | right | right | 0 | 145 | 0 |
+| assignment-L2-s7-1 | wrong | right | wrong | 0 | 24 | 0 |
+| **total** | 11/13 | 12/13 | 9/13 | | | |
+
+| front, door | right (13 L2) | called loop_solve by itself | graph_solve calls | wall a task (median) |
+|---|---|---|---|---|
+| opencode, both listed | 10/13 | 1 of 14 | 0 | 121 s |
+| opencode, the loop alone | 9/13 | 0 of 13 | 0 | 66 s |
+| okay-agent, both listed | 11/13 (12 in substance) | 10 of 14 | 1 (2047 s lost) | 116 s |
+| okay-agent, the loop alone | **12/13** | **13 of 14** | 0 | **65 s** |
+
+- **okay-agent with the loop alone is the best front measured**: 12/13 (plain CoT 11, the loop alone 12), the loop
+  called on 13 of 14 unasked, a task in about a minute. Its one miss: assignment — the loop refused (it could not
+  prove an answer, state exited) and the agent then guessed, wrong.
+- **opencode does not reach for the loop at all**: 0 of 13, the description changed nothing; it answers from its head
+  (9/13). Its 13k-token system prompt (a coding agent's) outweighs one tool's description. For opencode the loop
+  needs to be put in its way, not offered: an agent/mode of its own whose prompt says so, or the task sent to
+  `loop_solve` by the client.
+- An agent that gets a refusal should say so, not guess (assignment): the door's description says a refusal is "no
+  guess", okay-agent guessed anyway.
