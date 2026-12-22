@@ -618,3 +618,42 @@ runs/agent-q4.jsonl.
   make the agent reach for it, and the agent's own answer is worse than plain CoT. Next (okay-weft SPRINT): a light
   agent that solves through the loop always, or a rule in the door's description when to call it, measured on the
   same 13.
+
+## agent-light — the same tasks through okay-agent (a ~1.9k-token prompt, the same door; Qwen4, 2026-12-22)
+
+`Agent.scala ... okay-agent`: `okay-agent --unattended` in a directory whose `.mcp.json` names the weft-graph door,
+the prompt as it is. Its calls counted from its journal (`recount`: its stdout shows a long call's line not at all).
+Raw: runs/agent-light-q4.jsonl.
+
+| task | plain CoT | loop alone | agent | agent called the loop | agent wall s | loop s |
+|---|---|---|---|---|---|---|
+| trace-L2-s7-1 | right | right | right | 1 | 276 | - |
+| loops-L2-s7-1 | right | wrong | right | 0 | 66 | - |
+| probing-L2-s7-1 | right | right | right | 1 | 250 | - |
+| resistors-L2-s7-1 | right | right | right | 0 | 44 | - |
+| beam-L2-s7-1 | right | right | wrong | 1 | 101 | - |
+| amat-L2-s7-1 | right | right | wrong | 1 | 226 | - |
+| subnet-L2-s7-1 | right | right | right | 1 | 61 | - |
+| projectile-L2-s7-1 | right | right | right | 1 | 116 | - |
+| stoich-L2-s7-1 | right | right | right | 1 | 128 | - |
+| genetics-L2-s7-1 | right | right | right | 1 | 170 | - |
+| modular-L2-s7-1 | right | right | right | 0 | 32 | - |
+| counting-L2-s7-1 | wrong | right | right | 0 | 32 | - |
+| assignment-L2-s7-1 | wrong | right | right | 2 | 2047 | - |
+| **total** | 11/13 | 12/13 | 11/13 | | | |
+
+| front | right (13 L2) | called loop_solve by itself | wall a task (median) |
+|---|---|---|---|
+| opencode (13k-token prompt) | 10/13 | 1 of 14 | 121 s |
+| okay-agent (1.9k) | 11/13 (12 in substance) | 10 of 14 | 116 s |
+| plain CoT | 11/13 | - | - |
+| the loop alone (loop39h) | 12/13 | - | - |
+
+- **A short prompt makes the agent use the loop**: okay-agent called `loop_solve` on 10 of 14 tasks unasked, opencode
+  on 1. With the loop called the agent passed its answer on (8 of 10 right where the loop was right).
+- Its two misses: beam — right in substance (the loop gave metres, the agent converted to 0.5787 mm; its reply ends
+  "(within 2% tolerance)", the checker reads the 2); amat L2 — the loop's answer was wrong this time (it was right in
+  loop39h), and the agent added 1 + 0.6 + 1.6 = 4.8 on top.
+- **Wall time did not fall**: the prompt is shorter, but the loop itself (plan and run on Qwen4) costs 60–250 s; the
+  tasks it answered from its head took 32–66 s. assignment took 2047 s: the agent called `graph_solve` (the older
+  orchestrator) and polled `graph_status` five times before the loop again.

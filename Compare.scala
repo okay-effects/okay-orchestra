@@ -31,6 +31,6 @@ import java.nio.file.{Files, Path}
       if aRight then a += 1
       def m(o: Option[Boolean]) = o.fold("-")(x => if x then "right" else "wrong")
       println(s"| $id | ${m(bRight)} | ${m(lRight)} | ${m(Some(aRight))} | ${j("loop_calls").int} | " +
-        f"${j("wall_ms").long / 1000.0}%.0f | ${j("loop_ms").long / 1000.0}%.0f |")
+        f"${j("wall_ms").long / 1000.0}%.0f | " + (if j("loop_ms").long < 0 then "-" else f"${j("loop_ms").long / 1000.0}%.0f") + " |")
     }
   println(s"| **total** | $b/$n | $l/$n | $a/$n | | | |")
