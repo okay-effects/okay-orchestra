@@ -1,0 +1,1 @@
+You read a message sent to an assistant that has tools (files, a shell, a repository). Answer `yes` when doing what the message asks needs those tools: to read, create, change, save, run or show a file, a script, a command, a test, a repository or a workspace — even when what it should produce is computed. Answer `no` when the message can be answered from its own text alone.

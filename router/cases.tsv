@@ -1,0 +1,35 @@
+solve	A program: x = 64; repeat 22 times: if x is even then x = x / 2 (integer) else x = x * 5 + 1; then print x. What does it print? Answer with the number only.
+solve	How many times is the statement count += 1 executed in: for i in 0 until 16: for j in i until 16: if (i + j) % 4 == 2: count += 1 ? Answer with the number only.
+solve	A hash table of size 19 with open addressing and linear probing (step +1, wrap around), h(key) = key mod 19. Keys inserted in order: 886, 321, 133, 883, 89, 901, 145, 102, 728, 616, 556. At which index does the LAST key land? Answer with the index (from 0) only.
+solve	A 5 V source drives resistor R1 = 100 ohm in series with a parallel group of 470, 680, 470 ohm. What current flows from the source, in mA? Answer with the number, 2 significant digits are enough.
+solve	A simply supported beam of length 1 m carries a point load of 2000 N at mid-span. Rectangular section 20 mm wide, 60 mm high (bending about the horizontal axis), E = 200 GPa. Maximum deflection in mm? Answer with the number (2% tolerance).
+solve	A memory hierarchy: L1 (hit 0.9500, 1 ns), L2 (hit 0.6000, 12 ns), memory (80 ns). A miss goes on to the next level; each level's time is paid whenever it is accessed. Average memory access time in ns? Answer with the number (1% tolerance).
+solve	Host 10.254.210.216/26: what is the BROADCAST address of its subnet? Answer as a dotted address only.
+solve	A ball is thrown at 20 m/s at 60 degrees above the horizontal from a height of 10 m. Ignore air resistance, g = 9.81 m/s^2. What is the maximum height above the ground, in m? Answer with the number (2% tolerance).
+solve	Reaction 2 H2 + O2 -> 2 H2O. 13 g of H2 (M = 2.016 g/mol) react with 41 g of O2 (M = 31.998 g/mol) completely until one reagent runs out. M(H2O) = 18.015 g/mol. How many grams of H2O form? Answer with the number (2% tolerance).
+solve	Two AaBb parents (independent genes, A and B each completely dominant) have 4 offspring. What is the probability that EXACTLY 2 of them show the dominant phenotype for BOTH traits? Answer as a decimal (1% tolerance).
+solve	What is 23^360 mod 7 ? Answer with the number only.
+solve	Count the sequences of 7 integers, each from 1 to 6, whose sum is exactly 17 and in which no two neighbouring numbers are equal. Answer with the number only.
+solve	5 people (Ann, Bob, Cy, Dee, Eli) have 5 different jobs (pilot, nurse, chef, judge, poet), one each. Facts: Eli is not the poet. Bob is not the chef. Ann is not the poet. Eli is not the chef. Bob is not the judge. Ann is not the pilot. Dee is not the judge. Ann is not the judge. Dee is not the nurse. Dee is not the chef. Cy is not the chef. Cy is the judge. Which job does Eli have? Answer with one word.
+solve	What is 23^360 mod 7 ? Answer with the number only.
+solve	A project costs 1000 now and returns 300, 400 and 500 at the ends of years 1, 2 and 3. At a discount rate of 10% per year, what is its net present value, to the cent?
+solve	Three resistors of 470, 680 and 470 ohm in parallel, in series with 100 ohm, across 5 V. Current in mA?
+solve	5 people (Ann, Bob, Cy, Dee, Eli) have 5 jobs (pilot, nurse, chef, judge, poet). Cy is the judge. Eli is not the poet or the chef. Dee is not the nurse or the chef. Ann is not the poet, pilot or judge. Bob is not the chef or judge. Which job does Eli have?
+solve	A program: x = 256; repeat 14 times: if x is even then x = x / 2 else x = 3x + 1. What is x at the end?
+solve	How many ways can 3 people be chosen from 7?
+solve	A projectile is launched at 25 m/s at 30 degrees. How far does it land (g = 9.81)? Answer in meters.
+pass	Fix the failing test in src/test/scala/FooSuite.scala
+pass	How many tests are failing in this repository right now?
+pass	Write a function that computes the net present value of a list of cash flows in Scala.
+pass	Explain how linear probing works in a hash table.
+pass	Refactor Agent.scala so the two fronts share one runner.
+pass	What does this error mean: java.lang.NullPointerException at Main.scala:42
+pass	Commit the changes and push them.
+pass	hello, what can you do?
+pass	Read README.md and summarise it in three sentences.
+pass	Create a file fib.txt in the current directory whose content is the first 10 Fibonacci numbers separated by spaces, using a shell command, then show the file.
+pass	Compute 23^360 mod 7 with a small Scala script and save the script as mod.scala.
+pass	Run the tests and tell me how many of the 120 pass.
+pass	Write a function that returns the number of ways to choose 3 of 7, and a test for it.
+pass	Add a column total to report.csv that sums price times quantity.
+pass	What is the output of the program in src/Main.scala?
