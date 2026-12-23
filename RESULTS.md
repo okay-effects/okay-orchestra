@@ -753,3 +753,32 @@ listed: the prompt stays ~13k tokens). Raw: runs/agent-door2-opencode-solve.json
 | opencode, default agent | 9/13 | 0 of 13 | 66 s |
 | opencode, agent `solve` | **13/13** | **13 of 13** | 143 s |
 | okay-agent | 12/13 | 13 of 14 | 65 s |
+
+## composite — one model id for every agent (okay-weft `weft composite`, specs/composite.md, 2026-12-23)
+
+`weft composite` on :8095 serves the model `okay/composite`: each agent turn routed by the model behind (Qwen4) —
+needs the agent's tools? then a task with an exact answer? — `solve` runs the weft loop and answers the turn,
+anything else goes to the gateway as it came. Each agent pointed at it with nothing else configured: opencode's
+DEFAULT agent (provider `okay-composite`), okay-agent `--url` in a directory with no `.mcp.json`, Claude Code
+(`ANTHROPIC_BASE_URL`), codex (a Responses provider on the command line). No door, no agent prompt, no tool of ours.
+Raw: runs/composite{,2,3,4}-<front>.jsonl; runs/composite-matrix.sh. Right by the first line of the reply.
+
+| round (router) | opencode | okay-agent | Claude Code | codex |
+|---|---|---|---|---|
+| 1 (one question) | 13/13 | 12/13 | 12/13 | 13/13 |
+| 2 (two questions) | 12/13 | 12/13 | 13/13 | 11/13 |
+| 3 (task `pass` asked again) | 12/13 | 13/13 | 12/13 | 13/13 |
+| 4 (both asked again) | 12/13 | 12/13 | 12/13 | 13/13 |
+| wall median, round 4 | 48 s | 36 s | 11 s | 11 s |
+
+- Every miss is a task the router passed (the model behind answered it itself, wrong): `assignment` (a logic
+  puzzle), `probing` and `loops` (code to trace by hand, read as "needs tools" on a loaded gateway). No answer of the
+  loop was wrong. Round 4's router: 46 of 55 turns `solve`, 2 task-`pass`, 7 tools-`yes` (3 of them the coding checks).
+- The same message came out of the router either way between runs (batched numerics under load, temperature 0): a
+  question asked once more when it answers away from the loop cuts that, not to zero.
+- Coding not hurt: "create fib.txt with the first 10 Fibonacci numbers" (Claude Code), "primes below 30 into
+  primes.txt" (opencode), "squares of 1 to 5 into sq.txt" and "create hello.txt" (codex) all `pass`, the files right.
+  The one-question router of round 1 sent the fib.txt message to the loop (a refusal): hence the tools question.
+- Against the earlier fronts (agent-solve above): opencode's default agent 9/13 → 12–13/13 with nothing configured;
+  Claude Code and codex are 4–13× faster than opencode, their prompt being cached and the loop answering the turn.
+- The stable gateway was killed once (-9) between rounds 3 and 4, MLX peak 35.3 GB; launchd brought it back.

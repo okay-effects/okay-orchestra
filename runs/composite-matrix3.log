@@ -1,0 +1,197 @@
+== opencode 11:31:21
+Warning: setting /Users/sergiy/work/my/okay-orchestra as the project root directory for this run.
+[[33mwarn[0m]  Using directives detected in multiple files:
+- Agent.scala:1:1-3:70
+- Tasks.scala:1:1-22
+- Hard.scala:1:1-22
+It is recommended to keep them centralized in the /Users/sergiy/work/my/okay-orchestra/project.scala file.
+
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.8/scala3-library_3-3.3.8.jar)
+WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+trace-L2-s7-1            right=true  loops=0 loop_right=-     wall 45 s, loop 0 s
+loops-L2-s7-1            right=true  loops=0 loop_right=-     wall 118 s, loop 0 s
+probing-L2-s7-1          right=false loops=0 loop_right=-     wall 113 s, loop 0 s
+resistors-L2-s7-1        right=false loops=0 loop_right=-     wall 27 s, loop 0 s
+beam-L2-s7-1             right=false loops=0 loop_right=-     wall 13 s, loop 0 s
+amat-L2-s7-1             right=false loops=0 loop_right=-     wall 16 s, loop 0 s
+subnet-L2-s7-1           right=false loops=0 loop_right=-     wall 12 s, loop 0 s
+projectile-L2-s7-1       right=false loops=0 loop_right=-     wall 12 s, loop 0 s
+stoich-L2-s7-1           right=false loops=0 loop_right=-     wall 19 s, loop 0 s
+genetics-L2-s7-1         right=false loops=0 loop_right=-     wall 33 s, loop 0 s
+modular-L2-s7-1          right=false loops=0 loop_right=-     wall 9 s, loop 0 s
+counting-L2-s7-1         right=false loops=0 loop_right=-     wall 22 s, loop 0 s
+assignment-L2-s7-1       right=true  loops=0 loop_right=-     wall 54 s, loop 0 s
+== okay-agent-plain 11:39:35
+Warning: setting /Users/sergiy/work/my/okay-orchestra as the project root directory for this run.
+[[33mwarn[0m]  Using directives detected in multiple files:
+- Agent.scala:1:1-3:70
+- Tasks.scala:1:1-22
+- Hard.scala:1:1-22
+It is recommended to keep them centralized in the /Users/sergiy/work/my/okay-orchestra/project.scala file.
+
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.8/scala3-library_3-3.3.8.jar)
+WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+trace-L2-s7-1            right=true  loops=0 loop_right=-     wall 19 s, loop -0 s
+loops-L2-s7-1            right=true  loops=0 loop_right=-     wall 35 s, loop -0 s
+probing-L2-s7-1          right=true  loops=0 loop_right=-     wall 48 s, loop -0 s
+resistors-L2-s7-1        right=false loops=0 loop_right=-     wall 57 s, loop -0 s
+beam-L2-s7-1             right=false loops=0 loop_right=-     wall 17 s, loop -0 s
+amat-L2-s7-1             right=false loops=0 loop_right=-     wall 23 s, loop -0 s
+subnet-L2-s7-1           right=false loops=0 loop_right=-     wall 14 s, loop -0 s
+projectile-L2-s7-1       right=false loops=0 loop_right=-     wall 13 s, loop -0 s
+stoich-L2-s7-1           right=false loops=0 loop_right=-     wall 32 s, loop -0 s
+genetics-L2-s7-1         right=false loops=0 loop_right=-     wall 17 s, loop -0 s
+modular-L2-s7-1          right=false loops=0 loop_right=-     wall 7 s, loop -0 s
+counting-L2-s7-1         right=false loops=0 loop_right=-     wall 27 s, loop -0 s
+assignment-L2-s7-1       right=true  loops=0 loop_right=-     wall 236 s, loop -0 s
+== claude 11:48:44
+Warning: setting /Users/sergiy/work/my/okay-orchestra as the project root directory for this run.
+[[33mwarn[0m]  Using directives detected in multiple files:
+- Agent.scala:1:1-3:70
+- Tasks.scala:1:1-22
+- Hard.scala:1:1-22
+It is recommended to keep them centralized in the /Users/sergiy/work/my/okay-orchestra/project.scala file.
+
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.8/scala3-library_3-3.3.8.jar)
+WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+trace-L2-s7-1            right=true  loops=0 loop_right=-     wall 12 s, loop -0 s
+loops-L2-s7-1            right=true  loops=0 loop_right=-     wall 18 s, loop -0 s
+probing-L2-s7-1          right=true  loops=0 loop_right=-     wall 232 s, loop -0 s
+resistors-L2-s7-1        right=false loops=0 loop_right=-     wall 55 s, loop -0 s
+beam-L2-s7-1             right=false loops=0 loop_right=-     wall 42 s, loop -0 s
+amat-L2-s7-1             right=false loops=0 loop_right=-     wall 10 s, loop -0 s
+subnet-L2-s7-1           right=false loops=0 loop_right=-     wall 5 s, loop -0 s
+projectile-L2-s7-1       right=false loops=0 loop_right=-     wall 7 s, loop -0 s
+stoich-L2-s7-1           right=false loops=0 loop_right=-     wall 25 s, loop -0 s
+genetics-L2-s7-1         right=false loops=0 loop_right=-     wall 19 s, loop -0 s
+modular-L2-s7-1          right=false loops=0 loop_right=-     wall 9 s, loop -0 s
+counting-L2-s7-1         right=false loops=0 loop_right=-     wall 18 s, loop -0 s
+assignment-L2-s7-1       right=false loops=0 loop_right=-     wall 99 s, loop -0 s
+== codex 11:57:59
+Warning: setting /Users/sergiy/work/my/okay-orchestra as the project root directory for this run.
+[[33mwarn[0m]  Using directives detected in multiple files:
+- Agent.scala:1:1-3:70
+- Tasks.scala:1:1-22
+- Hard.scala:1:1-22
+It is recommended to keep them centralized in the /Users/sergiy/work/my/okay-orchestra/project.scala file.
+
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+Failed to download https://okay-effects.github.io/okay-simple/maven/org/scala-lang/scala3-library_3/
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/Users/sergiy/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.8/scala3-library_3-3.3.8.jar)
+WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Failed to download https://okay-effects.github.io/okay-simple/maven/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/maven-metadata.xml.sha1
+Downloading https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+Failed to download https://repo1.maven.org/maven2/io/github/okay-effects/okay-effects-json-value_3/
+trace-L2-s7-1            right=true  loops=0 loop_right=-     wall 30 s, loop -0 s
+loops-L2-s7-1            right=true  loops=0 loop_right=-     wall 35 s, loop -0 s
+probing-L2-s7-1          right=true  loops=0 loop_right=-     wall 196 s, loop -0 s
+resistors-L2-s7-1        right=false loops=0 loop_right=-     wall 46 s, loop -0 s
+beam-L2-s7-1             right=false loops=0 loop_right=-     wall 19 s, loop -0 s
+amat-L2-s7-1             right=false loops=0 loop_right=-     wall 22 s, loop -0 s
+subnet-L2-s7-1           right=false loops=0 loop_right=-     wall 12 s, loop -0 s
+projectile-L2-s7-1       right=false loops=0 loop_right=-     wall 9 s, loop -0 s
+stoich-L2-s7-1           right=false loops=0 loop_right=-     wall 15 s, loop -0 s
+genetics-L2-s7-1         right=false loops=0 loop_right=-     wall 11 s, loop -0 s
+modular-L2-s7-1          right=false loops=0 loop_right=-     wall 7 s, loop -0 s
+counting-L2-s7-1         right=false loops=0 loop_right=-     wall 29 s, loop -0 s
+assignment-L2-s7-1       right=true  loops=0 loop_right=-     wall 51 s, loop -0 s
+== done 12:06:04
