@@ -37,6 +37,9 @@ final case class Ran(reply: String, loopCalls: Int, loopMs: Long, loopAnswers: V
       val t0 = System.currentTimeMillis()
       val r = front match
         case "okay-agent" => lightRun(prompt, model)
+        case "okay-agent-plain" => plainAgentRun(prompt, model)
+        case "claude" => claudeRun(prompt, model)
+        case "codex" => codexRun(prompt, model)
         case "opencode-solve" => opencodeRun(prompt, model, solve = true)
         case _ => opencodeRun(prompt, model)
       val wall = System.currentTimeMillis() - t0
@@ -51,9 +54,12 @@ final case class Ran(reply: String, loopCalls: Int, loopMs: Long, loopAnswers: V
 
 /** a process run in `dir`, stdin empty (a pipe there: opencode waits to read the message from it), stderr dropped:
  * its stdout lines and whether it ended within 30 minutes */
-def runIn(dir: Path, command: String*): (Vector[String], Boolean) =
+def runIn(dir: Path, command: String*): (Vector[String], Boolean) = runWith(dir, Map.empty, command*)
+
+def runWith(dir: Path, env: Map[String, String], command: String*): (Vector[String], Boolean) =
   Files.createDirectories(dir)
   val pb = ProcessBuilder(command*).directory(dir.toFile)
+  env.foreach((k, v) => pb.environment().put(k, v))
   pb.redirectError(ProcessBuilder.Redirect.DISCARD)
   pb.redirectInput(java.io.File("/dev/null"))
   val p = pb.start()
@@ -132,3 +138,41 @@ def loopCalls(journal: Path): (Int, Vector[String]) =
   }
   Files.writeString(Path.of(run), lines.mkString("", "\n", "\n"))
   lines.foreach(l => println(l.take(110)))
+
+// ---- the composite model (okay-weft specs/composite.md) through each agent, nothing configured but the model ----
+
+/** the composite's address (`weft composite`) */
+def composite: String = sys.env.getOrElse("COMPOSITE_URL", "http://127.0.0.1:8095")
+
+/** okay-agent pointed at a model's endpoint (`--url`), in a directory with no .mcp.json: no door, no tool of ours */
+def plainAgentRun(prompt: String, model: String): Ran =
+  val (lines, finished) = runIn(cache("plain-cwd"), "okay-agent", "--unattended", "--url", composite + "/v1",
+    "--model", model, "--turns", "8", prompt)
+  val last = lines.lastIndexWhere(_.trim.matches("""\[\d+ in.*\]"""))
+  Ran(lines.drop(last + 1).mkString("\n").trim, 0, -1L, Vector.empty, finished)
+
+/** Claude Code (`claude -p`, JSON out) with its Anthropic endpoint the composite's: the model for every request it
+ * makes, the main and the small one */
+def claudeRun(prompt: String, model: String): Ran =
+  val env = Map("ANTHROPIC_BASE_URL" -> composite, "ANTHROPIC_AUTH_TOKEN" -> "local", "ANTHROPIC_MODEL" -> model,
+    "ANTHROPIC_SMALL_FAST_MODEL" -> model, "ANTHROPIC_DEFAULT_HAIKU_MODEL" -> model,
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC" -> "1")
+  val (lines, finished) = runWith(cache("claude-cwd"), env, "claude", "-p", "--output-format", "json", prompt)
+  val reply = lines.flatMap(l => scala.util.Try(Json.fromText(l)).toOption).flatMap(_.field("result"))
+    .map(_.string).lastOption.getOrElse(lines.mkString("\n"))
+  Ran(reply, 0, -1L, Vector.empty, finished)
+
+/** codex (`codex exec`) with a provider of the composite's Responses API, given on the command line (its config
+ * untouched); the last message written to a file */
+def codexRun(prompt: String, model: String): Ran =
+  val dir = cache("codex-cwd")
+  Files.createDirectories(dir)
+  val last = dir.resolve("last.txt")
+  Files.deleteIfExists(last)
+  val (lines, finished) = runWith(dir, Map("OKAY_KEY" -> "local"), "codex", "exec", "--skip-git-repo-check", "-c",
+    "model_provider=composite",
+    "-c", s"""model_providers.composite={name="composite",base_url="$composite/v1",wire_api="responses",""" +
+      """env_key="OKAY_KEY"}""",
+    "-m", model, "--output-last-message", last.toString, prompt)
+  val reply = if Files.exists(last) then Files.readString(last).trim else lines.mkString("\n")
+  Ran(reply, 0, -1L, Vector.empty, finished)
